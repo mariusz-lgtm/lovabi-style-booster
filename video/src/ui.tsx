@@ -16,17 +16,20 @@ export const C = {
 export const FONT = "'Inter Display', 'Inter', sans-serif";
 export const MONO = "'DejaVu Sans Mono', monospace";
 
-type Word = { t: string; s: number; e: number };
+export type Word = { t: string; s: number; e: number };
 export const WORDS = wordsRaw as Word[];
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9-']/g, "");
 
-/** Start time (s) of the first word matching `text` that starts at or after `after`. */
-export const W = (text: string, after = 0): number => {
+/** Builds a lookup: start time (s) of the first word matching `text` at or after `after`. */
+export const makeW = (words: Word[]) => (text: string, after = 0): number => {
   const n = norm(text);
-  const w = WORDS.find((x) => x.s >= after - 0.01 && norm(x.t) === n);
+  const w = words.find((x) => x.s >= after - 0.01 && norm(x.t) === n);
   if (!w) throw new Error(`word not found: ${text} after ${after}`);
   return w.s;
 };
+
+/** Lookup for the Man vs Woman voiceover (kept for that composition). */
+export const W = makeW(WORDS);
 
 const ease = Easing.bezier(0.16, 1, 0.3, 1);
 /** 0→1 progress from `start` over `dur` seconds. */
