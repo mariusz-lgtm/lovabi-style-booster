@@ -17,7 +17,7 @@ export type SfxKind = Exclude<keyof typeof AUDIO_FILES, "music">;
 export type SfxEvent = { kind: SfxKind; at: number };
 
 const VOLUME: Record<SfxKind, number> = { whoosh: 0.35, click: 0.45, impact: 0.5, ticker: 0.22 };
-const MUSIC_VOL = 0.13;
+const MUSIC_VOL = 0.16;
 
 const findFile = (name: string) => {
   const files = getStaticFiles();
