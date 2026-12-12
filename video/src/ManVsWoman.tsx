@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { SfxEvent, SoundLayer } from "./SoundLayer";
 import { C, Counter, FONT, Label, ManIcon, MONO, pop, prog, Tag, UsFlag, W, WomanIcon, WORDS } from "./ui";
 
 export const FPS = 30;
@@ -21,6 +22,20 @@ const T = {
   cta: W("so", W("smaller")),
   end: DURATION_S,
 };
+
+
+// ---------- sound design cues (seconds) ----------
+const SFX: SfxEvent[] = [
+  ...[T.hook, T.question, T.degree, T.home, T.pay, T.time, T.health, T.years, T.check, T.cta].map((at) => ({ kind: "whoosh" as const, at: at - 0.15 })),
+  ...[W("easier"), W("decide"), W("same"), W("tell"), W("tell") + 0.12].map((at) => ({ kind: "click" as const, at })),
+  ...[W("does"), W("third") + 0.25, W("eighty-two"), W("four", W("security"))].map((at) => ({ kind: "impact" as const, at })),
+  ...[
+    W("lives"), W("she"), W("retires"), W("nearly"), W("just"),
+    W("one", W("sooner")), W("one", W("parents")), W("sixty-nine") - 0.3, W("fifty-seven") - 0.3,
+    W("half", W("they")), W("forty"), W("one", W("lose")), W("one", W("women", W("sixty-five"))),
+    W("eighteen") - 0.4, W("twenty-one") - 0.4, T.check + 0.1, W("her") - 0.1,
+  ].map((at) => ({ kind: "ticker" as const, at })),
+];
 
 // ---------- layout helpers ----------
 const Scene: React.FC<{ t: number; from: number; to: number; children: React.ReactNode }> = ({ t, from, to, children }) => {
@@ -462,6 +477,7 @@ export const ManVsWoman: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 40%, #131c36 0%, ${C.bg} 65%)`, fontFamily: FONT }}>
       <Audio src={staticFile("vo.mp3")} />
+      <SoundLayer fps={FPS} durationS={DURATION_S} events={SFX} />
       <Brand />
       <Scene t={t} from={T.title} to={T.hook}><TitleCard t={t} /></Scene>
       <Scene t={t} from={T.hook} to={T.question}><Hook t={t} /></Scene>
