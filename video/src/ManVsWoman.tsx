@@ -63,7 +63,7 @@ const Source: React.FC<{ children: React.ReactNode }> = ({ children }) => (
 
 const Brand: React.FC = () => (
   <div style={{ position: "absolute", top: 150, left: 90, right: 90 }}>
-    <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 6, color: C.muted, textAlign: "right" }}>AMERICA IN NUMBERS</div>
+    <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 6, color: C.muted, textAlign: "right" }}>AMERICA BY THE NUMBERS</div>
     <div style={{ height: 2, marginTop: 14, background: `repeating-linear-gradient(90deg, ${C.line} 0 10px, transparent 10px 16px)` }} />
   </div>
 );
