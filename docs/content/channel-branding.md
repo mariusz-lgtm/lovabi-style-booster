@@ -46,7 +46,7 @@ Logo: trzy rosnące słupki (biały, czerwony, żółty) z żółtą gwiazdką i
 > ⏱️ One topic, one minute
 > 💬 You make the call in the comments
 >
-> New Shorts every week. Subscribe and see your country in numbers.
+> Subscribe and see your country in numbers.
 
 ## 5. Słowa kluczowe kanału (YouTube Studio → Ustawienia → Kanał)
 

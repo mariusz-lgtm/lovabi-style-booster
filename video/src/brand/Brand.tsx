@@ -96,7 +96,7 @@ export const Banner: React.FC = () => (
         <Wordmark size={84} align="left" />
         <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 42, color: C.man, marginTop: 24, opacity: 0.92 }}>{BRAND.tagline}</div>
         <div style={{ display: "flex", gap: 18, marginTop: 26 }}>
-          {["NEW SHORTS WEEKLY", "REAL DATA · REAL SOURCES"].map((s, i) => (
+          {["REAL DATA · REAL SOURCES"].map((s, i) => (
             <div key={s} style={{ fontFamily: MONO, fontSize: 26, letterSpacing: 4, color: i ? C.muted : C.accent, border: `2px dashed ${i ? C.line : C.accent}`, borderRadius: 10, padding: "10px 18px" }}>
               {s}
             </div>
