@@ -2,6 +2,7 @@ import { Composition, Still } from "remotion";
 import { ManVsWoman, FPS, DURATION_S } from "./ManVsWoman";
 import { Video1995, FPS as FPS95, DURATION_S as DUR95 } from "./v1995/Video1995";
 import { GroceriesMinutes } from "./graphics/GroceriesMinutes";
+import { Graphic, SPECS } from "./graphics/Graphic";
 import { Avatar, Banner, ProfileCard, Watermark } from "./brand/Brand";
 
 export const Root = () => (
@@ -13,5 +14,8 @@ export const Root = () => (
     <Still id="Watermark" component={Watermark} width={150} height={150} />
     <Still id="ProfileCard" component={ProfileCard} width={1080} height={1920} />
     <Still id="GroceriesMinutes" component={GroceriesMinutes} width={1080} height={1350} />
+    {SPECS.map((s) => (
+      <Still key={s.id} id={`G-${s.id}`} component={Graphic} defaultProps={{ id: s.id }} width={1080} height={1350} />
+    ))}
   </>
 );
