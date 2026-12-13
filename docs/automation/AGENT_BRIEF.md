@@ -25,6 +25,7 @@ Tone: neutral and curious, never partisan. Present data and let viewers argue in
 
 ## Data rules (non-negotiable)
 - Every number on screen must come from an official or primary source: Census, BLS, BEA, CDC/NCHS, FRED, DOL, College Board, NCES, EIA, Federal Reserve, Pew. Record the institution, the table or report, and the exact year or period for **both** sides of a comparison.
+- **Do your own research from primary sources.** Do not cite or repost aggregators (Our World in Data, Statista, Visual Capitalist, Wikipedia, other creators' charts). Find the story yourself in the raw data.
 - Never invent, estimate or "round toward a story". Round only for speech, e.g. $83,730 → "almost eighty-four thousand". Show the precise value or the source line on screen.
 - Mark the inflation basis. If dollars are adjusted, say "in today's money" and name the CPI series and the index values.
 - If the exact year isn't available, use the nearest one and label it ("MID-'90s"), or drop the metric.
