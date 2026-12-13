@@ -45,3 +45,76 @@ Nie cytujemy Our World in Data, Statisty, Visual Capitalist ani cudzych wykresó
 6. **Przeliczenie na osobę albo na dzień:** duże liczby stają się zrozumiałe.
 
 Każdy pomysł przed produkcją: pobierz dane ze źródła, policz sam, zapisz tabelę, rok i link.
+
+---
+
+## Poszerzony zakres (poza finansami)
+
+Legenda dostępności danych: **F** = jest w FRED (działa teraz) · **K** = wymaga darmowego klucza API · **H** = trzeba dopuścić host w ustawieniach sieci środowiska.
+
+### Zdrowie i życie
+| Temat | Źródło | Dost. | Forma |
+|---|---|---|---|
+| Na co umierają Amerykanie w każdym wieku (20, 40, 60, 80) | CDC WONDER / NCHS | H | ranking / Short |
+| Przedawkowania vs wypadki drogowe vs zabójstwa, 2000→dziś | CDC NCHS | H | linie |
+| Otyłość według stanów | CDC BRFSS | H | mapa |
+| Ile śpimy, ile siedzimy przed ekranem | BLS ATUS | H | „doba Amerykanina” |
+| Wiek matki przy pierwszym dziecku, liczba urodzeń | CDC NVSS | H | linie / then vs now |
+
+### Rodzina i społeczeństwo
+| Temat | Źródło | Dost. | Forma |
+|---|---|---|---|
+| Młodzi (25–34) mieszkający z rodzicami | Census CPS | H | then vs now |
+| Osoby żyjące samotnie, małżeństwa i rozwody | Census, CDC | H | linie |
+| Czas z przyjaciółmi vs czas sam | BLS ATUS | H | linie, wzrost samotności |
+| Imiona: najpopularniejsze kiedyś i dziś | Social Security Admin. | H | ranking, viral |
+| Religijność, zaufanie do instytucji | Gallup, GSS (NORC) | H | linie |
+
+### Praca i edukacja
+| Temat | Źródło | Dost. | Forma |
+|---|---|---|---|
+| Zawody najlepiej i najgorzej płatne bez studiów | BLS OEWS | H | ranking |
+| Mężczyźni vs kobiety na studiach (60/40) | NCES | H | linie |
+| Wyniki uczniów (NAEP), czytanie i matematyka | NCES NAEP | H | linie |
+| Praca zdalna po pandemii | BLS ATUS, Census | H | then vs now |
+| Zawody, które zniknęły, i nowe | Census, BLS | H | before/after |
+
+### Bezpieczeństwo i prawo
+| Temat | Źródło | Dost. | Forma |
+|---|---|---|---|
+| Przestępczość 1990 vs dziś (spadek, wbrew odczuciu) | FBI UCR, BJS NCVS | H | odwrócenie intuicji |
+| Śmiertelność na drogach, najgroźniejsze stany | NHTSA FARS | H | mapa |
+| Liczba osadzonych na 100 tys. | BJS | H | linie |
+| Najczęstsze przyczyny wypadków (alkohol, prędkość, telefon) | NHTSA | H | ranking |
+
+### Codzienność i konsumpcja
+| Temat | Źródło | Dost. | Forma |
+|---|---|---|---|
+| Co jemy: mięso, cukier, mleko na osobę od 1970 | USDA ERS | H | then vs now |
+| Wydatki: na jedzenie poza domem vs w domu | USDA ERS, BLS CE | H/F | linie |
+| Auta: średni wiek auta, mile rocznie, ceny | BTS, FHWA, BLS | H/F | then vs now |
+| Prąd i energia: zużycie domu, ceny według stanów | EIA | H/K | mapa |
+| Na co idzie typowy budżet domowy | BLS Consumer Expenditure | H | wykres kołowy / słupki |
+
+### Geografia i stany (mapy = najwięcej udostępnień)
+| Temat | Źródło | Dost. | Forma |
+|---|---|---|---|
+| Skąd i dokąd przeprowadzają się Amerykanie | IRS SOI, Census | H | mapa przepływów |
+| Najstarsze i najmłodsze stany (mediana wieku) | Census ACS | K | mapa |
+| Czas dojazdu do pracy według stanów | Census ACS | K | mapa |
+| Odsetek urodzonych za granicą według stanów | Census ACS | K | mapa |
+| Pogoda: najcieplejsze lata, najwięcej tornad | NOAA | H | linie / mapa |
+
+### Technologia i styl życia
+| Temat | Źródło | Dost. | Forma |
+|---|---|---|---|
+| Internet, smartfony, social media: kto i ile | Pew Research (surowe badania), Census | H | adopcja w czasie |
+| Loty: liczba pasażerów, opóźnienia, najgorsze lotniska | BTS | H | ranking |
+| Parki narodowe: odwiedziny | National Park Service | H | ranking, sezonowo |
+
+### Formaty specjalne
+- **„Guess the number” Short:** pytanie, 3 s na zgadnięcie, potem odpowiedź. Dużo komentarzy.
+- **Seria „Your State”:** 1 grafika na stan, dobrze się udostępnia lokalnie.
+- **Kalendarzowe:** Thanksgiving (ceny indyka, z BLS), Super Bowl, 4 lipca, Halloween, podatki w kwietniu.
+- **„Then vs now” rok po roku:** 1975 / 1985 / 1995 / 2005 vs dziś jako seria Shortów.
+- **Mit vs fakt:** odwrócenie intuicji (przestępczość, zakupy, mieszkania w 1984).
