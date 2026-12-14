@@ -1,0 +1,136 @@
+{
+  "id" : "v5gm-kvkn",
+  "name" : "Health, United States",
+  "assetType" : "href",
+  "attribution" : "NCHS/DAE",
+  "averageRating" : 0,
+  "category" : "National Center for Health Statistics",
+  "createdAt" : 1605042025,
+  "description" : "Health, United States  is the report on the health status of the country. Every year, the report presents an overview of national health trends organized around four subject areas: health status and determinants, utilization of health resources, health care resources, and health care expenditures and payers.",
+  "diciBackend" : false,
+  "displayType" : "href",
+  "downloadCount" : 0,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : false,
+  "numberOfComments" : 0,
+  "oid" : 35734398,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1605042320,
+  "publicationGroup" : 17770134,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1605042025,
+  "tableId" : 17770134,
+  "totalTimesRated" : 0,
+  "viewCount" : 5130,
+  "viewLastModified" : 1790116591,
+  "viewType" : "href",
+  "approvals" : [ {
+    "reviewedAt" : 1634767204,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 4144760,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1634767204,
+    "targetAudience" : "public",
+    "workflowId" : 2100,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1634767204,
+      "failureCount" : 0,
+      "startedAt" : 1634767204,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ki96-txhe",
+      "displayName" : "NCHS"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "additionalAccessPoints" : [ {
+      "urls" : {
+        "htm" : "https://www.cdc.gov/nchs/hus/data-finder.htm"
+      },
+      "description" : "The Data Finder gives you Health, United States trend tables and figures on a subject and/or population subgroup of interest. ",
+      "title" : "Data Finder"
+    } ],
+    "custom_fields" : {
+      "Data Quality" : {
+        "Suggested Citation" : "National Center for Health Statistics. Health, United States. Data accessed [Last accessed date]. Available from: https://data.cdc.gov/d/v5gm-kvkn.",
+        "Geographic Coverage" : "United States"
+      },
+      "Common Core" : {
+        "Contact Email" : "cdcinfo@cdc.gov",
+        "Homepage" : "https://www.cdc.gov/nchs/hus/index.htm",
+        "Language" : "en-US",
+        "Contact Name" : "National Center for Health Statistics",
+        "Update Frequency" : "R/P1Y",
+        "Program Code" : "009:020",
+        "Geographic Coverage" : "US",
+        "Publisher" : "National Center for Health Statistics",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "cdcinfo@cdc.gov",
+        "Language" : "en-US",
+        "Geographic Name" : "US",
+        "Contact Name" : "National Center for Health Statistics",
+        "Update Frequency" : "R/P1Y",
+        "Program Code" : "009:020",
+        "Restriction Status" : "public",
+        "Publisher" : "National Center for Health Statistics",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      }
+    },
+    "accessPoints" : {
+      "htm" : "https://www.cdc.gov/nchs/hus/data-finder.htm"
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "ki96-txhe",
+    "displayName" : "NCHS",
+    "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+    "screenName" : "NCHS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ki96-txhe",
+    "displayName" : "NCHS",
+    "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+    "screenName" : "NCHS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "health care coverage", "heath care access", "health conditions", "resources", "leading causes of death", "life expectancy", "drug overdose", "death rates", "substance use", "adults", "children", "obesity", "health united states" ],
+  "flags" : [ "default", "ownerMayBeContacted" ]
+}

@@ -1,0 +1,3953 @@
+{
+  "count" : 9,
+  "results" : [ {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "e6et-eg6c",
+      "name" : "Diabetes State Burden Toolkit - Diabetes Mortality and Health-related Quality of Life",
+      "assetType" : "dataset",
+      "attribution" : "Centers for Disease Control and Prevention",
+      "averageRating" : 0,
+      "category" : "Diabetes State-level Data",
+      "createdAt" : 1761138531,
+      "description" : "This section of the Burden Toolkit reports estimated diabetes mortality statistics in your state for people aged 15 years or older. This data consists of the number of deaths, rate of deaths per 100,000 people, years of potential life lost, and quality-adjusted life years.\n\nData sources: Centers for Disease Control and Prevention (CDC), National Center for Health Statistics (NCHS). Multiple Cause of Death 2021 from CDC WONDER Online Database. Multiple Cause of Death 1999-2013 from CDC WONDER Online Database. 2013 United States Renal Data System (USRDS). 2013-2017 National Health Interview Survey (NHIS), 2021 Behavioral Risk Factor Surveillance System (BRFSS). For detail, see the Technical Report: https://www.cdc.gov/diabetes/burden-toolkit/docs/technical_documentation.pdf",
+      "diciBackend" : false,
+      "displayType" : "table",
+      "downloadCount" : 2686,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "licenseId" : "ODC_BY",
+      "locked" : false,
+      "newBackend" : true,
+      "numberOfComments" : 0,
+      "oid" : 41945738,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1770892258,
+      "publicationGroup" : 20129232,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1772038805,
+      "rowsUpdatedBy" : "fjjr-gap9",
+      "tableId" : 20275449,
+      "totalTimesRated" : 0,
+      "viewCount" : 3368,
+      "viewLastModified" : 1790117052,
+      "viewType" : "tabular",
+      "approvals" : [ {
+        "reviewedAt" : 1772028489,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 7369493,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1772028489,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1772028490,
+          "failureCount" : 0,
+          "startedAt" : 1772028489,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "fjjr-gap9",
+          "displayName" : "CDC UserSA"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ {
+        "id" : 626601173,
+        "name" : "Year",
+        "dataTypeName" : "number",
+        "description" : "Year of data collection",
+        "fieldName" : "year",
+        "position" : 1,
+        "renderTypeName" : "number",
+        "tableColumnId" : 162666468,
+        "width" : 80,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "2021",
+          "null" : "0",
+          "top" : [ {
+            "item" : "2021",
+            "count" : "10920"
+          } ],
+          "smallest" : "2021",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : {
+          "decimalSeparator" : ".",
+          "noCommas" : "true"
+        }
+      }, {
+        "id" : 626601174,
+        "name" : "Location",
+        "dataTypeName" : "text",
+        "description" : "Location name",
+        "fieldName" : "location",
+        "position" : 2,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666467,
+        "width" : 133,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Wyoming",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Oregon",
+            "count" : "210"
+          }, {
+            "item" : "Texas",
+            "count" : "210"
+          }, {
+            "item" : "Idaho",
+            "count" : "210"
+          }, {
+            "item" : "Alabama",
+            "count" : "210"
+          }, {
+            "item" : "Alaska",
+            "count" : "210"
+          }, {
+            "item" : "United States",
+            "count" : "210"
+          }, {
+            "item" : "Oklahoma",
+            "count" : "210"
+          }, {
+            "item" : "Colorado",
+            "count" : "210"
+          }, {
+            "item" : "North Carolina",
+            "count" : "210"
+          }, {
+            "item" : "Mississippi",
+            "count" : "210"
+          }, {
+            "item" : "Florida",
+            "count" : "210"
+          }, {
+            "item" : "Vermont",
+            "count" : "210"
+          }, {
+            "item" : "Delaware",
+            "count" : "210"
+          }, {
+            "item" : "Louisiana",
+            "count" : "210"
+          }, {
+            "item" : "Nevada",
+            "count" : "210"
+          }, {
+            "item" : "New York",
+            "count" : "210"
+          }, {
+            "item" : "West Virginia",
+            "count" : "210"
+          }, {
+            "item" : "New Jersey",
+            "count" : "210"
+          }, {
+            "item" : "South Carolina",
+            "count" : "210"
+          }, {
+            "item" : "Kansas",
+            "count" : "210"
+          } ],
+          "smallest" : "Alabama",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601175,
+        "name" : "Short Indicator Text",
+        "dataTypeName" : "text",
+        "description" : "Shorter text of indicator",
+        "fieldName" : "short_indicator_text",
+        "position" : 3,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666458,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Years of Potential Life Lost",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Cause-specific Deaths",
+            "count" : "4680"
+          }, {
+            "item" : "Years of Potential Life Lost",
+            "count" : "2340"
+          }, {
+            "item" : "Quality Adjusted Life Years Lost",
+            "count" : "2340"
+          }, {
+            "item" : "Diabetes Cause of Death",
+            "count" : "1560"
+          } ],
+          "smallest" : "Cause-specific Deaths",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601176,
+        "name" : "Long Indicator Text",
+        "dataTypeName" : "text",
+        "description" : "Full text of indicator",
+        "fieldName" : "long_indicator_text",
+        "position" : 4,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666457,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Number of Diabetes-attributable Deaths in Persons Aged 15 Years or Older",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Estimated Quality Adjusted Life Years (QALYs)",
+            "count" : "2340"
+          }, {
+            "item" : "Diabetes-attributable deaths per 100,000 Persons Aged 15 Years or Older",
+            "count" : "2340"
+          }, {
+            "item" : "Estimated Years of Potential Life Lost (YPLL) due to Diabetes",
+            "count" : "2340"
+          }, {
+            "item" : "Number of Diabetes-attributable Deaths in Persons Aged 15 Years or Older",
+            "count" : "2340"
+          }, {
+            "item" : "Number of Deaths with Diabetes as Underlying Cause of Death (UCOD) in Persons Aged 15 Years or Older",
+            "count" : "780"
+          }, {
+            "item" : "Deaths with Diabetes as Underlying Cause of Death (UCOD) per 100,000 Persons Aged 15 Years or Older",
+            "count" : "780"
+          } ],
+          "smallest" : "Deaths with Diabetes as Underlying Cause of Death (UCOD) per 100,000 Persons Aged 15 Years or Older",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601177,
+        "name" : "Stratification 1",
+        "dataTypeName" : "text",
+        "description" : "Sex stratification",
+        "fieldName" : "stratification1",
+        "position" : 5,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666466,
+        "width" : 143,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Sex",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Sex",
+            "count" : "10920"
+          } ],
+          "smallest" : "Sex",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601178,
+        "name" : "Stratification Group 1",
+        "dataTypeName" : "text",
+        "description" : "Sex of respondent",
+        "fieldName" : "stratification_group1",
+        "position" : 6,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666465,
+        "width" : 210,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Overall",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Males",
+            "count" : "3640"
+          }, {
+            "item" : "Overall",
+            "count" : "3640"
+          }, {
+            "item" : "Females",
+            "count" : "3640"
+          } ],
+          "smallest" : "Females",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601179,
+        "name" : "Stratification 2",
+        "dataTypeName" : "text",
+        "description" : "Age stratification",
+        "fieldName" : "stratification2",
+        "position" : 7,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666464,
+        "width" : 127,
+        "cachedContents" : {
+          "non_null" : "9048",
+          "largest" : "Age",
+          "null" : "1872",
+          "top" : [ {
+            "item" : "Age",
+            "count" : "9048"
+          } ],
+          "smallest" : "Age",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601180,
+        "name" : "Stratification Group 2",
+        "dataTypeName" : "text",
+        "description" : "Age or age range of respondent",
+        "fieldName" : "stratification_group2",
+        "position" : 8,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666463,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "75+",
+          "null" : "0",
+          "top" : [ {
+            "item" : "45-64",
+            "count" : "2184"
+          }, {
+            "item" : "75+",
+            "count" : "2184"
+          }, {
+            "item" : "65-74",
+            "count" : "2184"
+          }, {
+            "item" : "15+",
+            "count" : "1248"
+          }, {
+            "item" : "15-44",
+            "count" : "1248"
+          }, {
+            "item" : "18+",
+            "count" : "936"
+          }, {
+            "item" : "18-44",
+            "count" : "936"
+          } ],
+          "smallest" : "15+",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601181,
+        "name" : "Stratification Group 2 Label",
+        "dataTypeName" : "text",
+        "description" : "Additional information about the age stratification; this is mainly used in the application",
+        "fieldName" : "stratification_group2_label",
+        "position" : 9,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666462,
+        "width" : 209,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Total",
+          "null" : "0",
+          "top" : [ {
+            "item" : "75+",
+            "count" : "2184"
+          }, {
+            "item" : "45-64",
+            "count" : "2184"
+          }, {
+            "item" : "65-74",
+            "count" : "2184"
+          }, {
+            "item" : "15-44",
+            "count" : "1248"
+          }, {
+            "item" : "Total",
+            "count" : "1248"
+          }, {
+            "item" : "Average/Total",
+            "count" : "936"
+          }, {
+            "item" : "18-44",
+            "count" : "936"
+          } ],
+          "smallest" : "15-44",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601182,
+        "name" : "Data Type",
+        "dataTypeName" : "text",
+        "description" : "Type of data ",
+        "fieldName" : "data_type",
+        "position" : 10,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666461,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Total YPLLs due to Diabetes (in thousands)",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Cause-specific Diabetes-Attributable Deaths: Cardiovascular Disease (Estimated)",
+            "count" : "1560"
+          }, {
+            "item" : "Number of Persons with Diabetes (in thousands)",
+            "count" : "1560"
+          }, {
+            "item" : "All Causes of Death (Estimated)",
+            "count" : "1560"
+          }, {
+            "item" : "Cause-specific Diabetes-Attributable Deaths: End Stage Renal Disease",
+            "count" : "1560"
+          }, {
+            "item" : "Number of Deaths",
+            "count" : "780"
+          }, {
+            "item" : "Average YPLLs due to Diabetes",
+            "count" : "780"
+          }, {
+            "item" : "Deaths per 100,000",
+            "count" : "780"
+          }, {
+            "item" : "Total QALYs Lost due to Diabetes (in thousands)",
+            "count" : "780"
+          }, {
+            "item" : "Total YPLLs due to Diabetes (in thousands)",
+            "count" : "780"
+          }, {
+            "item" : "Average QALYs Lost due to Diabetes",
+            "count" : "780"
+          } ],
+          "smallest" : "All Causes of Death (Estimated)",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601183,
+        "name" : "Data Type Label",
+        "dataTypeName" : "text",
+        "description" : "Additional information about the data type; this is mainly used in the application",
+        "fieldName" : "data_type_label",
+        "position" : 11,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666460,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "Total YPLLs ATD (in thousands)",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Deaths ATD: End Stage Renal Disease",
+            "count" : "1560"
+          }, {
+            "item" : "All Causes of Death",
+            "count" : "1560"
+          }, {
+            "item" : "PWD (in thousands)",
+            "count" : "1560"
+          }, {
+            "item" : "Deaths ATD: Cardiovascular Disease",
+            "count" : "1560"
+          }, {
+            "item" : "Average YPLLs ATD",
+            "count" : "780"
+          }, {
+            "item" : "Total QALYs Lost ATD (in thousands)",
+            "count" : "780"
+          }, {
+            "item" : "Number of Deaths",
+            "count" : "780"
+          }, {
+            "item" : "Total YPLLs ATD (in thousands)",
+            "count" : "780"
+          }, {
+            "item" : "Deaths per 100,000",
+            "count" : "780"
+          }, {
+            "item" : "Average QALYs Lost ATD",
+            "count" : "780"
+          } ],
+          "smallest" : "All Causes of Death",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601184,
+        "name" : "Data Value",
+        "dataTypeName" : "number",
+        "description" : "Data value (e.g., 1.09, 200, 0, etc.)",
+        "fieldName" : "data_value",
+        "position" : 12,
+        "renderTypeName" : "number",
+        "tableColumnId" : 162666459,
+        "width" : 213,
+        "cachedContents" : {
+          "non_null" : "10920",
+          "largest" : "361930",
+          "null" : "0",
+          "top" : [ {
+            "item" : "0",
+            "count" : "370"
+          }, {
+            "item" : "0.1",
+            "count" : "164"
+          }, {
+            "item" : "1",
+            "count" : "130"
+          }, {
+            "item" : "2.6",
+            "count" : "128"
+          }, {
+            "item" : "2",
+            "count" : "128"
+          }, {
+            "item" : "0.2",
+            "count" : "106"
+          }, {
+            "item" : "4",
+            "count" : "101"
+          }, {
+            "item" : "20",
+            "count" : "94"
+          }, {
+            "item" : "3",
+            "count" : "90"
+          }, {
+            "item" : "1.4",
+            "count" : "88"
+          }, {
+            "item" : "10",
+            "count" : "85"
+          }, {
+            "item" : "1.6",
+            "count" : "83"
+          }, {
+            "item" : "4.6",
+            "count" : "80"
+          }, {
+            "item" : "1.3",
+            "count" : "78"
+          }, {
+            "item" : "40",
+            "count" : "77"
+          }, {
+            "item" : "30",
+            "count" : "76"
+          }, {
+            "item" : "2.5",
+            "count" : "74"
+          }, {
+            "item" : "1.5",
+            "count" : "73"
+          }, {
+            "item" : "4.8",
+            "count" : "73"
+          }, {
+            "item" : "4.7",
+            "count" : "72"
+          } ],
+          "smallest" : "0",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : {
+          "decimalSeparator" : ".",
+          "groupSeparator" : ","
+        }
+      }, {
+        "id" : 626601185,
+        "name" : "FIPS",
+        "dataTypeName" : "text",
+        "description" : "FIPS code for location",
+        "fieldName" : "fips",
+        "position" : 13,
+        "renderTypeName" : "text",
+        "tableColumnId" : 162666469,
+        "width" : 80,
+        "cachedContents" : {
+          "non_null" : "10710",
+          "largest" : "56",
+          "null" : "210",
+          "top" : [ {
+            "item" : "16",
+            "count" : "210"
+          }, {
+            "item" : "26",
+            "count" : "210"
+          }, {
+            "item" : "42",
+            "count" : "210"
+          }, {
+            "item" : "08",
+            "count" : "210"
+          }, {
+            "item" : "49",
+            "count" : "210"
+          }, {
+            "item" : "12",
+            "count" : "210"
+          }, {
+            "item" : "54",
+            "count" : "210"
+          }, {
+            "item" : "10",
+            "count" : "210"
+          }, {
+            "item" : "06",
+            "count" : "210"
+          }, {
+            "item" : "13",
+            "count" : "210"
+          }, {
+            "item" : "28",
+            "count" : "210"
+          }, {
+            "item" : "01",
+            "count" : "210"
+          }, {
+            "item" : "47",
+            "count" : "210"
+          }, {
+            "item" : "15",
+            "count" : "210"
+          }, {
+            "item" : "55",
+            "count" : "210"
+          }, {
+            "item" : "40",
+            "count" : "210"
+          }, {
+            "item" : "39",
+            "count" : "210"
+          }, {
+            "item" : "19",
+            "count" : "210"
+          }, {
+            "item" : "23",
+            "count" : "210"
+          }, {
+            "item" : "09",
+            "count" : "210"
+          } ],
+          "smallest" : "01",
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : {
+          "decimalSeparator" : ".",
+          "groupSeparator" : ","
+        }
+      }, {
+        "id" : 626601188,
+        "name" : "Gelolocation",
+        "dataTypeName" : "point",
+        "description" : "Geolocation POINT(long, lat) values for location",
+        "fieldName" : "gelolocation",
+        "position" : 16,
+        "renderTypeName" : "point",
+        "tableColumnId" : 162666456,
+        "cachedContents" : {
+          "non_null" : "10710",
+          "null" : "210",
+          "top" : [ {
+            "item" : {
+              "coordinates" : [ -86.631861, 32.840571 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -117.071841, 39.49324 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -106.240581, 34.520881 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -99.365721, 41.641041 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -77.8607, 40.79373 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -114.36373, 43.68263 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -77.031961, 38.890371 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -84.774971, 37.64597 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -74.273691, 40.13057 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -99.42677, 31.82724 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -92.5663, 38.635791 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -71.500361, 43.65595 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -76.60926, 39.290581 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -157.857749, 21.30485 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -147.722059, 64.84508 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -81.928961, 28.93204 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -106.133611, 38.843841 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -72.649841, 41.562661 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -100.118421, 47.47532 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          }, {
+            "item" : {
+              "coordinates" : [ -120.470011, 47.522279 ],
+              "type" : "Point"
+            },
+            "count" : "210"
+          } ],
+          "count" : "10920",
+          "cardinality" : "10920"
+        },
+        "format" : { }
+      }, {
+        "id" : 626601189,
+        "name" : "Counties",
+        "dataTypeName" : "number",
+        "description" : "This column was automatically created in order to record in what polygon from the dataset 'Counties' (skr5-azej) the point in column 'gelolocation' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+        "fieldName" : ":@computed_region_skr5_azej",
+        "position" : 19,
+        "renderTypeName" : "number",
+        "tableColumnId" : 162666474,
+        "computationStrategy" : {
+          "source_columns" : [ "gelolocation" ],
+          "type" : "georegion_match_on_point",
+          "parameters" : {
+            "region" : "_skr5-azej",
+            "primary_key" : "_feature_id"
+          }
+        },
+        "format" : { }
+      }, {
+        "id" : 626601190,
+        "name" : "States",
+        "dataTypeName" : "number",
+        "description" : "This column was automatically created in order to record in what polygon from the dataset 'States' (hjsp-umg2) the point in column 'gelolocation' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+        "fieldName" : ":@computed_region_hjsp_umg2",
+        "position" : 20,
+        "renderTypeName" : "number",
+        "tableColumnId" : 162666475,
+        "computationStrategy" : {
+          "source_columns" : [ "gelolocation" ],
+          "type" : "georegion_match_on_point",
+          "parameters" : {
+            "region" : "_hjsp-umg2",
+            "primary_key" : "_feature_id"
+          }
+        },
+        "format" : { }
+      } ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Open Data Commons Attribution License",
+        "termsLink" : "http://opendatacommons.org/licenses/by/1.0/"
+      },
+      "metadata" : {
+        "custom_fields" : {
+          "Common Core" : {
+            "Contact Email" : "ddtpubsmailbox@cdc.gov",
+            "Contact Name" : "DDT Public Inquiries",
+            "Program Code" : "009:020",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "ddtpubsmailbox@cdc.gov",
+            "Contact Name" : "DDT Public Inquiries",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Dataset Information" : {
+            "Glossary/Methodology" : "https://www.cdc.gov/diabetes/burden-toolkit/docs/technical_documentation.pdf"
+          }
+        },
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "fjjr-gap9",
+        "displayName" : "CDC UserSA",
+        "screenName" : "CDC UserSA",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "fjjr-gap9",
+        "displayName" : "CDC UserSA",
+        "screenName" : "CDC UserSA",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "tags" : [ "ddt", "diabetes", "burden", "mortality", "health-related quality of life", "years of life lost", "state", "diabetes-attributable deaths", "cardiovascular disease mortality", "end-stage renal disease (esrd) deaths", "years of potential life lost (ypll)", "quality-adjusted life years (qaly)", "life expectancy", "healthy days", "unhealthy days", "premature mortality", "quality of life" ],
+      "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "nnvr-zdhw",
+      "name" : "An Investigation Into the Relationship Between Coal Workers’ Pneumoconiosis and Dust Exposure in U.S. Coal Miners",
+      "assetType" : "file",
+      "averageRating" : 0,
+      "blobFilename" : "1003.zip",
+      "blobFileSize" : 606114,
+      "blobId" : "a74d5b71-a113-4d54-895e-e78cb391a273",
+      "blobMimeType" : "application/x-zip-compressed",
+      "category" : "National Institute for Occupational Safety and Health",
+      "createdAt" : 1731527385,
+      "description" : "The National Study of Coal Workers’ Pneumoconiosis (NSCWP) is a large, continuing epidemiologic study of the respiratory health of U.S. coal miners. By using information from the study, prevalence of coal workers’ pneumoconiosis (CWP) was related to indexes of dust exposure obtained from research and compliance sampling data. Clear relationships between prevalences of both simple CWP and progressive massive fibrosis (PMF) and estimated dust exposure were seen. Additional effects independently associated with coal rank (% carbon) and age were also seen. Logistic model fitting indicated that between 2% and 12% of miners exposed to a 2-mg/m3 dust environment in bituminous coal mines would be expected to have Category 2 or greater CWP after a 40-yr working life; PMF would be expected for between 1.3% and 6.7%. The risks for anthracite miners appeared to be greater. There was a suggestion of a background level of abnormality, not associated with dust exposure, but increasing with age. Although there are certain we",
+      "diciBackend" : false,
+      "displayType" : "blob",
+      "downloadCount" : 7546,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "locked" : false,
+      "newBackend" : false,
+      "numberOfComments" : 0,
+      "oid" : 40952062,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1731527488,
+      "publicationGroup" : 19688751,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1731527385,
+      "tableId" : 19688751,
+      "totalTimesRated" : 0,
+      "viewCount" : 1927,
+      "viewLastModified" : 1788999871,
+      "viewType" : "blobby",
+      "approvals" : [ {
+        "reviewedAt" : 1731951278,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 6617053,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1731951278,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1731951278,
+          "failureCount" : 0,
+          "startedAt" : 1731951278,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "6gky-eu6y",
+          "displayName" : "kye1"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "metadata" : {
+        "custom_fields" : {
+          "Common Core" : {
+            "Contact Email" : "sa-cin-webteam@cdc.gov",
+            "Contact Name" : "Respiratory Health Division, Surveillance Branch",
+            "Program Code" : "009:034",
+            "Bureau Code" : "009:20"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "sa-cin-webteam@cdc.gov",
+            "Contact Name" : "Respiratory Health Division, Surveillance Branch",
+            "Program Code" : "009:034",
+            "Bureau Code" : "009:20"
+          }
+        },
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "p2ji-vjyr",
+        "displayName" : "GLENN DOYLE",
+        "screenName" : "GLENN DOYLE",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "p2ji-vjyr",
+        "displayName" : "GLENN DOYLE",
+        "screenName" : "GLENN DOYLE",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "flags" : [ "default", "ownerMayBeContacted" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "it4f-frdc",
+      "name" : "U.S. State Life Expectancy by Sex, 2021",
+      "assetType" : "dataset",
+      "attribution" : "NCHS/DVS",
+      "attributionLink" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/index_2021.htm",
+      "averageRating" : 0,
+      "category" : "National Center for Health Statistics",
+      "createdAt" : 1716471006,
+      "description" : "The dataset presents life expectancy at birth estimates based on annual complete period life tables for each of the 50 states and the District of Columbia (D.C.)\nin 2021 for the total, male and female populations.",
+      "diciBackend" : false,
+      "displayType" : "table",
+      "downloadCount" : 9700,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "licenseId" : "USGOV_WORKS",
+      "locked" : false,
+      "newBackend" : true,
+      "numberOfComments" : 0,
+      "oid" : 40583785,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1726050673,
+      "publicationGroup" : 19531951,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1726050667,
+      "tableId" : 19531951,
+      "totalTimesRated" : 0,
+      "viewCount" : 6303,
+      "viewLastModified" : 1790117891,
+      "viewType" : "tabular",
+      "approvals" : [ {
+        "reviewedAt" : 1726050674,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 6546057,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1726050674,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1726050674,
+          "failureCount" : 0,
+          "startedAt" : 1726050674,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "6sxa-reak",
+          "displayName" : "NCHS"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ {
+        "id" : 599244466,
+        "name" : "State",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "area",
+        "position" : 1,
+        "renderTypeName" : "text",
+        "tableColumnId" : 154817077,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "Wyoming",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Oklahoma",
+            "count" : "3"
+          }, {
+            "item" : "Colorado",
+            "count" : "3"
+          }, {
+            "item" : "North Carolina",
+            "count" : "3"
+          }, {
+            "item" : "Mississippi",
+            "count" : "3"
+          }, {
+            "item" : "Florida",
+            "count" : "3"
+          }, {
+            "item" : "Vermont",
+            "count" : "3"
+          }, {
+            "item" : "Delaware",
+            "count" : "3"
+          }, {
+            "item" : "Nevada",
+            "count" : "3"
+          }, {
+            "item" : "Louisiana",
+            "count" : "3"
+          }, {
+            "item" : "New York",
+            "count" : "3"
+          }, {
+            "item" : "West Virginia",
+            "count" : "3"
+          }, {
+            "item" : "New Jersey",
+            "count" : "3"
+          }, {
+            "item" : "South Carolina",
+            "count" : "3"
+          }, {
+            "item" : "Hawaii",
+            "count" : "3"
+          }, {
+            "item" : "New Mexico",
+            "count" : "3"
+          }, {
+            "item" : "Arkansas",
+            "count" : "3"
+          }, {
+            "item" : "Missouri",
+            "count" : "3"
+          }, {
+            "item" : "Connecticut",
+            "count" : "3"
+          }, {
+            "item" : "South Dakota",
+            "count" : "3"
+          }, {
+            "item" : "District of Columbia",
+            "count" : "3"
+          } ],
+          "smallest" : "Alabama",
+          "count" : "153",
+          "cardinality" : "51"
+        },
+        "format" : { }
+      }, {
+        "id" : 599244464,
+        "name" : "Sex",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "sex",
+        "position" : 2,
+        "renderTypeName" : "text",
+        "tableColumnId" : 154817075,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "Total",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Total",
+            "count" : "51"
+          }, {
+            "item" : "Male",
+            "count" : "51"
+          }, {
+            "item" : "Female",
+            "count" : "51"
+          } ],
+          "smallest" : "Female",
+          "count" : "153",
+          "cardinality" : "3"
+        },
+        "format" : { }
+      }, {
+        "id" : 599244465,
+        "name" : "LE",
+        "dataTypeName" : "number",
+        "description" : "",
+        "fieldName" : "leb",
+        "position" : 3,
+        "renderTypeName" : "number",
+        "tableColumnId" : 154817076,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "83.1",
+          "null" : "0",
+          "top" : [ {
+            "item" : "76.3",
+            "count" : "6"
+          }, {
+            "item" : "75.0",
+            "count" : "4"
+          }, {
+            "item" : "75.3",
+            "count" : "4"
+          }, {
+            "item" : "79.3",
+            "count" : "3"
+          }, {
+            "item" : "72.0",
+            "count" : "3"
+          }, {
+            "item" : "78.5",
+            "count" : "3"
+          }, {
+            "item" : "74.3",
+            "count" : "3"
+          }, {
+            "item" : "78.3",
+            "count" : "3"
+          }, {
+            "item" : "77.8",
+            "count" : "3"
+          }, {
+            "item" : "77.7",
+            "count" : "3"
+          }, {
+            "item" : "74.2",
+            "count" : "3"
+          }, {
+            "item" : "78.2",
+            "count" : "3"
+          }, {
+            "item" : "77.5",
+            "count" : "2"
+          }, {
+            "item" : "69.4",
+            "count" : "2"
+          }, {
+            "item" : "75.9",
+            "count" : "2"
+          }, {
+            "item" : "71.6",
+            "count" : "2"
+          }, {
+            "item" : "79.4",
+            "count" : "2"
+          }, {
+            "item" : "77.2",
+            "count" : "2"
+          }, {
+            "item" : "76.7",
+            "count" : "2"
+          }, {
+            "item" : "77.0",
+            "count" : "2"
+          } ],
+          "smallest" : "67.7",
+          "count" : "153",
+          "cardinality" : "94"
+        },
+        "format" : {
+          "decimalSeparator" : ".",
+          "groupSeparator" : ","
+        }
+      }, {
+        "id" : 599244463,
+        "name" : "SE",
+        "dataTypeName" : "number",
+        "description" : "",
+        "fieldName" : "se",
+        "position" : 4,
+        "renderTypeName" : "number",
+        "tableColumnId" : 154817074,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "0.281",
+          "null" : "0",
+          "top" : [ {
+            "item" : "0.060",
+            "count" : "4"
+          }, {
+            "item" : "0.065",
+            "count" : "4"
+          }, {
+            "item" : "0.077",
+            "count" : "4"
+          }, {
+            "item" : "0.074",
+            "count" : "3"
+          }, {
+            "item" : "0.067",
+            "count" : "3"
+          }, {
+            "item" : "0.059",
+            "count" : "3"
+          }, {
+            "item" : "0.083",
+            "count" : "3"
+          }, {
+            "item" : "0.105",
+            "count" : "3"
+          }, {
+            "item" : "0.045",
+            "count" : "3"
+          }, {
+            "item" : "0.058",
+            "count" : "3"
+          }, {
+            "item" : "0.057",
+            "count" : "3"
+          }, {
+            "item" : "0.092",
+            "count" : "2"
+          }, {
+            "item" : "0.113",
+            "count" : "2"
+          }, {
+            "item" : "0.044",
+            "count" : "2"
+          }, {
+            "item" : "0.275",
+            "count" : "2"
+          }, {
+            "item" : "0.054",
+            "count" : "2"
+          }, {
+            "item" : "0.089",
+            "count" : "2"
+          }, {
+            "item" : "0.069",
+            "count" : "2"
+          }, {
+            "item" : "0.101",
+            "count" : "2"
+          }, {
+            "item" : "0.098",
+            "count" : "2"
+          } ],
+          "smallest" : "0.023",
+          "count" : "153",
+          "cardinality" : "101"
+        },
+        "format" : {
+          "decimalSeparator" : ".",
+          "groupSeparator" : ","
+        }
+      }, {
+        "id" : 599244462,
+        "name" : "Quartile",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "quartile",
+        "position" : 5,
+        "renderTypeName" : "text",
+        "tableColumnId" : 154817073,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "80.6 - 83.1",
+          "null" : "0",
+          "top" : [ {
+            "item" : "67.7 - 71.8",
+            "count" : "14"
+          }, {
+            "item" : "74.2 - 77.5",
+            "count" : "14"
+          }, {
+            "item" : "76.4 - 77.8",
+            "count" : "13"
+          }, {
+            "item" : "77.6 - 79.3",
+            "count" : "13"
+          }, {
+            "item" : "74.6 - 76.3",
+            "count" : "13"
+          }, {
+            "item" : "70.9 - 74.5",
+            "count" : "13"
+          }, {
+            "item" : "73.6 - 75.3",
+            "count" : "13"
+          }, {
+            "item" : "71.9 - 73.5",
+            "count" : "12"
+          }, {
+            "item" : "75.4 - 77.0",
+            "count" : "12"
+          }, {
+            "item" : "79.4 - 80.5",
+            "count" : "12"
+          }, {
+            "item" : "77.9 - 79.9",
+            "count" : "12"
+          }, {
+            "item" : "80.6 - 83.1",
+            "count" : "12"
+          } ],
+          "smallest" : "67.7 - 71.8",
+          "count" : "153",
+          "cardinality" : "12"
+        },
+        "format" : { }
+      } ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Public Domain U.S. Government",
+        "termsLink" : "https://www.usa.gov/government-works"
+      },
+      "metadata" : {
+        "custom_fields" : {
+          "Data Quality" : {
+            "Suggested Citation" : "National Center for Health Statistics. U.S. State Life Expectancy by Sex, 2021. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/it4f-frdc."
+          },
+          "Common Core" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Homepage" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/index_2021.htm",
+            "Contact Name" : "National Center for Health Statistics",
+            "Issued" : "2024-09-11",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2021-01-01/2021-12-31",
+            "Program Code" : "009:020",
+            "Geographic Coverage" : "United States",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Geographic Name" : "United States",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2021-01-01/2021-12-31",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          }
+        },
+        "rowLabel" : "State Life Expectancy for total population, male, or female",
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "6sxa-reak",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "6sxa-reak",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "tags" : [ "nchs", "united states", "state", "life expectancy", "nvss", "mortality", "deaths", "sex" ],
+      "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "ss2j-8ajj",
+      "name" : "U.S. State Life Expectancy by Sex, 2020",
+      "assetType" : "dataset",
+      "attribution" : "NCHS/DVS",
+      "attributionLink" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/index_2020.htm",
+      "averageRating" : 0,
+      "category" : "National Center for Health Statistics",
+      "createdAt" : 1662041089,
+      "description" : "The dataset presents life expectancy at birth estimates based on annual complete period life tables for each of the 50 states and the District of Columbia (D.C.)\nin 2020 for the total, male and female populations.",
+      "diciBackend" : false,
+      "displayType" : "table",
+      "downloadCount" : 16735,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "licenseId" : "USGOV_WORKS",
+      "locked" : false,
+      "newBackend" : true,
+      "numberOfComments" : 0,
+      "oid" : 38834280,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1662041976,
+      "publicationGroup" : 18856606,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1662041970,
+      "tableId" : 18856606,
+      "totalTimesRated" : 0,
+      "viewCount" : 10467,
+      "viewLastModified" : 1790119140,
+      "viewType" : "tabular",
+      "approvals" : [ {
+        "reviewedAt" : 1662041976,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 4955504,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1662041976,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1662041976,
+          "failureCount" : 0,
+          "startedAt" : 1662041976,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "5zyf-xatt",
+          "displayName" : "RVZ0@cdc.gov"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ {
+        "id" : 565274391,
+        "name" : "State",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "state",
+        "position" : 1,
+        "renderTypeName" : "text",
+        "tableColumnId" : 143506972,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "Wyoming",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Kansas",
+            "count" : "3"
+          }, {
+            "item" : "Texas",
+            "count" : "3"
+          }, {
+            "item" : "Oregon",
+            "count" : "3"
+          }, {
+            "item" : "Idaho",
+            "count" : "3"
+          }, {
+            "item" : "Alaska",
+            "count" : "3"
+          }, {
+            "item" : "Alabama",
+            "count" : "3"
+          }, {
+            "item" : "United States",
+            "count" : "3"
+          }, {
+            "item" : "Oklahoma",
+            "count" : "3"
+          }, {
+            "item" : "North Carolina",
+            "count" : "3"
+          }, {
+            "item" : "Colorado",
+            "count" : "3"
+          }, {
+            "item" : "Mississippi",
+            "count" : "3"
+          }, {
+            "item" : "Florida",
+            "count" : "3"
+          }, {
+            "item" : "Vermont",
+            "count" : "3"
+          }, {
+            "item" : "Delaware",
+            "count" : "3"
+          }, {
+            "item" : "Nevada",
+            "count" : "3"
+          }, {
+            "item" : "Louisiana",
+            "count" : "3"
+          }, {
+            "item" : "New York",
+            "count" : "3"
+          }, {
+            "item" : "West Virginia",
+            "count" : "3"
+          }, {
+            "item" : "South Carolina",
+            "count" : "3"
+          }, {
+            "item" : "New Jersey",
+            "count" : "3"
+          } ],
+          "smallest" : "Alabama",
+          "count" : "156",
+          "cardinality" : "52"
+        },
+        "format" : { }
+      }, {
+        "id" : 565274392,
+        "name" : "Sex",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "sex",
+        "position" : 2,
+        "renderTypeName" : "text",
+        "tableColumnId" : 143506973,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "Total",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Total",
+            "count" : "52"
+          }, {
+            "item" : "Male",
+            "count" : "52"
+          }, {
+            "item" : "Female",
+            "count" : "52"
+          } ],
+          "smallest" : "Female",
+          "count" : "156",
+          "cardinality" : "3"
+        },
+        "format" : { }
+      }, {
+        "id" : 565274393,
+        "name" : "LE",
+        "dataTypeName" : "number",
+        "description" : "",
+        "fieldName" : "le",
+        "position" : 3,
+        "renderTypeName" : "number",
+        "tableColumnId" : 143506974,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "83.8",
+          "null" : "0",
+          "top" : [ {
+            "item" : "73.8",
+            "count" : "5"
+          }, {
+            "item" : "76.8",
+            "count" : "5"
+          }, {
+            "item" : "79.2",
+            "count" : "4"
+          }, {
+            "item" : "76.4",
+            "count" : "4"
+          }, {
+            "item" : "79",
+            "count" : "4"
+          }, {
+            "item" : "76.1",
+            "count" : "4"
+          }, {
+            "item" : "74.2",
+            "count" : "4"
+          }, {
+            "item" : "76.3",
+            "count" : "4"
+          }, {
+            "item" : "76.5",
+            "count" : "3"
+          }, {
+            "item" : "77.5",
+            "count" : "3"
+          }, {
+            "item" : "78.8",
+            "count" : "3"
+          }, {
+            "item" : "76.9",
+            "count" : "3"
+          }, {
+            "item" : "76.7",
+            "count" : "3"
+          }, {
+            "item" : "80.7",
+            "count" : "3"
+          }, {
+            "item" : "77.7",
+            "count" : "3"
+          }, {
+            "item" : "75.2",
+            "count" : "3"
+          }, {
+            "item" : "74.8",
+            "count" : "2"
+          }, {
+            "item" : "77",
+            "count" : "2"
+          }, {
+            "item" : "81.3",
+            "count" : "2"
+          }, {
+            "item" : "75.6",
+            "count" : "2"
+          } ],
+          "smallest" : "68.6",
+          "count" : "156",
+          "cardinality" : "87"
+        },
+        "format" : { }
+      }, {
+        "id" : 565274389,
+        "name" : "SE",
+        "dataTypeName" : "number",
+        "description" : "",
+        "fieldName" : "se",
+        "position" : 4,
+        "renderTypeName" : "number",
+        "tableColumnId" : 143506970,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "0.275",
+          "null" : "3",
+          "top" : [ {
+            "item" : "0.059",
+            "count" : "6"
+          }, {
+            "item" : "0.067",
+            "count" : "4"
+          }, {
+            "item" : "0.102",
+            "count" : "4"
+          }, {
+            "item" : "0.045",
+            "count" : "3"
+          }, {
+            "item" : "0.072",
+            "count" : "3"
+          }, {
+            "item" : "0.087",
+            "count" : "3"
+          }, {
+            "item" : "0.074",
+            "count" : "3"
+          }, {
+            "item" : "0.058",
+            "count" : "3"
+          }, {
+            "item" : "0.17",
+            "count" : "3"
+          }, {
+            "item" : "0.04",
+            "count" : "3"
+          }, {
+            "item" : "0.099",
+            "count" : "3"
+          }, {
+            "item" : "0.078",
+            "count" : "3"
+          }, {
+            "item" : "0.07",
+            "count" : "2"
+          }, {
+            "item" : "0.117",
+            "count" : "2"
+          }, {
+            "item" : "0.066",
+            "count" : "2"
+          }, {
+            "item" : "0.083",
+            "count" : "2"
+          }, {
+            "item" : "0.145",
+            "count" : "2"
+          }, {
+            "item" : "0.109",
+            "count" : "2"
+          }, {
+            "item" : "0.088",
+            "count" : "2"
+          }, {
+            "item" : "0.032",
+            "count" : "2"
+          } ],
+          "smallest" : "0.022",
+          "count" : "156",
+          "cardinality" : "102"
+        },
+        "format" : { }
+      }, {
+        "id" : 565274390,
+        "name" : "Quartile",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "quartile",
+        "position" : 5,
+        "renderTypeName" : "text",
+        "tableColumnId" : 143506971,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "80.0 - 83.8",
+          "null" : "0",
+          "top" : [ {
+            "item" : "75.4 - 76.8",
+            "count" : "15"
+          }, {
+            "item" : "78.3 - 79.6",
+            "count" : "14"
+          }, {
+            "item" : "71.9 - 75.3",
+            "count" : "14"
+          }, {
+            "item" : "72.5 - 74.0",
+            "count" : "13"
+          }, {
+            "item" : "75.5 - 77.6",
+            "count" : "13"
+          }, {
+            "item" : "75.2 - 78.2",
+            "count" : "13"
+          }, {
+            "item" : "68.6 - 72.4",
+            "count" : "13"
+          }, {
+            "item" : "78.1 - 80.7",
+            "count" : "13"
+          }, {
+            "item" : "80.0 - 83.8",
+            "count" : "12"
+          }, {
+            "item" : "79.7 - 80.7",
+            "count" : "12"
+          }, {
+            "item" : "74.1 - 75.4",
+            "count" : "12"
+          }, {
+            "item" : "76.9 - 78.0",
+            "count" : "9"
+          }, {
+            "item" : "*",
+            "count" : "3"
+          } ],
+          "smallest" : "*",
+          "count" : "156",
+          "cardinality" : "13"
+        },
+        "format" : { }
+      } ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Public Domain U.S. Government",
+        "termsLink" : "https://www.usa.gov/government-works"
+      },
+      "metadata" : {
+        "custom_fields" : {
+          "Data Quality" : {
+            "Suggested Citation" : "National Center for Health Statistics. U.S. State Life Expectancy by Sex, 2020. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/ss2j-8ajj."
+          },
+          "Common Core" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Homepage" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/index_2020.htm",
+            "Contact Name" : "National Center for Health Statistics",
+            "Issued" : "2022-09-01",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2020-01-01/2020-12-31",
+            "Program Code" : "009:020",
+            "Geographic Coverage" : "United States",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Geographic Name" : "United States",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2020-01-01/2020-12-31",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          }
+        },
+        "rowLabel" : "State Life Expectancy for total population, male, or female",
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "5zyf-xatt",
+        "displayName" : "RVZ0@cdc.gov",
+        "screenName" : "RVZ0@cdc.gov",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "5zyf-xatt",
+        "displayName" : "RVZ0@cdc.gov",
+        "screenName" : "RVZ0@cdc.gov",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "tags" : [ "nchs", "united states", "state", "life expectancy", "nvss", "mortality", "deaths", "sex" ],
+      "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "ncvk-7amm",
+      "name" : "U.S. State Life Expectancy by Sex, 2019",
+      "assetType" : "dataset",
+      "attribution" : "NCHS/DVS",
+      "attributionLink" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/index_2019.htm",
+      "averageRating" : 0,
+      "category" : "National Center for Health Statistics",
+      "createdAt" : 1643904067,
+      "description" : "The dataset presents life expectancy at birth estimates based on annual complete period life tables for each of the 50 states and the District of Columbia (D.C.)\nin 2019 for the total, male and female populations.",
+      "diciBackend" : false,
+      "displayType" : "table",
+      "downloadCount" : 4162,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "licenseId" : "USGOV_WORKS",
+      "locked" : false,
+      "newBackend" : true,
+      "numberOfComments" : 0,
+      "oid" : 38162904,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1643905143,
+      "publicationGroup" : 18584980,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1643905240,
+      "tableId" : 18584980,
+      "totalTimesRated" : 0,
+      "viewCount" : 5098,
+      "viewLastModified" : 1790117846,
+      "viewType" : "tabular",
+      "approvals" : [ {
+        "reviewedAt" : 1644469209,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 4426105,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1644469209,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1644469210,
+          "failureCount" : 0,
+          "startedAt" : 1644469209,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "xfvr-ns68",
+          "displayName" : "NCHS"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ {
+        "id" : 555321358,
+        "name" : "State",
+        "dataTypeName" : "text",
+        "description" : "Jurisdiction of residence",
+        "fieldName" : "state",
+        "position" : 1,
+        "renderTypeName" : "text",
+        "tableColumnId" : 140785180,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "Wyoming",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Kansas",
+            "count" : "3"
+          }, {
+            "item" : "Texas",
+            "count" : "3"
+          }, {
+            "item" : "Oregon",
+            "count" : "3"
+          }, {
+            "item" : "Idaho",
+            "count" : "3"
+          }, {
+            "item" : "Alabama",
+            "count" : "3"
+          }, {
+            "item" : "Alaska",
+            "count" : "3"
+          }, {
+            "item" : "United States",
+            "count" : "3"
+          }, {
+            "item" : "Oklahoma",
+            "count" : "3"
+          }, {
+            "item" : "North Carolina",
+            "count" : "3"
+          }, {
+            "item" : "Colorado",
+            "count" : "3"
+          }, {
+            "item" : "Mississippi",
+            "count" : "3"
+          }, {
+            "item" : "Florida",
+            "count" : "3"
+          }, {
+            "item" : "Delaware",
+            "count" : "3"
+          }, {
+            "item" : "Vermont",
+            "count" : "3"
+          }, {
+            "item" : "Louisiana",
+            "count" : "3"
+          }, {
+            "item" : "Nevada",
+            "count" : "3"
+          }, {
+            "item" : "New York",
+            "count" : "3"
+          }, {
+            "item" : "West Virginia",
+            "count" : "3"
+          }, {
+            "item" : "South Carolina",
+            "count" : "3"
+          }, {
+            "item" : "New Jersey",
+            "count" : "3"
+          } ],
+          "smallest" : "Alabama",
+          "count" : "156",
+          "cardinality" : "52"
+        },
+        "format" : { }
+      }, {
+        "id" : 555321357,
+        "name" : "Sex",
+        "dataTypeName" : "text",
+        "description" : "Sex",
+        "fieldName" : "sex",
+        "position" : 2,
+        "renderTypeName" : "text",
+        "tableColumnId" : 140785179,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "Total",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Total",
+            "count" : "52"
+          }, {
+            "item" : "Male",
+            "count" : "52"
+          }, {
+            "item" : "Female",
+            "count" : "52"
+          } ],
+          "smallest" : "Female",
+          "count" : "156",
+          "cardinality" : "3"
+        },
+        "format" : { }
+      }, {
+        "id" : 555321356,
+        "name" : "LEB",
+        "dataTypeName" : "number",
+        "description" : "Life expectancy at birth",
+        "fieldName" : "leb",
+        "position" : 3,
+        "renderTypeName" : "number",
+        "tableColumnId" : 140785178,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "83.9",
+          "null" : "0",
+          "top" : [ {
+            "item" : "78",
+            "count" : "6"
+          }, {
+            "item" : "81.5",
+            "count" : "5"
+          }, {
+            "item" : "79.5",
+            "count" : "4"
+          }, {
+            "item" : "80.9",
+            "count" : "4"
+          }, {
+            "item" : "78.4",
+            "count" : "4"
+          }, {
+            "item" : "78.3",
+            "count" : "4"
+          }, {
+            "item" : "75.7",
+            "count" : "4"
+          }, {
+            "item" : "76.3",
+            "count" : "3"
+          }, {
+            "item" : "80.1",
+            "count" : "3"
+          }, {
+            "item" : "80.8",
+            "count" : "3"
+          }, {
+            "item" : "80.4",
+            "count" : "3"
+          }, {
+            "item" : "76.9",
+            "count" : "3"
+          }, {
+            "item" : "78.8",
+            "count" : "3"
+          }, {
+            "item" : "78.2",
+            "count" : "3"
+          }, {
+            "item" : "79",
+            "count" : "3"
+          }, {
+            "item" : "81.6",
+            "count" : "3"
+          }, {
+            "item" : "76.1",
+            "count" : "3"
+          }, {
+            "item" : "77.6",
+            "count" : "3"
+          }, {
+            "item" : "75.8",
+            "count" : "3"
+          }, {
+            "item" : "75.6",
+            "count" : "3"
+          } ],
+          "smallest" : "71.2",
+          "count" : "156",
+          "cardinality" : "83"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      }, {
+        "id" : 555321355,
+        "name" : "SE",
+        "dataTypeName" : "number",
+        "description" : "Life expectancy Standard Error",
+        "fieldName" : "se",
+        "position" : 4,
+        "renderTypeName" : "number",
+        "tableColumnId" : 140785177,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "0.279",
+          "null" : "3",
+          "top" : [ {
+            "item" : "0.059",
+            "count" : "5"
+          }, {
+            "item" : "0.082",
+            "count" : "4"
+          }, {
+            "item" : "0.075",
+            "count" : "4"
+          }, {
+            "item" : "0.066",
+            "count" : "4"
+          }, {
+            "item" : "0.078",
+            "count" : "3"
+          }, {
+            "item" : "0.057",
+            "count" : "3"
+          }, {
+            "item" : "0.114",
+            "count" : "3"
+          }, {
+            "item" : "0.045",
+            "count" : "3"
+          }, {
+            "item" : "0.101",
+            "count" : "2"
+          }, {
+            "item" : "0.099",
+            "count" : "2"
+          }, {
+            "item" : "0.097",
+            "count" : "2"
+          }, {
+            "item" : "0.153",
+            "count" : "2"
+          }, {
+            "item" : "0.07",
+            "count" : "2"
+          }, {
+            "item" : "0.098",
+            "count" : "2"
+          }, {
+            "item" : "0.073",
+            "count" : "2"
+          }, {
+            "item" : "0.077",
+            "count" : "2"
+          }, {
+            "item" : "0.119",
+            "count" : "2"
+          }, {
+            "item" : "0.032",
+            "count" : "2"
+          }, {
+            "item" : "0.086",
+            "count" : "2"
+          }, {
+            "item" : "0.065",
+            "count" : "2"
+          } ],
+          "smallest" : "0.022",
+          "count" : "156",
+          "cardinality" : "109"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      }, {
+        "id" : 555321354,
+        "name" : "Quartile",
+        "dataTypeName" : "text",
+        "description" : "Life Expectancy Range",
+        "fieldName" : "quartile",
+        "position" : 5,
+        "renderTypeName" : "text",
+        "tableColumnId" : 140785176,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "81.8 - 83.9",
+          "null" : "0",
+          "top" : [ {
+            "item" : "79.5 - 80.9",
+            "count" : "14"
+          }, {
+            "item" : "76.1 - 77.1",
+            "count" : "13"
+          }, {
+            "item" : "81.8 - 83.9",
+            "count" : "13"
+          }, {
+            "item" : "79.9 - 80.9",
+            "count" : "13"
+          }, {
+            "item" : "77.2 - 78.4",
+            "count" : "13"
+          }, {
+            "item" : "81.0 - 81.7",
+            "count" : "13"
+          }, {
+            "item" : "78.4 - 79.4",
+            "count" : "13"
+          }, {
+            "item" : "74.5 - 76.0",
+            "count" : "13"
+          }, {
+            "item" : "71.2 - 74.4",
+            "count" : "12"
+          }, {
+            "item" : "77.0 - 78.3",
+            "count" : "12"
+          }, {
+            "item" : "74.4 - 76.9",
+            "count" : "12"
+          }, {
+            "item" : "77.3 - 79.8",
+            "count" : "12"
+          }, {
+            "item" : "*",
+            "count" : "3"
+          } ],
+          "smallest" : "*",
+          "count" : "156",
+          "cardinality" : "13"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      } ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Public Domain U.S. Government",
+        "termsLink" : "https://www.usa.gov/government-works"
+      },
+      "metadata" : {
+        "custom_fields" : {
+          "Data Quality" : {
+            "Suggested Citation" : "National Center for Health Statistics. U.S. State Life Expectancy by Sex, 2019. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/ncvk-7amm."
+          },
+          "Common Core" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Homepage" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/index_2019.htm",
+            "Contact Name" : "National Center for Health Statistics",
+            "Issued" : "2022-02-03",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2019-01-01/2019-12-31",
+            "Program Code" : "009:020",
+            "Geographic Coverage" : "United States",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Geographic Name" : "United States",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2019-01-01/2019-12-31",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          }
+        },
+        "rowLabel" : "State Life Expectancy for total population, male, or female",
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "xfvr-ns68",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "xfvr-ns68",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "tags" : [ "nchs", "united states", "state", "life expectancy", "nvss", "mortality", "deaths", "sex" ],
+      "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "a5a8-jsrq",
+      "name" : "U.S. State Life Expectancy by Sex, 2018",
+      "assetType" : "dataset",
+      "attribution" : "NCHS/DVS",
+      "attributionLink" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/",
+      "averageRating" : 0,
+      "category" : "National Center for Health Statistics",
+      "createdAt" : 1617634604,
+      "description" : "The dataset presents life expectancy at birth estimates based on annual complete period life tables for each of the 50 states and the District of Columbia (D.C.)\nin 2018 for the total, male and female populations.",
+      "diciBackend" : false,
+      "displayType" : "table",
+      "downloadCount" : 5032,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "licenseId" : "USGOV_WORKS",
+      "locked" : false,
+      "newBackend" : true,
+      "numberOfComments" : 0,
+      "oid" : 36942856,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1617646815,
+      "publicationGroup" : 18196481,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1643905262,
+      "tableId" : 18196481,
+      "totalTimesRated" : 0,
+      "viewCount" : 5392,
+      "viewLastModified" : 1790121079,
+      "viewType" : "tabular",
+      "approvals" : [ {
+        "reviewedAt" : 1620926960,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 3610545,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1620926960,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1620926960,
+          "failureCount" : 0,
+          "startedAt" : 1620926960,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "xfvr-ns68",
+          "displayName" : "NCHS"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ {
+        "id" : 534746590,
+        "name" : "State",
+        "dataTypeName" : "text",
+        "description" : "Jurisdiction of residence",
+        "fieldName" : "state",
+        "position" : 1,
+        "renderTypeName" : "text",
+        "tableColumnId" : 134843236,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "Wyoming",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Oregon",
+            "count" : "3"
+          }, {
+            "item" : "Texas",
+            "count" : "3"
+          }, {
+            "item" : "Idaho",
+            "count" : "3"
+          }, {
+            "item" : "Alaska",
+            "count" : "3"
+          }, {
+            "item" : "Alabama",
+            "count" : "3"
+          }, {
+            "item" : "United States",
+            "count" : "3"
+          }, {
+            "item" : "Oklahoma",
+            "count" : "3"
+          }, {
+            "item" : "Colorado",
+            "count" : "3"
+          }, {
+            "item" : "North Carolina",
+            "count" : "3"
+          }, {
+            "item" : "Mississippi",
+            "count" : "3"
+          }, {
+            "item" : "Florida",
+            "count" : "3"
+          }, {
+            "item" : "Vermont",
+            "count" : "3"
+          }, {
+            "item" : "Delaware",
+            "count" : "3"
+          }, {
+            "item" : "Nevada",
+            "count" : "3"
+          }, {
+            "item" : "Louisiana",
+            "count" : "3"
+          }, {
+            "item" : "New York",
+            "count" : "3"
+          }, {
+            "item" : "West Virginia",
+            "count" : "3"
+          }, {
+            "item" : "New Jersey",
+            "count" : "3"
+          }, {
+            "item" : "South Carolina",
+            "count" : "3"
+          }, {
+            "item" : "Kansas",
+            "count" : "3"
+          } ],
+          "smallest" : "Alabama",
+          "count" : "156",
+          "cardinality" : "52"
+        },
+        "format" : { }
+      }, {
+        "id" : 534746589,
+        "name" : "Sex",
+        "dataTypeName" : "text",
+        "description" : "Sex",
+        "fieldName" : "sex",
+        "position" : 2,
+        "renderTypeName" : "text",
+        "tableColumnId" : 134843235,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "Total",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Total",
+            "count" : "52"
+          }, {
+            "item" : "Male",
+            "count" : "52"
+          }, {
+            "item" : "Female",
+            "count" : "52"
+          } ],
+          "smallest" : "Female",
+          "count" : "156",
+          "cardinality" : "3"
+        },
+        "format" : { }
+      }, {
+        "id" : 534746588,
+        "name" : "LEB",
+        "dataTypeName" : "number",
+        "description" : "Life expectancy at birth",
+        "fieldName" : "leb",
+        "position" : 3,
+        "renderTypeName" : "number",
+        "tableColumnId" : 134843234,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "84.0",
+          "null" : "0",
+          "top" : [ {
+            "item" : "79.3",
+            "count" : "7"
+          }, {
+            "item" : "76.8",
+            "count" : "5"
+          }, {
+            "item" : "77.7",
+            "count" : "5"
+          }, {
+            "item" : "78.1",
+            "count" : "4"
+          }, {
+            "item" : "80.5",
+            "count" : "4"
+          }, {
+            "item" : "78.0",
+            "count" : "4"
+          }, {
+            "item" : "77.9",
+            "count" : "4"
+          }, {
+            "item" : "78.7",
+            "count" : "3"
+          }, {
+            "item" : "77.2",
+            "count" : "3"
+          }, {
+            "item" : "78.4",
+            "count" : "3"
+          }, {
+            "item" : "81.3",
+            "count" : "3"
+          }, {
+            "item" : "76.0",
+            "count" : "3"
+          }, {
+            "item" : "81.5",
+            "count" : "3"
+          }, {
+            "item" : "75.6",
+            "count" : "3"
+          }, {
+            "item" : "81.6",
+            "count" : "3"
+          }, {
+            "item" : "76.2",
+            "count" : "3"
+          }, {
+            "item" : "76.5",
+            "count" : "3"
+          }, {
+            "item" : "80.8",
+            "count" : "3"
+          }, {
+            "item" : "75.4",
+            "count" : "2"
+          }, {
+            "item" : "79.7",
+            "count" : "2"
+          } ],
+          "smallest" : "71.7",
+          "count" : "156",
+          "cardinality" : "80"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      }, {
+        "id" : 534746591,
+        "name" : "SE",
+        "dataTypeName" : "number",
+        "description" : "Life expectancy Standard Error",
+        "fieldName" : "se",
+        "position" : 4,
+        "renderTypeName" : "number",
+        "tableColumnId" : 134843237,
+        "cachedContents" : {
+          "non_null" : "153",
+          "largest" : "0.272",
+          "null" : "3",
+          "top" : [ {
+            "item" : "0.075",
+            "count" : "4"
+          }, {
+            "item" : "0.059",
+            "count" : "4"
+          }, {
+            "item" : "0.058",
+            "count" : "4"
+          }, {
+            "item" : "0.057",
+            "count" : "3"
+          }, {
+            "item" : "0.099",
+            "count" : "3"
+          }, {
+            "item" : "0.067",
+            "count" : "3"
+          }, {
+            "item" : "0.066",
+            "count" : "3"
+          }, {
+            "item" : "0.087",
+            "count" : "3"
+          }, {
+            "item" : "0.106",
+            "count" : "3"
+          }, {
+            "item" : "0.046",
+            "count" : "2"
+          }, {
+            "item" : "0.119",
+            "count" : "2"
+          }, {
+            "item" : "0.105",
+            "count" : "2"
+          }, {
+            "item" : "0.138",
+            "count" : "2"
+          }, {
+            "item" : "0.076",
+            "count" : "2"
+          }, {
+            "item" : "0.154",
+            "count" : "2"
+          }, {
+            "item" : "0.065",
+            "count" : "2"
+          }, {
+            "item" : "0.245",
+            "count" : "2"
+          }, {
+            "item" : "0.091",
+            "count" : "2"
+          }, {
+            "item" : "0.117",
+            "count" : "2"
+          }, {
+            "item" : "0.047",
+            "count" : "2"
+          } ],
+          "smallest" : "0.021",
+          "count" : "156",
+          "cardinality" : "109"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      }, {
+        "id" : 534746592,
+        "name" : "Quartile",
+        "dataTypeName" : "text",
+        "description" : "Life Expectancy Range",
+        "fieldName" : "quartile",
+        "position" : 5,
+        "renderTypeName" : "text",
+        "tableColumnId" : 134843238,
+        "cachedContents" : {
+          "non_null" : "156",
+          "largest" : "81.8 - 84.0",
+          "null" : "0",
+          "top" : [ {
+            "item" : "74.4 - 77.2",
+            "count" : "14"
+          }, {
+            "item" : "81.0 - 81.7",
+            "count" : "14"
+          }, {
+            "item" : "71.7 - 74.5",
+            "count" : "13"
+          }, {
+            "item" : "78.7 - 79.3",
+            "count" : "13"
+          }, {
+            "item" : "77.3 -79.9",
+            "count" : "13"
+          }, {
+            "item" : "74.6 - 76.0",
+            "count" : "13"
+          }, {
+            "item" : "79.8 - 81.1",
+            "count" : "13"
+          }, {
+            "item" : "76.1 - 77.0",
+            "count" : "13"
+          }, {
+            "item" : "77.1 - 78.4",
+            "count" : "12"
+          }, {
+            "item" : "77.3 - 78.6",
+            "count" : "12"
+          }, {
+            "item" : "79.4 - 81.0",
+            "count" : "12"
+          }, {
+            "item" : "81.8 - 84.0",
+            "count" : "11"
+          }, {
+            "item" : "*",
+            "count" : "3"
+          } ],
+          "smallest" : "*",
+          "count" : "156",
+          "cardinality" : "13"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      } ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Public Domain U.S. Government",
+        "termsLink" : "https://www.usa.gov/government-works"
+      },
+      "metadata" : {
+        "custom_fields" : {
+          "Data Quality" : {
+            "Suggested Citation" : " National Center for Health Statistics. U.S. State Life Expectancy by Sex, 2018. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/a5a8-jsrq.",
+            "Geographic Coverage" : "United States"
+          },
+          "Common Core" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Homepage" : "https://www.cdc.gov/nchs/data-visualization/state-life-expectancy/",
+            "Contact Name" : "National Center for Health Statistics",
+            "Issued" : "2021-04-05",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2018-01-01/2018-12-31",
+            "Program Code" : "009:020",
+            "Geographic Coverage" : "United States",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Geographic Name" : "United States",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2018-01-01/2018-12-31",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          }
+        },
+        "rowLabel" : "State life expectancy by total population, male, or female.",
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "xfvr-ns68",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "xfvr-ns68",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "tags" : [ "nchs", "united states", "state", "life expectancy", "nvss", "mortality", "deaths", "sex" ],
+      "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "v5gm-kvkn",
+      "name" : "Health, United States",
+      "assetType" : "href",
+      "attribution" : "NCHS/DAE",
+      "averageRating" : 0,
+      "category" : "National Center for Health Statistics",
+      "createdAt" : 1605042025,
+      "description" : "Health, United States  is the report on the health status of the country. Every year, the report presents an overview of national health trends organized around four subject areas: health status and determinants, utilization of health resources, health care resources, and health care expenditures and payers.",
+      "diciBackend" : false,
+      "displayType" : "href",
+      "downloadCount" : 0,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "licenseId" : "USGOV_WORKS",
+      "locked" : false,
+      "newBackend" : false,
+      "numberOfComments" : 0,
+      "oid" : 35734398,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1605042320,
+      "publicationGroup" : 17770134,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1605042025,
+      "tableId" : 17770134,
+      "totalTimesRated" : 0,
+      "viewCount" : 5130,
+      "viewLastModified" : 1790116591,
+      "viewType" : "href",
+      "approvals" : [ {
+        "reviewedAt" : 1634767204,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 4144760,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1634767204,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1634767204,
+          "failureCount" : 0,
+          "startedAt" : 1634767204,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "ki96-txhe",
+          "displayName" : "NCHS"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Public Domain U.S. Government",
+        "termsLink" : "https://www.usa.gov/government-works"
+      },
+      "metadata" : {
+        "additionalAccessPoints" : [ {
+          "urls" : {
+            "htm" : "https://www.cdc.gov/nchs/hus/data-finder.htm"
+          },
+          "description" : "The Data Finder gives you Health, United States trend tables and figures on a subject and/or population subgroup of interest. ",
+          "title" : "Data Finder"
+        } ],
+        "custom_fields" : {
+          "Data Quality" : {
+            "Suggested Citation" : "National Center for Health Statistics. Health, United States. Data accessed [Last accessed date]. Available from: https://data.cdc.gov/d/v5gm-kvkn.",
+            "Geographic Coverage" : "United States"
+          },
+          "Common Core" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Homepage" : "https://www.cdc.gov/nchs/hus/index.htm",
+            "Language" : "en-US",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "R/P1Y",
+            "Program Code" : "009:020",
+            "Geographic Coverage" : "US",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Language" : "en-US",
+            "Geographic Name" : "US",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "R/P1Y",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          }
+        },
+        "accessPoints" : {
+          "htm" : "https://www.cdc.gov/nchs/hus/data-finder.htm"
+        },
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "ki96-txhe",
+        "displayName" : "NCHS",
+        "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+        "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+        "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "ki96-txhe",
+        "displayName" : "NCHS",
+        "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+        "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+        "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula" ]
+      },
+      "tags" : [ "health care coverage", "heath care access", "health conditions", "resources", "leading causes of death", "life expectancy", "drug overdose", "death rates", "substance use", "adults", "children", "obesity", "health united states" ],
+      "flags" : [ "default", "ownerMayBeContacted" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "5h56-n989",
+      "name" : "U.S. Life Expectancy at Birth by State and Census Tract - 2010-2015",
+      "assetType" : "dataset",
+      "attribution" : "NCHS/DVS",
+      "attributionLink" : "https://www.cdc.gov/nchs/data-visualization/life-expectancy/",
+      "averageRating" : 0,
+      "category" : "National Center for Health Statistics",
+      "createdAt" : 1561130901,
+      "description" : "This dataset includes estimates of U.S. life expectancy at birth by state and census tract for the period 2010-2015 (1). Estimates were produced for 65,662 census tracts, covering the District of Columbia (D.C.) and all states, excluding Maine and Wisconsin, representing 88.7% of all U.S. census tracts (see notes).  These estimates are the result of the collaborative project, “U.S. Small-area Life Expectancy Estimates Project (USALEEP),” between the National Center for Health Statistics (NCHS), the National Association for Public Health Statistics and Information Systems (NAPHSIS), and the Robert Wood Johnson Foundation (RWJF) (2).",
+      "diciBackend" : false,
+      "displayType" : "table",
+      "downloadCount" : 36001,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "indexUpdatedAt" : 1569516905,
+      "licenseId" : "USGOV_WORKS",
+      "locked" : false,
+      "newBackend" : true,
+      "numberOfComments" : 0,
+      "oid" : 31766414,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1561132656,
+      "publicationGroup" : 16296314,
+      "publicationStage" : "published",
+      "rowsUpdatedAt" : 1583761969,
+      "tableId" : 16296314,
+      "totalTimesRated" : 0,
+      "viewCount" : 27486,
+      "viewLastModified" : 1790122241,
+      "viewType" : "tabular",
+      "approvals" : [ {
+        "reviewedAt" : 1561132656,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 820591,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1561132656,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "endedAt" : 1561132656,
+          "failureCount" : 0,
+          "startedAt" : 1561132656,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "xfvr-ns68",
+          "displayName" : "NCHS"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ {
+        "id" : 414125140,
+        "name" : "State",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "state_name",
+        "position" : 1,
+        "renderTypeName" : "text",
+        "tableColumnId" : 82897943,
+        "cachedContents" : {
+          "largest" : "Wyoming",
+          "non_null" : "73121",
+          "null" : "0",
+          "top" : [ {
+            "item" : "California",
+            "count" : "8059"
+          }, {
+            "item" : "Texas",
+            "count" : "5266"
+          }, {
+            "item" : "New York",
+            "count" : "4922"
+          }, {
+            "item" : "Florida",
+            "count" : "4246"
+          }, {
+            "item" : "Pennsylvania",
+            "count" : "3219"
+          }, {
+            "item" : "Illinois",
+            "count" : "3124"
+          }, {
+            "item" : "Ohio",
+            "count" : "2953"
+          }, {
+            "item" : "Michigan",
+            "count" : "2814"
+          }, {
+            "item" : "North Carolina",
+            "count" : "2196"
+          }, {
+            "item" : "New Jersey",
+            "count" : "2011"
+          }, {
+            "item" : "Georgia",
+            "count" : "1970"
+          }, {
+            "item" : "Virginia",
+            "count" : "1908"
+          }, {
+            "item" : "Arizona",
+            "count" : "1527"
+          }, {
+            "item" : "Indiana",
+            "count" : "1512"
+          }, {
+            "item" : "Tennessee",
+            "count" : "1498"
+          }, {
+            "item" : "Massachusetts",
+            "count" : "1480"
+          }, {
+            "item" : "Washington",
+            "count" : "1460"
+          }, {
+            "item" : "Wisconsin",
+            "count" : "1412"
+          }, {
+            "item" : "Maryland",
+            "count" : "1407"
+          }, {
+            "item" : "Missouri",
+            "count" : "1394"
+          } ],
+          "smallest" : "Alabama",
+          "count" : "73121",
+          "cardinality" : "51"
+        },
+        "format" : { }
+      }, {
+        "id" : 414125139,
+        "name" : "County",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "county_name",
+        "position" : 2,
+        "renderTypeName" : "text",
+        "tableColumnId" : 82897942,
+        "cachedContents" : {
+          "largest" : "Ziebach County, SD",
+          "non_null" : "73121",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Los Angeles County, CA",
+            "count" : "2344"
+          }, {
+            "item" : "Cook County, IL",
+            "count" : "1318"
+          }, {
+            "item" : "Maricopa County, AZ",
+            "count" : "916"
+          }, {
+            "item" : "Harris County, TX",
+            "count" : "786"
+          }, {
+            "item" : "Kings County, NY",
+            "count" : "760"
+          }, {
+            "item" : "Queens County, NY",
+            "count" : "668"
+          }, {
+            "item" : "San Diego County, CA",
+            "count" : "627"
+          }, {
+            "item" : "Wayne County, MI",
+            "count" : "609"
+          }, {
+            "item" : "Orange County, CA",
+            "count" : "582"
+          }, {
+            "item" : "Dallas County, TX",
+            "count" : "529"
+          }, {
+            "item" : "Miami-Dade County, FL",
+            "count" : "518"
+          }, {
+            "item" : "Clark County, NV",
+            "count" : "487"
+          }, {
+            "item" : "Riverside County, CA",
+            "count" : "453"
+          }, {
+            "item" : "Cuyahoga County, OH",
+            "count" : "446"
+          }, {
+            "item" : "Allegheny County, PA",
+            "count" : "402"
+          }, {
+            "item" : "King County, WA",
+            "count" : "397"
+          }, {
+            "item" : "Philadelphia County, PA",
+            "count" : "384"
+          }, {
+            "item" : "Santa Clara County, CA",
+            "count" : "372"
+          }, {
+            "item" : "San Bernardino County, CA",
+            "count" : "369"
+          }, {
+            "item" : "Bexar County, TX",
+            "count" : "366"
+          } ],
+          "smallest" : "Abbeville County, SC",
+          "count" : "73121",
+          "cardinality" : "3388"
+        },
+        "format" : { }
+      }, {
+        "id" : 414125135,
+        "name" : "Census Tract Number",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "full_ct_num",
+        "position" : 3,
+        "renderTypeName" : "text",
+        "tableColumnId" : 82897938,
+        "cachedContents" : {
+          "largest" : "9922.01",
+          "non_null" : "73070",
+          "null" : "51",
+          "top" : [ {
+            "item" : "9501.00",
+            "count" : "382"
+          }, {
+            "item" : "9502.00",
+            "count" : "343"
+          }, {
+            "item" : "0001.00",
+            "count" : "335"
+          }, {
+            "item" : "0002.00",
+            "count" : "331"
+          }, {
+            "item" : "0003.00",
+            "count" : "328"
+          }, {
+            "item" : "9503.00",
+            "count" : "317"
+          }, {
+            "item" : "0004.00",
+            "count" : "286"
+          }, {
+            "item" : "0006.00",
+            "count" : "284"
+          }, {
+            "item" : "0005.00",
+            "count" : "266"
+          }, {
+            "item" : "0007.00",
+            "count" : "257"
+          }, {
+            "item" : "9504.00",
+            "count" : "250"
+          }, {
+            "item" : "0008.00",
+            "count" : "240"
+          }, {
+            "item" : "0009.00",
+            "count" : "233"
+          }, {
+            "item" : "9601.00",
+            "count" : "222"
+          }, {
+            "item" : "9505.00",
+            "count" : "219"
+          }, {
+            "item" : "9602.00",
+            "count" : "212"
+          }, {
+            "item" : "0010.00",
+            "count" : "208"
+          }, {
+            "item" : "0011.00",
+            "count" : "208"
+          }, {
+            "item" : "0012.00",
+            "count" : "201"
+          }, {
+            "item" : "9603.00",
+            "count" : "190"
+          } ],
+          "smallest" : "0001.00",
+          "count" : "73121",
+          "cardinality" : "23816"
+        },
+        "format" : { }
+      }, {
+        "id" : 414125137,
+        "name" : "Life Expectancy",
+        "dataTypeName" : "number",
+        "description" : "",
+        "fieldName" : "le",
+        "position" : 4,
+        "renderTypeName" : "number",
+        "tableColumnId" : 82897940,
+        "cachedContents" : {
+          "largest" : "97.5",
+          "non_null" : "67199",
+          "null" : "5922",
+          "top" : [ {
+            "item" : "77.6",
+            "count" : "724"
+          }, {
+            "item" : "79",
+            "count" : "717"
+          }, {
+            "item" : "78.2",
+            "count" : "716"
+          }, {
+            "item" : "78.4",
+            "count" : "712"
+          }, {
+            "item" : "78.7",
+            "count" : "707"
+          }, {
+            "item" : "79.4",
+            "count" : "705"
+          }, {
+            "item" : "79.6",
+            "count" : "704"
+          }, {
+            "item" : "80.4",
+            "count" : "700"
+          }, {
+            "item" : "79.8",
+            "count" : "698"
+          }, {
+            "item" : "77.1",
+            "count" : "696"
+          }, {
+            "item" : "79.9",
+            "count" : "691"
+          }, {
+            "item" : "80",
+            "count" : "685"
+          }, {
+            "item" : "80.6",
+            "count" : "684"
+          }, {
+            "item" : "78.5",
+            "count" : "682"
+          }, {
+            "item" : "80.3",
+            "count" : "680"
+          }, {
+            "item" : "79.3",
+            "count" : "676"
+          }, {
+            "item" : "79.1",
+            "count" : "676"
+          }, {
+            "item" : "78.8",
+            "count" : "674"
+          }, {
+            "item" : "78.9",
+            "count" : "673"
+          }, {
+            "item" : "77.4",
+            "count" : "671"
+          } ],
+          "smallest" : "56.9",
+          "count" : "73121",
+          "cardinality" : "319"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      }, {
+        "id" : 414125138,
+        "name" : "Life Expectancy Range",
+        "dataTypeName" : "text",
+        "description" : "",
+        "fieldName" : "le_range",
+        "position" : 5,
+        "renderTypeName" : "text",
+        "tableColumnId" : 82897941,
+        "cachedContents" : {
+          "largest" : "81.7-97.5",
+          "non_null" : "67199",
+          "null" : "5922",
+          "top" : [ {
+            "item" : "56.9-75.1",
+            "count" : "13693"
+          }, {
+            "item" : "79.6-81.6",
+            "count" : "13580"
+          }, {
+            "item" : "77.6-79.5",
+            "count" : "13502"
+          }, {
+            "item" : "75.2-77.5",
+            "count" : "13470"
+          }, {
+            "item" : "81.7-97.5",
+            "count" : "12954"
+          } ],
+          "smallest" : "56.9-75.1",
+          "count" : "73121",
+          "cardinality" : "5"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      }, {
+        "id" : 414125136,
+        "name" : "Life Expectancy Standard Error",
+        "dataTypeName" : "number",
+        "description" : "",
+        "fieldName" : "se_le",
+        "position" : 6,
+        "renderTypeName" : "number",
+        "tableColumnId" : 82897939,
+        "cachedContents" : {
+          "largest" : "3.9998",
+          "non_null" : "67199",
+          "null" : "5922",
+          "top" : [ {
+            "item" : "1.4266",
+            "count" : "15"
+          }, {
+            "item" : "1.6745",
+            "count" : "14"
+          }, {
+            "item" : "1.5463",
+            "count" : "14"
+          }, {
+            "item" : "1.4066",
+            "count" : "14"
+          }, {
+            "item" : "1.2558",
+            "count" : "13"
+          }, {
+            "item" : "1.5996",
+            "count" : "13"
+          }, {
+            "item" : "1.5568",
+            "count" : "12"
+          }, {
+            "item" : "1.5618",
+            "count" : "12"
+          }, {
+            "item" : "1.7658",
+            "count" : "12"
+          }, {
+            "item" : "1.3607",
+            "count" : "12"
+          }, {
+            "item" : "1.493",
+            "count" : "12"
+          }, {
+            "item" : "1.3406",
+            "count" : "12"
+          }, {
+            "item" : "1.4965",
+            "count" : "12"
+          }, {
+            "item" : "1.3219",
+            "count" : "12"
+          }, {
+            "item" : "1.4689",
+            "count" : "12"
+          }, {
+            "item" : "1.3808",
+            "count" : "12"
+          }, {
+            "item" : "1.4022",
+            "count" : "12"
+          }, {
+            "item" : "1.534",
+            "count" : "12"
+          }, {
+            "item" : "1.3045",
+            "count" : "12"
+          }, {
+            "item" : "1.4265",
+            "count" : "12"
+          } ],
+          "smallest" : "0.0125",
+          "count" : "73121",
+          "cardinality" : "22920"
+        },
+        "format" : {
+          "align" : "right"
+        }
+      } ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Public Domain U.S. Government",
+        "termsLink" : "https://www.usa.gov/government-works"
+      },
+      "metadata" : {
+        "custom_fields" : {
+          "Data Quality" : {
+            "Suggested Citation" : "National Center for Health Statistics. U.S. Life Expectancy at Birth by State and Census Tract - 2010-2015. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/5h56-n989.",
+            "Geographic Coverage" : "United States"
+          },
+          "Common Core" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Homepage" : "https://www.cdc.gov/nchs/data-visualization/life-expectancy/",
+            "Contact Name" : "National Center for Health Statistics",
+            "Issued" : "2019-06-21",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2010/2015",
+            "Program Code" : "009:020",
+            "Geographic Coverage" : "United States",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Geographic Name" : "United States",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "2010/2015",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          }
+        },
+        "rowLabel" : "Life expectancy by U.S. Census Tract",
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+      },
+      "owner" : {
+        "id" : "xfvr-ns68",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "xfvr-ns68",
+        "displayName" : "NCHS",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+      },
+      "tags" : [ "life expectancy", "birth", "census tract", "united states", "nchs", "nvss", "state", "county" ],
+      "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+    }
+  }, {
+    "rows" : [ ],
+    "totalRows" : 0,
+    "view" : {
+      "id" : "w9j2-ggv5",
+      "name" : "NCHS - Death rates and life expectancy at birth",
+      "assetType" : "dataset",
+      "attribution" : "NCHS/DVS",
+      "averageRating" : 0,
+      "category" : "National Center for Health Statistics",
+      "createdAt" : 1436463600,
+      "description" : "This dataset of U.S. mortality trends since 1900 highlights the differences in age-adjusted death rates and life expectancy at birth by race and sex.\n\nAge-adjusted death rates (deaths per 100,000) after 1998 are calculated based on the 2000 U.S. standard population. Populations used for computing death rates for 2011–2017 are postcensal estimates based on the 2010 census, estimated as of July 1, 2010. Rates for census years are based on populations enumerated in the corresponding censuses. Rates for noncensus years between 2000 and 2010 are revised using updated intercensal population estimates and may differ from rates previously published. Data on age-adjusted death rates prior to 1999 are taken from historical data (see References below).\n\nLife expectancy data are available up to 2017. Due to changes in categories of race used in publications, data are not available for the black population consistently before 1968, and not at all before 1960. More information on historical data on age-adjusted death rates is available at https://www.cdc.gov/nchs/nvss/mortality/hist293.htm.\n\nSOURCES\n\nCDC/NCHS, National Vital Statistics System, historical data, 1900-1998 (see https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm); CDC/NCHS, National Vital Statistics System, mortality data (see http://www.cdc.gov/nchs/deaths.htm); and CDC WONDER (see http://wonder.cdc.gov).\n\nREFERENCES\n\n1. National Center for Health Statistics, Data Warehouse. Comparability of cause-of-death between ICD revisions. 2008. Available from: http://www.cdc.gov/nchs/nvss/mortality/comparability_icd.htm.\n\n2. National Center for Health Statistics. Vital statistics data available. Mortality multiple cause files. Hyattsville, MD: National Center for Health Statistics. Available from: https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm.\n\n3. Kochanek KD, Murphy SL, Xu JQ, Arias E. Deaths: Final data for 2017. National Vital Statistics Reports; vol 68 no 9. Hyattsville, MD: National Center for Health Statistics. 2019. Available from: https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_09-508.pdf.\n\n4. Arias E, Xu JQ. United States life tables, 2017. National Vital Statistics Reports; vol 68 no 7. Hyattsville, MD: National Center for Health Statistics. 2019. Available from: https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_07-508.pdf.\n\n5. National Center for Health Statistics. Historical Data, 1900-1998. 2009. Available from: https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm.",
+      "diciBackend" : false,
+      "displayType" : "table",
+      "downloadCount" : 115135,
+      "hideFromCatalog" : false,
+      "hideFromDataJson" : false,
+      "indexUpdatedAt" : 1528117254,
+      "licenseId" : "USGOV_WORKS",
+      "locked" : false,
+      "newBackend" : true,
+      "numberOfComments" : 0,
+      "oid" : 26694138,
+      "provenance" : "official",
+      "publicationAppendEnabled" : false,
+      "publicationDate" : 1504105286,
+      "publicationGroup" : 3466916,
+      "publicationStage" : "published",
+      "rowClass" : "",
+      "rowsUpdatedAt" : 1599577329,
+      "tableId" : 14432238,
+      "totalTimesRated" : 0,
+      "viewCount" : 83254,
+      "viewLastModified" : 1790122370,
+      "viewType" : "tabular",
+      "approvals" : [ {
+        "reviewedAt" : 1504105286,
+        "reviewedAutomatically" : true,
+        "state" : "approved",
+        "submissionId" : 740919,
+        "submissionObject" : "public_audience_request",
+        "submissionOutcome" : "change_audience",
+        "submittedAt" : 1504105286,
+        "targetAudience" : "public",
+        "workflowId" : 2100,
+        "submissionDetails" : {
+          "permissionType" : "READ"
+        },
+        "submissionOutcomeApplication" : {
+          "failureCount" : 0,
+          "status" : "success"
+        },
+        "submitter" : {
+          "id" : "ki96-txhe",
+          "displayName" : "NCHS"
+        }
+      } ],
+      "clientContext" : {
+        "clientContextVariables" : [ ],
+        "inheritedVariables" : { }
+      },
+      "columns" : [ {
+        "id" : 318015785,
+        "name" : "Year",
+        "dataTypeName" : "number",
+        "fieldName" : "year",
+        "position" : 1,
+        "renderTypeName" : "number",
+        "tableColumnId" : 29634418,
+        "width" : 148,
+        "cachedContents" : {
+          "largest" : "2018",
+          "non_null" : "1071",
+          "average" : "1957.5",
+          "null" : "0",
+          "top" : [ {
+            "item" : "1972",
+            "count" : "9"
+          }, {
+            "item" : "2000",
+            "count" : "9"
+          }, {
+            "item" : "1951",
+            "count" : "9"
+          }, {
+            "item" : "1970",
+            "count" : "9"
+          }, {
+            "item" : "1931",
+            "count" : "9"
+          }, {
+            "item" : "1934",
+            "count" : "9"
+          }, {
+            "item" : "1907",
+            "count" : "9"
+          }, {
+            "item" : "1961",
+            "count" : "9"
+          }, {
+            "item" : "1952",
+            "count" : "9"
+          }, {
+            "item" : "2017",
+            "count" : "9"
+          }, {
+            "item" : "1981",
+            "count" : "9"
+          }, {
+            "item" : "1976",
+            "count" : "9"
+          }, {
+            "item" : "2018",
+            "count" : "9"
+          }, {
+            "item" : "1937",
+            "count" : "9"
+          }, {
+            "item" : "1998",
+            "count" : "9"
+          }, {
+            "item" : "1974",
+            "count" : "9"
+          }, {
+            "item" : "1936",
+            "count" : "9"
+          }, {
+            "item" : "1973",
+            "count" : "9"
+          }, {
+            "item" : "1982",
+            "count" : "9"
+          }, {
+            "item" : "1909",
+            "count" : "9"
+          } ],
+          "smallest" : "1900",
+          "not_null" : "1062",
+          "count" : "1071",
+          "sum" : "2043630",
+          "cardinality" : "119"
+        },
+        "format" : {
+          "precisionStyle" : "standard",
+          "noCommas" : "true",
+          "align" : "right"
+        }
+      }, {
+        "id" : 318015783,
+        "name" : "Race",
+        "dataTypeName" : "text",
+        "fieldName" : "race",
+        "position" : 2,
+        "renderTypeName" : "text",
+        "tableColumnId" : 29634416,
+        "width" : 148,
+        "cachedContents" : {
+          "largest" : "White",
+          "non_null" : "1071",
+          "null" : "0",
+          "top" : [ {
+            "item" : "White",
+            "count" : "357"
+          }, {
+            "item" : "Black",
+            "count" : "357"
+          }, {
+            "item" : "All Races",
+            "count" : "357"
+          } ],
+          "smallest" : "All Races",
+          "not_null" : "1062",
+          "count" : "1071",
+          "cardinality" : "3"
+        },
+        "format" : { }
+      }, {
+        "id" : 318015784,
+        "name" : "Sex",
+        "dataTypeName" : "text",
+        "fieldName" : "sex",
+        "position" : 3,
+        "renderTypeName" : "text",
+        "tableColumnId" : 29634417,
+        "width" : 136,
+        "cachedContents" : {
+          "largest" : "Male",
+          "non_null" : "1071",
+          "null" : "0",
+          "top" : [ {
+            "item" : "Both Sexes",
+            "count" : "357"
+          }, {
+            "item" : "Female",
+            "count" : "357"
+          }, {
+            "item" : "Male",
+            "count" : "357"
+          } ],
+          "smallest" : "Both Sexes",
+          "not_null" : "1062",
+          "count" : "1071",
+          "cardinality" : "3"
+        },
+        "format" : { }
+      }, {
+        "id" : 318015786,
+        "name" : "Average Life Expectancy (Years)",
+        "dataTypeName" : "number",
+        "fieldName" : "average_life_expectancy",
+        "position" : 4,
+        "renderTypeName" : "number",
+        "tableColumnId" : 29634419,
+        "width" : 376,
+        "cachedContents" : {
+          "largest" : "81.4",
+          "non_null" : "1065",
+          "average" : "64.11729468599034",
+          "null" : "6",
+          "top" : [ {
+            "item" : "66.8",
+            "count" : "11"
+          }, {
+            "item" : "71.1",
+            "count" : "9"
+          }, {
+            "item" : "74.7",
+            "count" : "9"
+          }, {
+            "item" : "73.9",
+            "count" : "9"
+          }, {
+            "item" : "78.7",
+            "count" : "9"
+          }, {
+            "item" : "75.3",
+            "count" : "8"
+          }, {
+            "item" : "66.6",
+            "count" : "8"
+          }, {
+            "item" : "69.5",
+            "count" : "8"
+          }, {
+            "item" : "72",
+            "count" : "8"
+          }, {
+            "item" : "71.4",
+            "count" : "8"
+          }, {
+            "item" : "78.9",
+            "count" : "8"
+          }, {
+            "item" : "75.5",
+            "count" : "8"
+          }, {
+            "item" : "78.8",
+            "count" : "7"
+          }, {
+            "item" : "73.4",
+            "count" : "7"
+          }, {
+            "item" : "78.5",
+            "count" : "7"
+          }, {
+            "item" : "52.5",
+            "count" : "7"
+          }, {
+            "item" : "70.2",
+            "count" : "7"
+          }, {
+            "item" : "70.5",
+            "count" : "7"
+          }, {
+            "item" : "72.2",
+            "count" : "7"
+          }, {
+            "item" : "64.5",
+            "count" : "7"
+          } ],
+          "smallest" : "29.1",
+          "not_null" : "1062",
+          "count" : "1071",
+          "sum" : "66361.4",
+          "cardinality" : "379"
+        },
+        "format" : {
+          "precisionStyle" : "standard",
+          "noCommas" : "false",
+          "precision" : "1",
+          "align" : "right"
+        }
+      }, {
+        "id" : 318015787,
+        "name" : "Age-adjusted Death Rate",
+        "dataTypeName" : "number",
+        "fieldName" : "mortality",
+        "position" : 5,
+        "renderTypeName" : "number",
+        "tableColumnId" : 29634420,
+        "width" : 208,
+        "cachedContents" : {
+          "largest" : "3845.7",
+          "non_null" : "1071",
+          "average" : "1614.076819923372",
+          "null" : "0",
+          "top" : [ {
+            "item" : "1556.8",
+            "count" : "2"
+          }, {
+            "item" : "1354.6",
+            "count" : "2"
+          }, {
+            "item" : "1049.5",
+            "count" : "2"
+          }, {
+            "item" : "1332.5",
+            "count" : "2"
+          }, {
+            "item" : "1213.1",
+            "count" : "2"
+          }, {
+            "item" : "725.3",
+            "count" : "2"
+          }, {
+            "item" : "1529.7",
+            "count" : "2"
+          }, {
+            "item" : "855.1",
+            "count" : "2"
+          }, {
+            "item" : "2087.0",
+            "count" : "2"
+          }, {
+            "item" : "907.1",
+            "count" : "2"
+          }, {
+            "item" : "1309.0",
+            "count" : "2"
+          }, {
+            "item" : "723.6",
+            "count" : "2"
+          }, {
+            "item" : "1391.1",
+            "count" : "2"
+          }, {
+            "item" : "1570.4",
+            "count" : "2"
+          }, {
+            "item" : "1766.9",
+            "count" : "2"
+          }, {
+            "item" : "1532.0",
+            "count" : "2"
+          }, {
+            "item" : "738.3",
+            "count" : "2"
+          }, {
+            "item" : "723.9",
+            "count" : "2"
+          }, {
+            "item" : "1580.0",
+            "count" : "2"
+          }, {
+            "item" : "1012.2",
+            "count" : "2"
+          } ],
+          "smallest" : "611.3",
+          "not_null" : "1062",
+          "count" : "1071",
+          "sum" : "1685096.2",
+          "cardinality" : "1039"
+        },
+        "format" : {
+          "precisionStyle" : "standard",
+          "noCommas" : "false",
+          "precision" : "1",
+          "align" : "right"
+        }
+      } ],
+      "grants" : [ {
+        "inherited" : false,
+        "type" : "viewer",
+        "flags" : [ "public" ]
+      } ],
+      "license" : {
+        "name" : "Public Domain U.S. Government",
+        "termsLink" : "https://www.usa.gov/government-works"
+      },
+      "metadata" : {
+        "rdfSubject" : "0",
+        "rdfClass" : "",
+        "custom_fields" : {
+          "Data Quality" : {
+            "Suggested Citation" : "National Center for Health Statistics. NCHS - Death rates and life expectancy at birth. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/w9j2-ggv5."
+          },
+          "Common Core" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Homepage" : "https://www.cdc.gov/nchs/data-visualization/mortality-trends/index.htm",
+            "Contact Name" : "National Center for Health Statistics",
+            "Issued" : "2015-07-09",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "1900/2017",
+            "Program Code" : "009:020",
+            "Geographic Coverage" : "United States",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          },
+          "Common Core 3" : {
+            "Contact Email" : "cdcinfo@cdc.gov",
+            "Geographic Name" : "United States",
+            "Contact Name" : "National Center for Health Statistics",
+            "Update Frequency" : "irregular",
+            "Temporal Applicability" : "1900/2017",
+            "Program Code" : "009:020",
+            "Restriction Status" : "public",
+            "Publisher" : "National Center for Health Statistics",
+            "Bureau Code" : "009:20",
+            "Public Access Level" : "public"
+          }
+        },
+        "rowLabel" : "Average life expectancy, age-adjusted death rate by sex, race and year",
+        "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+        "renderTypeConfig" : {
+          "visible" : {
+            "table" : true
+          }
+        }
+      },
+      "owner" : {
+        "id" : "ki96-txhe",
+        "displayName" : "NCHS",
+        "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+        "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+        "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula" ]
+      },
+      "query" : { },
+      "rights" : [ "read" ],
+      "tableAuthor" : {
+        "id" : "ki96-txhe",
+        "displayName" : "NCHS",
+        "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+        "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+        "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+        "screenName" : "NCHS",
+        "type" : "interactive",
+        "flags" : [ "acceptedEula" ]
+      },
+      "tags" : [ "death rates", "life expectancy", "mortality", "united states", "nchs" ],
+      "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+    }
+  } ]
+}

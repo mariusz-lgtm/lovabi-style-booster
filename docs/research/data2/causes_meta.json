@@ -1,0 +1,346 @@
+{
+  "id" : "6rkc-nb2q",
+  "name" : "NCHS - Age-adjusted Death Rates for Selected Major Causes of Death",
+  "assetType" : "dataset",
+  "attribution" : "NCHS/DVS",
+  "averageRating" : 0,
+  "category" : "National Center for Health Statistics",
+  "createdAt" : 1436903171,
+  "description" : "This dataset of U.S. mortality trends since 1900 highlights trends in age-adjusted death rates for five selected major causes of death.\n\nAge-adjusted death rates (deaths per 100,000) after 1998 are calculated based on the 2000 U.S. standard population. Populations used for computing death rates for 2011–2017 are postcensal estimates based on the 2010 census, estimated as of July 1, 2010. Rates for census years are based on populations enumerated in the corresponding censuses. Rates for noncensus years between 2000 and 2010 are revised using updated intercensal population estimates and may differ from rates previously published. Data on age-adjusted death rates prior to 1999 are taken from historical data (see References below).\n\nRevisions to the International Classification of Diseases (ICD) over time may result in discontinuities in cause-of-death trends.\n\nSOURCES\n\nCDC/NCHS, National Vital Statistics System, historical data, 1900-1998 (see https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm); CDC/NCHS, National Vital Statistics System, mortality data (see http://www.cdc.gov/nchs/deaths.htm); and CDC WONDER (see http://wonder.cdc.gov).\n\nREFERENCES\n\n1. National Center for Health Statistics, Data Warehouse. Comparability of cause-of-death between ICD revisions. 2008. Available from: http://www.cdc.gov/nchs/nvss/mortality/comparability_icd.htm.\n\n2. National Center for Health Statistics. Vital statistics data available. Mortality multiple cause files. Hyattsville, MD: National Center for Health Statistics. Available from: https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm.\n\n3. Kochanek KD, Murphy SL, Xu JQ, Arias E. Deaths: Final data for 2017. National Vital Statistics Reports; vol 68 no 9. Hyattsville, MD: National Center for Health Statistics. 2019. Available from: https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_09-508.pdf.\n\n4. Arias E, Xu JQ. United States life tables, 2017. National Vital Statistics Reports; vol 68 no 7. Hyattsville, MD: National Center for Health Statistics. 2019. Available from: https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_07-508.pdf.\n\n5. National Center for Health Statistics. Historical Data, 1900-1998. 2009. Available from: https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 31539,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1528117731,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 26694240,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1504108075,
+  "publicationGroup" : 3555315,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1599574081,
+  "tableId" : 14432297,
+  "totalTimesRated" : 0,
+  "viewCount" : 34246,
+  "viewLastModified" : 1790118139,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1504108075,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 740922,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1504108075,
+    "targetAudience" : "public",
+    "workflowId" : 2100,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ki96-txhe",
+      "displayName" : "NCHS"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 318017912,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "fieldName" : "year",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 29761583,
+    "width" : 148,
+    "cachedContents" : {
+      "largest" : "2018",
+      "non_null" : "595",
+      "average" : "1957.5",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2000",
+        "count" : "5"
+      }, {
+        "item" : "1951",
+        "count" : "5"
+      }, {
+        "item" : "1970",
+        "count" : "5"
+      }, {
+        "item" : "1931",
+        "count" : "5"
+      }, {
+        "item" : "1934",
+        "count" : "5"
+      }, {
+        "item" : "1907",
+        "count" : "5"
+      }, {
+        "item" : "1961",
+        "count" : "5"
+      }, {
+        "item" : "1952",
+        "count" : "5"
+      }, {
+        "item" : "2017",
+        "count" : "5"
+      }, {
+        "item" : "1981",
+        "count" : "5"
+      }, {
+        "item" : "1976",
+        "count" : "5"
+      }, {
+        "item" : "2018",
+        "count" : "5"
+      }, {
+        "item" : "1937",
+        "count" : "5"
+      }, {
+        "item" : "1998",
+        "count" : "5"
+      }, {
+        "item" : "1974",
+        "count" : "5"
+      }, {
+        "item" : "1936",
+        "count" : "5"
+      }, {
+        "item" : "1973",
+        "count" : "5"
+      }, {
+        "item" : "1982",
+        "count" : "5"
+      }, {
+        "item" : "1909",
+        "count" : "5"
+      }, {
+        "item" : "1972",
+        "count" : "5"
+      } ],
+      "smallest" : "1900",
+      "not_null" : "605",
+      "count" : "595",
+      "sum" : "1135350",
+      "cardinality" : "119"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 318017911,
+    "name" : "Cause",
+    "dataTypeName" : "text",
+    "description" : "Selected Major Cause of Death",
+    "fieldName" : "leading_causes",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 29761582,
+    "width" : 268,
+    "cachedContents" : {
+      "largest" : "Stroke",
+      "non_null" : "595",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Accidents",
+        "count" : "119"
+      }, {
+        "item" : "Stroke",
+        "count" : "119"
+      }, {
+        "item" : "Influenza and Pneumonia",
+        "count" : "119"
+      }, {
+        "item" : "Heart Disease",
+        "count" : "119"
+      }, {
+        "item" : "Cancer",
+        "count" : "119"
+      } ],
+      "smallest" : "Accidents",
+      "not_null" : "605",
+      "count" : "595",
+      "cardinality" : "5"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 318017913,
+    "name" : "Age Adjusted Death Rate",
+    "dataTypeName" : "number",
+    "fieldName" : "age_adjusted_death_rate",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 29761584,
+    "width" : 376,
+    "cachedContents" : {
+      "largest" : "612.4",
+      "non_null" : "595",
+      "average" : "181.9451724137931",
+      "null" : "0",
+      "top" : [ {
+        "item" : "39.1",
+        "count" : "4"
+      }, {
+        "item" : "34.5",
+        "count" : "4"
+      }, {
+        "item" : "36.2",
+        "count" : "3"
+      }, {
+        "item" : "47.4",
+        "count" : "3"
+      }, {
+        "item" : "69.9",
+        "count" : "3"
+      }, {
+        "item" : "34.9",
+        "count" : "3"
+      }, {
+        "item" : "37.6",
+        "count" : "3"
+      }, {
+        "item" : "34.2",
+        "count" : "3"
+      }, {
+        "item" : "193.9",
+        "count" : "3"
+      }, {
+        "item" : "195.6",
+        "count" : "2"
+      }, {
+        "item" : "192",
+        "count" : "2"
+      }, {
+        "item" : "179.2",
+        "count" : "2"
+      }, {
+        "item" : "63.1",
+        "count" : "2"
+      }, {
+        "item" : "65.5",
+        "count" : "2"
+      }, {
+        "item" : "38.8",
+        "count" : "2"
+      }, {
+        "item" : "61.6",
+        "count" : "2"
+      }, {
+        "item" : "238.5",
+        "count" : "2"
+      }, {
+        "item" : "186.8",
+        "count" : "2"
+      }, {
+        "item" : "375",
+        "count" : "2"
+      }, {
+        "item" : "39.2",
+        "count" : "2"
+      } ],
+      "smallest" : "13.5",
+      "not_null" : "605",
+      "count" : "595",
+      "sum" : "105528.2",
+      "cardinality" : "538"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "custom_fields" : {
+      "Data Quality" : {
+        "Suggested Citation" : "National Center for Health Statistics. NCHS - Age-adjusted Death Rates for Selected Major Causes of Death. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/6rkc-nb2q."
+      },
+      "Common Core" : {
+        "Contact Email" : "cdcinfo@cdc.gov",
+        "Homepage" : "https://www.cdc.gov/nchs/data-visualization/mortality-trends/index.htm",
+        "Contact Name" : "National Center for Health Statistics",
+        "Issued" : "2015-07-14",
+        "Update Frequency" : "irregular",
+        "Temporal Applicability" : "1900/2018",
+        "Program Code" : "009:020",
+        "Geographic Coverage" : "United States",
+        "Publisher" : "National Center for Health Statistics",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "cdcinfo@cdc.gov",
+        "Geographic Name" : "United States",
+        "Contact Name" : "National Center for Health Statistics",
+        "Update Frequency" : "irregular",
+        "Temporal Applicability" : "1900/2018",
+        "Program Code" : "009:020",
+        "Restriction Status" : "public",
+        "Publisher" : "National Center for Health Statistics",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      }
+    },
+    "rowLabel" : "Age-adjusted death rate by cause and year",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "ki96-txhe",
+    "displayName" : "NCHS",
+    "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+    "screenName" : "NCHS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ki96-txhe",
+    "displayName" : "NCHS",
+    "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+    "screenName" : "NCHS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "age-adjusted death rate", "cause of death", "mortality united states", "nchs" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

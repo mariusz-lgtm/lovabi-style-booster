@@ -1,0 +1,5472 @@
+[
+ {
+  "id": "life-expectancy",
+  "cat": "Health & Life",
+  "type": "lines",
+  "title": [
+   "Americans live ",
+   "32 years longer",
+   " than in 1900."
+  ],
+  "sub": "Life expectancy at birth, years",
+  "series": [
+   {
+    "name": "Life expectancy",
+    "color": "red",
+    "decimals": 1,
+    "data": [
+     [
+      1900,
+      47.3
+     ],
+     [
+      1901,
+      49.1
+     ],
+     [
+      1902,
+      51.5
+     ],
+     [
+      1903,
+      50.5
+     ],
+     [
+      1904,
+      47.6
+     ],
+     [
+      1905,
+      48.7
+     ],
+     [
+      1906,
+      48.7
+     ],
+     [
+      1907,
+      47.6
+     ],
+     [
+      1908,
+      51.1
+     ],
+     [
+      1909,
+      52.1
+     ],
+     [
+      1910,
+      50.0
+     ],
+     [
+      1911,
+      52.6
+     ],
+     [
+      1912,
+      53.5
+     ],
+     [
+      1913,
+      52.5
+     ],
+     [
+      1914,
+      54.2
+     ],
+     [
+      1915,
+      54.5
+     ],
+     [
+      1916,
+      51.7
+     ],
+     [
+      1917,
+      50.9
+     ],
+     [
+      1918,
+      39.1
+     ],
+     [
+      1919,
+      54.7
+     ],
+     [
+      1920,
+      54.1
+     ],
+     [
+      1921,
+      60.8
+     ],
+     [
+      1922,
+      59.6
+     ],
+     [
+      1923,
+      57.2
+     ],
+     [
+      1924,
+      59.7
+     ],
+     [
+      1925,
+      59.0
+     ],
+     [
+      1926,
+      56.7
+     ],
+     [
+      1927,
+      60.4
+     ],
+     [
+      1928,
+      56.8
+     ],
+     [
+      1929,
+      57.1
+     ],
+     [
+      1930,
+      59.7
+     ],
+     [
+      1931,
+      61.1
+     ],
+     [
+      1932,
+      62.1
+     ],
+     [
+      1933,
+      63.3
+     ],
+     [
+      1934,
+      61.1
+     ],
+     [
+      1935,
+      61.7
+     ],
+     [
+      1936,
+      58.5
+     ],
+     [
+      1937,
+      60.0
+     ],
+     [
+      1938,
+      63.5
+     ],
+     [
+      1939,
+      63.7
+     ],
+     [
+      1940,
+      62.9
+     ],
+     [
+      1941,
+      64.8
+     ],
+     [
+      1942,
+      66.2
+     ],
+     [
+      1943,
+      63.3
+     ],
+     [
+      1944,
+      65.2
+     ],
+     [
+      1945,
+      65.9
+     ],
+     [
+      1946,
+      66.7
+     ],
+     [
+      1947,
+      66.8
+     ],
+     [
+      1948,
+      67.2
+     ],
+     [
+      1949,
+      68.0
+     ],
+     [
+      1950,
+      68.2
+     ],
+     [
+      1951,
+      68.4
+     ],
+     [
+      1952,
+      68.6
+     ],
+     [
+      1953,
+      68.8
+     ],
+     [
+      1954,
+      69.6
+     ],
+     [
+      1955,
+      69.6
+     ],
+     [
+      1956,
+      69.7
+     ],
+     [
+      1957,
+      69.5
+     ],
+     [
+      1958,
+      69.6
+     ],
+     [
+      1959,
+      69.9
+     ],
+     [
+      1960,
+      69.7
+     ],
+     [
+      1961,
+      70.2
+     ],
+     [
+      1962,
+      70.1
+     ],
+     [
+      1963,
+      69.9
+     ],
+     [
+      1964,
+      70.2
+     ],
+     [
+      1965,
+      70.2
+     ],
+     [
+      1966,
+      70.2
+     ],
+     [
+      1967,
+      70.5
+     ],
+     [
+      1968,
+      70.2
+     ],
+     [
+      1969,
+      70.5
+     ],
+     [
+      1970,
+      70.8
+     ],
+     [
+      1971,
+      71.1
+     ],
+     [
+      1972,
+      71.2
+     ],
+     [
+      1973,
+      71.4
+     ],
+     [
+      1974,
+      72.0
+     ],
+     [
+      1975,
+      72.6
+     ],
+     [
+      1976,
+      72.9
+     ],
+     [
+      1977,
+      73.3
+     ],
+     [
+      1978,
+      73.5
+     ],
+     [
+      1979,
+      73.9
+     ],
+     [
+      1980,
+      73.7
+     ],
+     [
+      1981,
+      74.1
+     ],
+     [
+      1982,
+      74.5
+     ],
+     [
+      1983,
+      74.6
+     ],
+     [
+      1984,
+      74.7
+     ],
+     [
+      1985,
+      74.7
+     ],
+     [
+      1986,
+      74.7
+     ],
+     [
+      1987,
+      74.9
+     ],
+     [
+      1988,
+      74.9
+     ],
+     [
+      1989,
+      75.1
+     ],
+     [
+      1990,
+      75.4
+     ],
+     [
+      1991,
+      75.5
+     ],
+     [
+      1992,
+      75.8
+     ],
+     [
+      1993,
+      75.5
+     ],
+     [
+      1994,
+      75.7
+     ],
+     [
+      1995,
+      75.8
+     ],
+     [
+      1996,
+      76.1
+     ],
+     [
+      1997,
+      76.5
+     ],
+     [
+      1998,
+      76.7
+     ],
+     [
+      1999,
+      76.7
+     ],
+     [
+      2000,
+      76.8
+     ],
+     [
+      2001,
+      77.0
+     ],
+     [
+      2002,
+      77.0
+     ],
+     [
+      2003,
+      77.6
+     ],
+     [
+      2004,
+      77.5
+     ],
+     [
+      2005,
+      77.6
+     ],
+     [
+      2006,
+      77.8
+     ],
+     [
+      2007,
+      78.1
+     ],
+     [
+      2008,
+      78.2
+     ],
+     [
+      2009,
+      78.5
+     ],
+     [
+      2010,
+      78.7
+     ],
+     [
+      2011,
+      78.7
+     ],
+     [
+      2012,
+      78.8
+     ],
+     [
+      2013,
+      78.8
+     ],
+     [
+      2014,
+      78.9
+     ],
+     [
+      2015,
+      78.7
+     ],
+     [
+      2016,
+      78.7
+     ],
+     [
+      2017,
+      78.6
+     ],
+     [
+      2018,
+      78.7
+     ],
+     [
+      2019,
+      78.8
+     ],
+     [
+      2020,
+      77.0
+     ],
+     [
+      2021,
+      76.4
+     ],
+     [
+      2022,
+      77.5
+     ],
+     [
+      2023,
+      78.4
+     ],
+     [
+      2024,
+      79.0
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1900,
+   1918,
+   2021
+  ],
+  "callout": "Two big dips: the 1918 flu pandemic (39.1) and COVID (76.4 in 2021).",
+  "source": "CDC/NCHS, Death rates and life expectancy at birth (1900–2018); NCHS Data Briefs (2019–2024).",
+  "post": "Americans live 32 years longer than in 1900. ❤️\n\nLife expectancy at birth went from 47.3 years in 1900 to 79.0 in 2024.\nTwo big dips stand out: the 1918 flu pandemic (39.1 years) and COVID (76.4 in 2021). By 2024 it fully recovered to a new record.\n\nWhat do you think added the most years: vaccines, clean water, or modern medicine? 👇\n\nSource: CDC / National Center for Health Statistics.\n#health #lifeexpectancy #history #data #americabythenumbers"
+ },
+ {
+  "id": "teens-substances",
+  "cat": "Health & Life",
+  "type": "pairs",
+  "legend": [
+   "1980",
+   "2024"
+  ],
+  "suffix": "%",
+  "decimals": 1,
+  "title": [
+   "High school seniors drink and smoke ",
+   "far less",
+   " than in 1980."
+  ],
+  "sub": "% of 12th graders who used it",
+  "rows": [
+   {
+    "label": "Alcohol",
+    "unit": "past 30 days",
+    "a": 72.0,
+    "b": 21.7
+   },
+   {
+    "label": "Binge drinking",
+    "unit": "5+ drinks, past 2 weeks",
+    "a": 41.2,
+    "b": 8.8
+   },
+   {
+    "label": "Marijuana",
+    "unit": "past 30 days",
+    "a": 33.7,
+    "b": 16.2
+   },
+   {
+    "label": "Cigarettes",
+    "unit": "past 30 days",
+    "a": 30.5,
+    "b": 2.5
+   }
+  ],
+  "callout": "The exception: 15% vaped nicotine in the past month (2024).",
+  "source": "Monitoring the Future survey (NIH/NIDA), via CDC/NCHS Health, United States. 12th graders.",
+  "post": "Today's high school seniors drink and smoke far less than seniors in 1980. 📉\n\nCigarettes (past month): 30.5% → 2.5%\nAlcohol (past month): 72% → 21.7%\nBinge drinking: 41.2% → 8.8%\nMarijuana: 33.7% → 16.2%\n\nThe one new habit: 15% vaped nicotine in the past month.\n\nWhy do you think Gen Z parties less? 👇\n\nSource: Monitoring the Future survey (NIH), via CDC/NCHS.\n#genz #teens #health #alcohol #data #americabythenumbers"
+ },
+ {
+  "id": "birth-rate",
+  "cat": "Health & Life",
+  "type": "lines",
+  "title": [
+   "America's birth rate is at a ",
+   "record low.",
+   ""
+  ],
+  "sub": "Births per 1,000 people",
+  "series": [
+   {
+    "name": "Birth rate",
+    "color": "red",
+    "decimals": 1,
+    "data": [
+     [
+      1909,
+      30.0
+     ],
+     [
+      1910,
+      30.1
+     ],
+     [
+      1911,
+      29.9
+     ],
+     [
+      1912,
+      29.8
+     ],
+     [
+      1913,
+      29.5
+     ],
+     [
+      1914,
+      29.9
+     ],
+     [
+      1915,
+      29.5
+     ],
+     [
+      1916,
+      29.1
+     ],
+     [
+      1917,
+      28.5
+     ],
+     [
+      1918,
+      28.2
+     ],
+     [
+      1919,
+      26.1
+     ],
+     [
+      1920,
+      27.7
+     ],
+     [
+      1921,
+      28.1
+     ],
+     [
+      1922,
+      26.2
+     ],
+     [
+      1923,
+      26.0
+     ],
+     [
+      1924,
+      26.1
+     ],
+     [
+      1925,
+      25.1
+     ],
+     [
+      1926,
+      24.2
+     ],
+     [
+      1927,
+      23.5
+     ],
+     [
+      1928,
+      22.2
+     ],
+     [
+      1929,
+      21.2
+     ],
+     [
+      1930,
+      21.3
+     ],
+     [
+      1931,
+      20.2
+     ],
+     [
+      1932,
+      19.5
+     ],
+     [
+      1933,
+      18.4
+     ],
+     [
+      1934,
+      19.0
+     ],
+     [
+      1935,
+      18.7
+     ],
+     [
+      1936,
+      18.4
+     ],
+     [
+      1937,
+      18.7
+     ],
+     [
+      1938,
+      19.2
+     ],
+     [
+      1939,
+      18.8
+     ],
+     [
+      1940,
+      19.4
+     ],
+     [
+      1941,
+      20.3
+     ],
+     [
+      1942,
+      22.2
+     ],
+     [
+      1943,
+      22.7
+     ],
+     [
+      1944,
+      21.2
+     ],
+     [
+      1945,
+      20.4
+     ],
+     [
+      1946,
+      24.1
+     ],
+     [
+      1947,
+      26.6
+     ],
+     [
+      1948,
+      24.9
+     ],
+     [
+      1949,
+      24.5
+     ],
+     [
+      1950,
+      24.1
+     ],
+     [
+      1951,
+      24.9
+     ],
+     [
+      1952,
+      25.1
+     ],
+     [
+      1953,
+      25.1
+     ],
+     [
+      1954,
+      25.3
+     ],
+     [
+      1955,
+      25.0
+     ],
+     [
+      1956,
+      25.2
+     ],
+     [
+      1957,
+      25.3
+     ],
+     [
+      1958,
+      24.6
+     ],
+     [
+      1959,
+      24.0
+     ],
+     [
+      1960,
+      23.7
+     ],
+     [
+      1961,
+      23.3
+     ],
+     [
+      1962,
+      22.4
+     ],
+     [
+      1963,
+      21.7
+     ],
+     [
+      1964,
+      21.1
+     ],
+     [
+      1965,
+      19.4
+     ],
+     [
+      1966,
+      18.4
+     ],
+     [
+      1967,
+      17.8
+     ],
+     [
+      1968,
+      17.6
+     ],
+     [
+      1969,
+      17.9
+     ],
+     [
+      1970,
+      18.4
+     ],
+     [
+      1971,
+      17.2
+     ],
+     [
+      1972,
+      15.6
+     ],
+     [
+      1973,
+      14.8
+     ],
+     [
+      1974,
+      14.8
+     ],
+     [
+      1975,
+      14.6
+     ],
+     [
+      1976,
+      14.6
+     ],
+     [
+      1977,
+      15.1
+     ],
+     [
+      1978,
+      15.0
+     ],
+     [
+      1979,
+      15.6
+     ],
+     [
+      1980,
+      15.9
+     ],
+     [
+      1981,
+      15.8
+     ],
+     [
+      1982,
+      15.9
+     ],
+     [
+      1983,
+      15.6
+     ],
+     [
+      1984,
+      15.6
+     ],
+     [
+      1985,
+      15.8
+     ],
+     [
+      1986,
+      15.6
+     ],
+     [
+      1987,
+      15.7
+     ],
+     [
+      1988,
+      16.0
+     ],
+     [
+      1989,
+      16.4
+     ],
+     [
+      1990,
+      16.7
+     ],
+     [
+      1991,
+      16.2
+     ],
+     [
+      1992,
+      15.8
+     ],
+     [
+      1993,
+      15.4
+     ],
+     [
+      1994,
+      15.0
+     ],
+     [
+      1995,
+      14.6
+     ],
+     [
+      1996,
+      14.4
+     ],
+     [
+      1997,
+      14.2
+     ],
+     [
+      1998,
+      14.3
+     ],
+     [
+      1999,
+      14.2
+     ],
+     [
+      2000,
+      14.4
+     ],
+     [
+      2001,
+      14.1
+     ],
+     [
+      2002,
+      14.0
+     ],
+     [
+      2003,
+      14.1
+     ],
+     [
+      2004,
+      14.0
+     ],
+     [
+      2005,
+      14.0
+     ],
+     [
+      2006,
+      14.3
+     ],
+     [
+      2007,
+      14.3
+     ],
+     [
+      2008,
+      14.0
+     ],
+     [
+      2009,
+      13.5
+     ],
+     [
+      2010,
+      13.0
+     ],
+     [
+      2011,
+      12.7
+     ],
+     [
+      2012,
+      12.6
+     ],
+     [
+      2013,
+      12.4
+     ],
+     [
+      2014,
+      12.5
+     ],
+     [
+      2015,
+      12.4
+     ],
+     [
+      2016,
+      12.2
+     ],
+     [
+      2017,
+      11.8
+     ],
+     [
+      2018,
+      11.6
+     ],
+     [
+      2019,
+      11.4
+     ],
+     [
+      2020,
+      10.9
+     ],
+     [
+      2021,
+      11.0
+     ],
+     [
+      2022,
+      11.0
+     ],
+     [
+      2023,
+      10.7
+     ],
+     [
+      2024,
+      10.7
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1909,
+   1947
+  ],
+  "callout": "10.7 births per 1,000 people in 2023 and 2024: the lowest ever recorded.",
+  "source": "CDC/NCHS, Births and general fertility rates (1909–2018); NCHS Health, United States (2019–2024).",
+  "post": "America's birth rate is at a record low. 👶\n\n1909: 30.0 births per 1,000 people\n1947 (baby boom): 26.6\n2023 and 2024: 10.7, the lowest ever recorded.\n\nWhat's the biggest reason people have fewer kids today? 👇\n\nSource: CDC / National Center for Health Statistics.\n#birthrate #family #babies #demographics #data #americabythenumbers"
+ },
+ {
+  "id": "overdoses",
+  "cat": "Health & Life",
+  "type": "lines",
+  "title": [
+   "Overdose deaths are down ",
+   "42%",
+   " from their peak."
+  ],
+  "sub": "Drug overdose deaths in the previous 12 months (thousands)",
+  "series": [
+   {
+    "name": "Deaths",
+    "color": "red",
+    "decimals": 0,
+    "suffix": "K",
+    "data": [
+     [
+      2015.0,
+      47.9
+     ],
+     [
+      2015.0833333333333,
+      48.1
+     ],
+     [
+      2015.1666666666667,
+      48.5
+     ],
+     [
+      2015.25,
+      49.1
+     ],
+     [
+      2015.3333333333333,
+      49.7
+     ],
+     [
+      2015.4166666666667,
+      50.1
+     ],
+     [
+      2015.5,
+      50.7
+     ],
+     [
+      2015.5833333333333,
+      51.2
+     ],
+     [
+      2015.6666666666667,
+      52.0
+     ],
+     [
+      2015.75,
+      52.5
+     ],
+     [
+      2015.8333333333333,
+      52.8
+     ],
+     [
+      2015.9166666666667,
+      53.1
+     ],
+     [
+      2016.0,
+      53.3
+     ],
+     [
+      2016.0833333333333,
+      54.2
+     ],
+     [
+      2016.1666666666667,
+      55.2
+     ],
+     [
+      2016.25,
+      56.2
+     ],
+     [
+      2016.3333333333333,
+      56.9
+     ],
+     [
+      2016.4166666666667,
+      57.9
+     ],
+     [
+      2016.5,
+      59.0
+     ],
+     [
+      2016.5833333333333,
+      60.0
+     ],
+     [
+      2016.6666666666667,
+      60.7
+     ],
+     [
+      2016.75,
+      61.6
+     ],
+     [
+      2016.8333333333333,
+      62.9
+     ],
+     [
+      2016.9166666666667,
+      64.6
+     ],
+     [
+      2017.0,
+      66.2
+     ],
+     [
+      2017.0833333333333,
+      66.8
+     ],
+     [
+      2017.1666666666667,
+      67.5
+     ],
+     [
+      2017.25,
+      68.1
+     ],
+     [
+      2017.3333333333333,
+      69.0
+     ],
+     [
+      2017.4166666666667,
+      69.8
+     ],
+     [
+      2017.5,
+      70.1
+     ],
+     [
+      2017.5833333333333,
+      70.6
+     ],
+     [
+      2017.6666666666667,
+      71.2
+     ],
+     [
+      2017.75,
+      71.2
+     ],
+     [
+      2017.8333333333333,
+      71.2
+     ],
+     [
+      2017.9166666666667,
+      71.2
+     ],
+     [
+      2018.0,
+      70.6
+     ],
+     [
+      2018.0833333333333,
+      70.2
+     ],
+     [
+      2018.1666666666667,
+      69.9
+     ],
+     [
+      2018.25,
+      69.5
+     ],
+     [
+      2018.3333333333333,
+      69.3
+     ],
+     [
+      2018.4166666666667,
+      69.2
+     ],
+     [
+      2018.5,
+      69.2
+     ],
+     [
+      2018.5833333333333,
+      69.2
+     ],
+     [
+      2018.6666666666667,
+      68.9
+     ],
+     [
+      2018.75,
+      68.9
+     ],
+     [
+      2018.8333333333333,
+      68.6
+     ],
+     [
+      2018.9166666666667,
+      68.3
+     ],
+     [
+      2019.0,
+      68.2
+     ],
+     [
+      2019.0833333333333,
+      68.1
+     ],
+     [
+      2019.1666666666667,
+      68.2
+     ],
+     [
+      2019.25,
+      68.3
+     ],
+     [
+      2019.3333333333333,
+      68.3
+     ],
+     [
+      2019.4166666666667,
+      68.3
+     ],
+     [
+      2019.5,
+      68.6
+     ],
+     [
+      2019.5833333333333,
+      68.9
+     ],
+     [
+      2019.6666666666667,
+      69.3
+     ],
+     [
+      2019.75,
+      70.0
+     ],
+     [
+      2019.8333333333333,
+      70.9
+     ],
+     [
+      2019.9166666666667,
+      71.7
+     ],
+     [
+      2020.0,
+      72.7
+     ],
+     [
+      2020.0833333333333,
+      74.0
+     ],
+     [
+      2020.1666666666667,
+      75.3
+     ],
+     [
+      2020.25,
+      77.6
+     ],
+     [
+      2020.3333333333333,
+      81.2
+     ],
+     [
+      2020.4166666666667,
+      83.5
+     ],
+     [
+      2020.5,
+      85.9
+     ],
+     [
+      2020.5833333333333,
+      87.9
+     ],
+     [
+      2020.6666666666667,
+      89.5
+     ],
+     [
+      2020.75,
+      90.7
+     ],
+     [
+      2020.8333333333333,
+      91.8
+     ],
+     [
+      2020.9166666666667,
+      93.1
+     ],
+     [
+      2021.0,
+      95.4
+     ],
+     [
+      2021.0833333333333,
+      96.7
+     ],
+     [
+      2021.1666666666667,
+      98.9
+     ],
+     [
+      2021.25,
+      100.5
+     ],
+     [
+      2021.3333333333333,
+      100.4
+     ],
+     [
+      2021.4166666666667,
+      101.4
+     ],
+     [
+      2021.5,
+      102.3
+     ],
+     [
+      2021.5833333333333,
+      103.4
+     ],
+     [
+      2021.6666666666667,
+      105.0
+     ],
+     [
+      2021.75,
+      106.4
+     ],
+     [
+      2021.8333333333333,
+      107.5
+     ],
+     [
+      2021.9166666666667,
+      108.6
+     ],
+     [
+      2022.0,
+      108.8
+     ],
+     [
+      2022.0833333333333,
+      109.6
+     ],
+     [
+      2022.1666666666667,
+      109.6
+     ],
+     [
+      2022.25,
+      108.8
+     ],
+     [
+      2022.3333333333333,
+      108.4
+     ],
+     [
+      2022.4166666666667,
+      108.3
+     ],
+     [
+      2022.5,
+      108.5
+     ],
+     [
+      2022.5833333333333,
+      108.4
+     ],
+     [
+      2022.6666666666667,
+      108.4
+     ],
+     [
+      2022.75,
+      108.8
+     ],
+     [
+      2022.8333333333333,
+      109.4
+     ],
+     [
+      2022.9166666666667,
+      110.4
+     ],
+     [
+      2023.0,
+      110.8
+     ],
+     [
+      2023.0833333333333,
+      110.7
+     ],
+     [
+      2023.1666666666667,
+      111.1
+     ],
+     [
+      2023.25,
+      111.7
+     ],
+     [
+      2023.3333333333333,
+      112.4
+     ],
+     [
+      2023.4166666666667,
+      112.4
+     ],
+     [
+      2023.5,
+      112.4
+     ],
+     [
+      2023.5833333333333,
+      112.4
+     ],
+     [
+      2023.6666666666667,
+      111.7
+     ],
+     [
+      2023.75,
+      110.7
+     ],
+     [
+      2023.8333333333333,
+      109.6
+     ],
+     [
+      2023.9166666666667,
+      108.0
+     ],
+     [
+      2024.0,
+      106.6
+     ],
+     [
+      2024.0833333333333,
+      105.4
+     ],
+     [
+      2024.1666666666667,
+      103.2
+     ],
+     [
+      2024.25,
+      101.0
+     ],
+     [
+      2024.3333333333333,
+      98.7
+     ],
+     [
+      2024.4166666666667,
+      96.7
+     ],
+     [
+      2024.5,
+      94.1
+     ],
+     [
+      2024.5833333333333,
+      91.0
+     ],
+     [
+      2024.6666666666667,
+      88.4
+     ],
+     [
+      2024.75,
+      85.8
+     ],
+     [
+      2024.8333333333333,
+      83.5
+     ],
+     [
+      2024.9166666666667,
+      81.3
+     ],
+     [
+      2025.0,
+      79.6
+     ],
+     [
+      2025.0833333333333,
+      78.1
+     ],
+     [
+      2025.1666666666667,
+      77.3
+     ],
+     [
+      2025.25,
+      76.2
+     ],
+     [
+      2025.3333333333333,
+      75.1
+     ],
+     [
+      2025.4166666666667,
+      74.1
+     ],
+     [
+      2025.5,
+      73.2
+     ],
+     [
+      2025.5833333333333,
+      72.9
+     ],
+     [
+      2025.6666666666667,
+      72.4
+     ],
+     [
+      2025.75,
+      71.8
+     ],
+     [
+      2025.8333333333333,
+      71.3
+     ],
+     [
+      2025.9166666666667,
+      70.7
+     ],
+     [
+      2026.0,
+      69.8
+     ],
+     [
+      2026.0833333333333,
+      69.2
+     ],
+     [
+      2026.1666666666667,
+      68.1
+     ],
+     [
+      2026.25,
+      67.2
+     ],
+     [
+      2026.3333333333333,
+      66.6
+     ],
+     [
+      2026.4166666666667,
+      65.7
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   2023.5833333333333
+  ],
+  "markText": {
+   "2023.5833333333333": "Aug 2023"
+  },
+  "callout": "Peak: 112,418 (12 months to Aug 2023). Latest: 65,724 (to Jun 2026).",
+  "source": "CDC/NCHS, VSRR provisional drug overdose death counts (predicted values), United States.",
+  "post": "Some good news: U.S. overdose deaths are down 42% from their peak. 📉\n\nPeak: 112,418 deaths in the 12 months to August 2023.\nLatest: 65,724 in the 12 months to June 2026.\nThat's still more than in 2015 (53K).\n\nWhat do you think is driving the drop? 👇\n\nSource: CDC / NCHS provisional drug overdose death counts.\n#overdose #fentanyl #publichealth #health #data #americabythenumbers"
+ },
+ {
+  "id": "causes-of-death",
+  "cat": "Health & Life",
+  "type": "pairs",
+  "legend": [
+   "1900",
+   "2018"
+  ],
+  "decimals": 0,
+  "title": [
+   "Deaths from flu & pneumonia: ",
+   "−95%",
+   " since 1900."
+  ],
+  "sub": "Age-adjusted deaths per 100,000 people",
+  "rows": [
+   {
+    "label": "Flu & pneumonia",
+    "a": 297.5,
+    "b": 14.9
+   },
+   {
+    "label": "Heart disease",
+    "a": 265.4,
+    "b": 163.6
+   },
+   {
+    "label": "Stroke",
+    "a": 244.2,
+    "b": 37.1
+   },
+   {
+    "label": "Cancer",
+    "a": 114.8,
+    "b": 149.1
+   },
+   {
+    "label": "Accidents",
+    "a": 90.3,
+    "b": 48.0
+   }
+  ],
+  "callout": "Cancer is the only one of the five that's higher than in 1900.",
+  "source": "CDC/NCHS, Age-adjusted death rates for selected major causes of death, 1900–2018 (latest year in this series).",
+  "post": "In 1900, flu and pneumonia were America's #1 killer. Since then, their death rate has fallen 95%. 🦠\n\nFlu & pneumonia: 297.5 → 14.9 per 100,000\nStroke: 244.2 → 37.1\nHeart disease: 265.4 → 163.6 (it peaked at 588.8 in 1950)\nCancer is the only one that went up: 114.8 → 149.1\n\nWhy do you think cancer is the exception? 👇\n\nSource: CDC / NCHS, age-adjusted death rates (1900–2018).\n#health #history #medicine #publichealth #data #americabythenumbers"
+ },
+ {
+  "id": "violent-crime",
+  "cat": "Safety",
+  "type": "bars",
+  "decimals": 0,
+  "title": [
+   "Violent crime is down ",
+   "59%",
+   " from its 1991 peak."
+  ],
+  "sub": "Violent crimes per 100,000 people",
+  "data": [
+   [
+    "1985",
+    570
+   ],
+   [
+    "1991",
+    798
+   ],
+   [
+    "1995",
+    721
+   ],
+   [
+    "2000",
+    534
+   ],
+   [
+    "2005",
+    483
+   ],
+   [
+    "2010",
+    408
+   ],
+   [
+    "2015",
+    385
+   ],
+   [
+    "2020",
+    399
+   ],
+   [
+    "2025",
+    330
+   ]
+  ],
+  "peak": "1991",
+  "last": true,
+  "callout": "2025 had the lowest rate in the FBI series that starts in 1985.",
+  "source": "FBI Crime Data Explorer, national estimates, 1985–2025.",
+  "post": "Most Americans think crime keeps rising. The data says violent crime is down 59% since 1991. 🚔\n\n1991: 798 violent crimes per 100,000 people\n2025: 330, the lowest since the FBI series began in 1985.\n\nDoes your area feel safer than 30 years ago? 👇\n\nSource: FBI Crime Data Explorer (national estimates).\n#crime #safety #police #fbi #data #americabythenumbers"
+ },
+ {
+  "id": "murder-rate",
+  "cat": "Safety",
+  "type": "lines",
+  "title": [
+   "The U.S. murder rate is the ",
+   "lowest in 40 years.",
+   ""
+  ],
+  "sub": "Murders per 100,000 people",
+  "series": [
+   {
+    "name": "Murder rate",
+    "color": "red",
+    "decimals": 1,
+    "data": [
+     [
+      1985,
+      8.1
+     ],
+     [
+      1986,
+      8.7
+     ],
+     [
+      1987,
+      8.4
+     ],
+     [
+      1988,
+      8.5
+     ],
+     [
+      1989,
+      8.9
+     ],
+     [
+      1990,
+      9.7
+     ],
+     [
+      1991,
+      10.3
+     ],
+     [
+      1992,
+      9.7
+     ],
+     [
+      1993,
+      9.8
+     ],
+     [
+      1994,
+      9.2
+     ],
+     [
+      1995,
+      8.7
+     ],
+     [
+      1996,
+      7.8
+     ],
+     [
+      1997,
+      7.2
+     ],
+     [
+      1998,
+      6.6
+     ],
+     [
+      1999,
+      5.9
+     ],
+     [
+      2000,
+      5.8
+     ],
+     [
+      2001,
+      5.9
+     ],
+     [
+      2002,
+      5.9
+     ],
+     [
+      2003,
+      5.9
+     ],
+     [
+      2004,
+      5.7
+     ],
+     [
+      2005,
+      5.9
+     ],
+     [
+      2006,
+      5.9
+     ],
+     [
+      2007,
+      5.8
+     ],
+     [
+      2008,
+      5.5
+     ],
+     [
+      2009,
+      5.1
+     ],
+     [
+      2010,
+      4.8
+     ],
+     [
+      2011,
+      4.8
+     ],
+     [
+      2012,
+      4.8
+     ],
+     [
+      2013,
+      4.6
+     ],
+     [
+      2014,
+      4.5
+     ],
+     [
+      2015,
+      5.0
+     ],
+     [
+      2016,
+      5.4
+     ],
+     [
+      2017,
+      5.3
+     ],
+     [
+      2018,
+      5.2
+     ],
+     [
+      2019,
+      5.2
+     ],
+     [
+      2020,
+      6.8
+     ],
+     [
+      2021,
+      6.9
+     ],
+     [
+      2022,
+      6.9
+     ],
+     [
+      2023,
+      6.1
+     ],
+     [
+      2024,
+      5.2
+     ],
+     [
+      2025,
+      4.3
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1991,
+   2021
+  ],
+  "callout": "It spiked in 2020–2022 (≈6.9), then dropped to 4.3 by 2025.",
+  "source": "FBI Crime Data Explorer, national estimates, 1985–2025.",
+  "post": "The U.S. murder rate fell to 4.3 per 100,000 in 2025, the lowest in at least 40 years. 📉\n\n1991: 10.3\n2019: 5.2\n2021: 6.9 (the pandemic-era spike)\n2025: 4.3\n\nWhy do you think murders dropped so fast after 2022? 👇\n\nSource: FBI Crime Data Explorer (national estimates, 1985–2025).\n#crime #murder #safety #fbi #data #americabythenumbers"
+ },
+ {
+  "id": "property-crime",
+  "cat": "Safety",
+  "type": "pairs",
+  "legend": [
+   "1991",
+   "2025"
+  ],
+  "decimals": 0,
+  "title": [
+   "Burglaries fell ",
+   "85%",
+   " since 1991."
+  ],
+  "sub": "Crimes per 100,000 people",
+  "rows": [
+   {
+    "label": "Burglary",
+    "a": 1297,
+    "b": 195
+   },
+   {
+    "label": "Car theft",
+    "a": 699,
+    "b": 200
+   },
+   {
+    "label": "Robbery",
+    "a": 292,
+    "b": 50
+   }
+  ],
+  "callout": "Your home is about 6.6× less likely to be burglarized than in 1991.",
+  "source": "FBI Crime Data Explorer, national estimates, 1985–2025.",
+  "post": "Your home is about 6.6× less likely to be burglarized than in 1991. 🏠\n\nBurglary: 1,297 → 195 per 100,000 people (−85%)\nCar theft: 699 → 200 (−71%)\nRobbery: 292 → 50 (−83%)\n\nDoorbell cameras, less cash at home, or something else? What's your theory? 👇\n\nSource: FBI Crime Data Explorer (national estimates).\n#crime #burglary #homesecurity #safety #data #americabythenumbers"
+ },
+ {
+  "id": "car-theft",
+  "cat": "Safety",
+  "type": "lines",
+  "title": [
+   "Car thefts jumped ",
+   "48%",
+   " from 2019 to 2023. Then crashed."
+  ],
+  "sub": "Motor vehicle thefts per 100,000 people",
+  "series": [
+   {
+    "name": "Car thefts",
+    "color": "red",
+    "decimals": 0,
+    "data": [
+     [
+      1985,
+      472
+     ],
+     [
+      1986,
+      522
+     ],
+     [
+      1987,
+      544
+     ],
+     [
+      1988,
+      596
+     ],
+     [
+      1989,
+      649
+     ],
+     [
+      1990,
+      677
+     ],
+     [
+      1991,
+      699
+     ],
+     [
+      1992,
+      661
+     ],
+     [
+      1993,
+      628
+     ],
+     [
+      1994,
+      615
+     ],
+     [
+      1995,
+      596
+     ],
+     [
+      1996,
+      554
+     ],
+     [
+      1997,
+      542
+     ],
+     [
+      1998,
+      493
+     ],
+     [
+      1999,
+      446
+     ],
+     [
+      2000,
+      437
+     ],
+     [
+      2001,
+      456
+     ],
+     [
+      2002,
+      453
+     ],
+     [
+      2003,
+      455
+     ],
+     [
+      2004,
+      437
+     ],
+     [
+      2005,
+      434
+     ],
+     [
+      2006,
+      410
+     ],
+     [
+      2007,
+      372
+     ],
+     [
+      2008,
+      321
+     ],
+     [
+      2009,
+      264
+     ],
+     [
+      2010,
+      241
+     ],
+     [
+      2011,
+      232
+     ],
+     [
+      2012,
+      232
+     ],
+     [
+      2013,
+      224
+     ],
+     [
+      2014,
+      217
+     ],
+     [
+      2015,
+      223
+     ],
+     [
+      2016,
+      240
+     ],
+     [
+      2017,
+      239
+     ],
+     [
+      2018,
+      231
+     ],
+     [
+      2019,
+      221
+     ],
+     [
+      2020,
+      247
+     ],
+     [
+      2021,
+      240
+     ],
+     [
+      2022,
+      290
+     ],
+     [
+      2023,
+      326
+     ],
+     [
+      2024,
+      257
+     ],
+     [
+      2025,
+      200
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1991,
+   2023
+  ],
+  "callout": "2025: 200, the lowest rate in the series.",
+  "source": "FBI Crime Data Explorer, national estimates, 1985–2025.",
+  "post": "Car thefts jumped 48% from 2019 to 2023, then crashed. 🚗\n\n1991 peak: 699 per 100,000 people\n2019: 221\n2023: 326, the spike, fueled partly by a viral social-media trend targeting some Kia and Hyundai models\n2025: 200, the lowest in the series\n\nHas anyone you know had a car stolen recently? 👇\n\nSource: FBI Crime Data Explorer (national estimates).\n#cartheft #crime #cars #safety #data #americabythenumbers"
+ },
+ {
+  "id": "crimes-solved",
+  "cat": "Safety",
+  "type": "hbars",
+  "suffix": "%",
+  "decimals": 0,
+  "title": [
+   "Only ",
+   "1 in 10",
+   " car thefts gets solved."
+  ],
+  "sub": "Share of crimes cleared by police, 2025",
+  "rows": [
+   {
+    "label": "Murder",
+    "value": 66.7
+   },
+   {
+    "label": "Violent crime (all)",
+    "value": 47.2
+   },
+   {
+    "label": "Robbery",
+    "value": 35.9
+   },
+   {
+    "label": "Burglary",
+    "value": 17.4
+   },
+   {
+    "label": "Car theft",
+    "value": 10.5
+   }
+  ],
+  "highlight": "Car theft",
+  "callout": "Even for murder, about 1 in 3 cases goes unsolved.",
+  "source": "FBI Crime Data Explorer, 2025: crimes cleared (by arrest or exceptional means) ÷ crimes reported.",
+  "post": "Only about 1 in 10 car thefts gets solved in America. 🕵️\n\nShare of crimes cleared by police in 2025:\nMurder: 67%\nAll violent crime: 47%\nRobbery: 36%\nBurglary: 17%\nCar theft: 11%\n\nDid you expect these numbers to be higher or lower? 👇\n\nSource: FBI Crime Data Explorer (\"cleared\" = closed by arrest or exceptional means).\n#crime #police #justice #safety #data #americabythenumbers"
+ },
+ {
+  "id": "eating-out",
+  "cat": "Daily Life",
+  "type": "lines",
+  "title": [
+   "Almost ",
+   "half",
+   " of Americans' food money now goes to eating out."
+  ],
+  "sub": "Food services as % of all food & beverage spending",
+  "series": [
+   {
+    "name": "Eating out",
+    "color": "red",
+    "decimals": 1,
+    "suffix": "%",
+    "data": [
+     [
+      1959,
+      23.3
+     ],
+     [
+      1960,
+      23.6
+     ],
+     [
+      1961,
+      23.6
+     ],
+     [
+      1962,
+      24.4
+     ],
+     [
+      1963,
+      24.9
+     ],
+     [
+      1964,
+      25.1
+     ],
+     [
+      1965,
+      25.4
+     ],
+     [
+      1966,
+      25.6
+     ],
+     [
+      1967,
+      25.8
+     ],
+     [
+      1968,
+      26.6
+     ],
+     [
+      1969,
+      26.7
+     ],
+     [
+      1970,
+      27.2
+     ],
+     [
+      1971,
+      27.5
+     ],
+     [
+      1972,
+      28.2
+     ],
+     [
+      1973,
+      28.5
+     ],
+     [
+      1974,
+      28.1
+     ],
+     [
+      1975,
+      28.9
+     ],
+     [
+      1976,
+      30.0
+     ],
+     [
+      1977,
+      30.5
+     ],
+     [
+      1978,
+      31.3
+     ],
+     [
+      1979,
+      31.8
+     ],
+     [
+      1980,
+      31.8
+     ],
+     [
+      1981,
+      32.3
+     ],
+     [
+      1982,
+      32.7
+     ],
+     [
+      1983,
+      33.5
+     ],
+     [
+      1984,
+      33.8
+     ],
+     [
+      1985,
+      34.0
+     ],
+     [
+      1986,
+      34.6
+     ],
+     [
+      1987,
+      36.0
+     ],
+     [
+      1988,
+      37.0
+     ],
+     [
+      1989,
+      37.2
+     ],
+     [
+      1990,
+      37.5
+     ],
+     [
+      1991,
+      37.7
+     ],
+     [
+      1992,
+      38.6
+     ],
+     [
+      1993,
+      39.1
+     ],
+     [
+      1994,
+      38.8
+     ],
+     [
+      1995,
+      38.7
+     ],
+     [
+      1996,
+      38.3
+     ],
+     [
+      1997,
+      38.6
+     ],
+     [
+      1998,
+      39.2
+     ],
+     [
+      1999,
+      39.1
+     ],
+     [
+      2000,
+      39.6
+     ],
+     [
+      2001,
+      39.5
+     ],
+     [
+      2002,
+      40.0
+     ],
+     [
+      2003,
+      40.3
+     ],
+     [
+      2004,
+      40.6
+     ],
+     [
+      2005,
+      40.7
+     ],
+     [
+      2006,
+      41.0
+     ],
+     [
+      2007,
+      40.9
+     ],
+     [
+      2008,
+      40.5
+     ],
+     [
+      2009,
+      40.2
+     ],
+     [
+      2010,
+      40.6
+     ],
+     [
+      2011,
+      40.8
+     ],
+     [
+      2012,
+      41.1
+     ],
+     [
+      2013,
+      41.3
+     ],
+     [
+      2014,
+      41.6
+     ],
+     [
+      2015,
+      42.5
+     ],
+     [
+      2016,
+      42.9
+     ],
+     [
+      2017,
+      43.0
+     ],
+     [
+      2018,
+      43.5
+     ],
+     [
+      2019,
+      43.8
+     ],
+     [
+      2020,
+      38.0
+     ],
+     [
+      2021,
+      41.7
+     ],
+     [
+      2022,
+      43.3
+     ],
+     [
+      2023,
+      44.9
+     ],
+     [
+      2024,
+      45.4
+     ],
+     [
+      2025,
+      45.9
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1960,
+   2020
+  ],
+  "callout": "In 1960 it was 23.6%. It roughly doubled.",
+  "source": "BEA personal consumption expenditures: food services vs food & beverages for off-premises use (via FRED).",
+  "post": "Almost half of what Americans spend on food now goes to restaurants, takeout and delivery. 🍔\n\n1960: 23.6% of food spending was eating out\n2025: 45.9%\nThe only big drop: 2020, when restaurants closed.\n\nHow often do you cook at home vs. eat out? 👇\n\nSource: U.S. Bureau of Economic Analysis (consumer spending).\n#food #restaurants #cooking #lifestyle #data #americabythenumbers"
+ },
+ {
+  "id": "miles-driven",
+  "cat": "Daily Life",
+  "type": "lines",
+  "title": [
+   "Americans drive ",
+   "79% more",
+   " miles per person than in 1970."
+  ],
+  "sub": "Miles driven per person per year",
+  "series": [
+   {
+    "name": "Miles",
+    "color": "red",
+    "decimals": 0,
+    "data": [
+     [
+      1970,
+      5429
+     ],
+     [
+      1971,
+      5677
+     ],
+     [
+      1972,
+      6014
+     ],
+     [
+      1973,
+      6146
+     ],
+     [
+      1974,
+      6002
+     ],
+     [
+      1975,
+      6129
+     ],
+     [
+      1976,
+      6432
+     ],
+     [
+      1977,
+      6610
+     ],
+     [
+      1978,
+      6918
+     ],
+     [
+      1979,
+      6756
+     ],
+     [
+      1980,
+      6645
+     ],
+     [
+      1981,
+      6709
+     ],
+     [
+      1982,
+      6828
+     ],
+     [
+      1983,
+      7008
+     ],
+     [
+      1984,
+      7232
+     ],
+     [
+      1985,
+      7408
+     ],
+     [
+      1986,
+      7605
+     ],
+     [
+      1987,
+      7890
+     ],
+     [
+      1988,
+      8229
+     ],
+     [
+      1989,
+      8477
+     ],
+     [
+      1990,
+      8530
+     ],
+     [
+      1991,
+      8516
+     ],
+     [
+      1992,
+      8691
+     ],
+     [
+      1993,
+      8773
+     ],
+     [
+      1994,
+      8899
+     ],
+     [
+      1995,
+      9039
+     ],
+     [
+      1996,
+      9151
+     ],
+     [
+      1997,
+      9327
+     ],
+     [
+      1998,
+      9455
+     ],
+     [
+      1999,
+      9541
+     ],
+     [
+      2000,
+      9681
+     ],
+     [
+      2001,
+      9757
+     ],
+     [
+      2002,
+      9873
+     ],
+     [
+      2003,
+      9902
+     ],
+     [
+      2004,
+      10065
+     ],
+     [
+      2005,
+      10055
+     ],
+     [
+      2006,
+      10041
+     ],
+     [
+      2007,
+      9997
+     ],
+     [
+      2008,
+      9723
+     ],
+     [
+      2009,
+      9584
+     ],
+     [
+      2010,
+      9540
+     ],
+     [
+      2011,
+      9413
+     ],
+     [
+      2012,
+      9398
+     ],
+     [
+      2013,
+      9389
+     ],
+     [
+      2014,
+      9431
+     ],
+     [
+      2015,
+      9574
+     ],
+     [
+      2016,
+      9745
+     ],
+     [
+      2017,
+      9798
+     ],
+     [
+      2018,
+      9829
+     ],
+     [
+      2019,
+      9844
+     ],
+     [
+      2020,
+      8743
+     ],
+     [
+      2021,
+      9423
+     ],
+     [
+      2022,
+      9525
+     ],
+     [
+      2023,
+      9590
+     ],
+     [
+      2024,
+      9656
+     ],
+     [
+      2025,
+      9705
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1970,
+   2004,
+   2020
+  ],
+  "callout": "It peaked in 2004 (10,065 miles) and never fully came back.",
+  "source": "FHWA vehicle miles traveled, 12-month totals (via FRED) ÷ Census population.",
+  "post": "The average American drives 9,705 miles a year, 79% more than in 1970. 🚙\n\n1970: 5,429 miles per person\n2004 (peak): 10,065\n2020 (lockdowns): 8,743\n2025: 9,705\n\nHow many miles do you drive a year? 👇\n\nSource: Federal Highway Administration; U.S. Census Bureau.\n#driving #cars #commute #lifestyle #data #americabythenumbers"
+ },
+ {
+  "id": "living-alone",
+  "cat": "Daily Life",
+  "type": "bars",
+  "suffix": "%",
+  "decimals": 1,
+  "title": [
+   "Nearly ",
+   "3 in 10",
+   " American homes have just one person."
+  ],
+  "sub": "One-person households, % of all households",
+  "data": [
+   [
+    "1960",
+    13.1
+   ],
+   [
+    "1970",
+    17.1
+   ],
+   [
+    "1980",
+    22.7
+   ],
+   [
+    "1990",
+    24.6
+   ],
+   [
+    "2000",
+    25.5
+   ],
+   [
+    "2010",
+    26.7
+   ],
+   [
+    "2020",
+    28.2
+   ],
+   [
+    "2026",
+    29.5
+   ]
+  ],
+  "last": true,
+  "callout": "In 1960 it was about 1 in 8 (13.1%).",
+  "source": "U.S. Census Bureau, Current Population Survey, Table HH-4 (households by size).",
+  "post": "Nearly 3 in 10 American homes now have just one person living in them. 🏠\n\n1960: 13.1% of households\n2000: 25.5%\n2026: 29.5%\n\nThat's about 40.5 million people living alone.\n\nDo you live alone, and do you like it? 👇\n\nSource: U.S. Census Bureau, Current Population Survey.\n#livingalone #single #lifestyle #housing #data #americabythenumbers"
+ },
+ {
+  "id": "household-size",
+  "cat": "Daily Life",
+  "type": "bars",
+  "decimals": 2,
+  "title": [
+   "The average household shrank from ",
+   "3.7 to 2.5",
+   " people."
+  ],
+  "sub": "Average number of people per household",
+  "data": [
+   [
+    "1940",
+    3.67
+   ],
+   [
+    "1950",
+    3.37
+   ],
+   [
+    "1960",
+    3.33
+   ],
+   [
+    "1970",
+    3.14
+   ],
+   [
+    "1980",
+    2.76
+   ],
+   [
+    "1990",
+    2.63
+   ],
+   [
+    "2000",
+    2.62
+   ],
+   [
+    "2010",
+    2.59
+   ],
+   [
+    "2026",
+    2.47
+   ]
+  ],
+  "last": true,
+  "callout": "Fewer kids, more people living alone, and longer lives.",
+  "source": "U.S. Census Bureau, Table HH-6 (1940 Census; Current Population Survey 1950–2026).",
+  "post": "The average American household shrank from 3.67 people in 1940 to 2.47 today. 👨‍👩‍👧\n\n1940: 3.67\n1970: 3.14\n2000: 2.62\n2026: 2.47\n\nHow many people lived in the house you grew up in? 👇\n\nSource: U.S. Census Bureau.\n#family #household #demographics #lifestyle #data #americabythenumbers"
+ },
+ {
+  "id": "budget-shares",
+  "cat": "Daily Life",
+  "type": "pairs",
+  "legend": [
+   "1960",
+   "2025"
+  ],
+  "suffix": "%",
+  "decimals": 1,
+  "title": [
+   "Health care's share of our spending ",
+   "more than tripled.",
+   ""
+  ],
+  "sub": "% of all consumer spending",
+  "rows": [
+   {
+    "label": "Health care",
+    "a": 4.8,
+    "b": 17.1
+   },
+   {
+    "label": "Housing & utilities",
+    "a": 17.1,
+    "b": 18.3
+   },
+   {
+    "label": "Groceries",
+    "a": 18.9,
+    "b": 7.3
+   },
+   {
+    "label": "Eating out",
+    "a": 5.8,
+    "b": 6.2
+   },
+   {
+    "label": "Clothing & shoes",
+    "a": 7.8,
+    "b": 2.7
+   }
+  ],
+  "callout": "Groceries went the other way: 18.9% → 7.3%.",
+  "source": "BEA personal consumption expenditures by category (via FRED). Includes health care paid by insurers and government on behalf of households.",
+  "post": "Where Americans' money goes, 1960 vs 2025: 💸\n\nHealth care: 4.8% → 17.1% of all spending\nHousing & utilities: 17.1% → 18.3%\nGroceries: 18.9% → 7.3%\nClothing & shoes: 7.8% → 2.7%\n\nNote: health care includes what insurers and government pay on our behalf.\n\nWhich line surprises you most? 👇\n\nSource: U.S. Bureau of Economic Analysis.\n#healthcare #spending #budget #economy #data #americabythenumbers"
+ },
+ {
+  "id": "women-college",
+  "cat": "Work & Education",
+  "type": "bars",
+  "suffix": "%",
+  "decimals": 1,
+  "title": [
+   "Women are now ",
+   "58%",
+   " of U.S. college students."
+  ],
+  "sub": "Women as % of college enrollment",
+  "data": [
+   [
+    "1947",
+    29.0
+   ],
+   [
+    "1959",
+    35.9
+   ],
+   [
+    "1970",
+    41.2
+   ],
+   [
+    "1979",
+    50.9
+   ],
+   [
+    "1990",
+    54.5
+   ],
+   [
+    "2000",
+    56.1
+   ],
+   [
+    "2010",
+    57.0
+   ],
+   [
+    "2022",
+    57.9
+   ]
+  ],
+  "peak": "1979",
+  "last": true,
+  "callout": "1979 was the first year women outnumbered men on campus.",
+  "source": "NCES Digest of Education Statistics, Table 303.10 (fall enrollment, degree-granting institutions).",
+  "post": "Women are now 58% of American college students. 🎓\n\n1947: 29.0%\n1979: 50.9%, the first year women outnumbered men\n2022: 57.9%\n\nWhy do you think fewer young men go to college? 👇\n\nSource: National Center for Education Statistics.\n#college #education #women #men #data #americabythenumbers"
+ },
+ {
+  "id": "teen-summer-jobs",
+  "cat": "Work & Education",
+  "type": "lines",
+  "title": [
+   "In 1978, ",
+   "60%",
+   " of teens worked in July. Today: 36.5%."
+  ],
+  "sub": "Employment rate of 16–19-year-olds in July",
+  "series": [
+   {
+    "name": "Teens employed",
+    "color": "red",
+    "decimals": 1,
+    "suffix": "%",
+    "data": [
+     [
+      1948,
+      58.3
+     ],
+     [
+      1949,
+      53.4
+     ],
+     [
+      1950,
+      55.2
+     ],
+     [
+      1951,
+      58.9
+     ],
+     [
+      1952,
+      57.5
+     ],
+     [
+      1953,
+      56.6
+     ],
+     [
+      1954,
+      51.3
+     ],
+     [
+      1955,
+      54.2
+     ],
+     [
+      1956,
+      57.7
+     ],
+     [
+      1957,
+      56.2
+     ],
+     [
+      1958,
+      49.0
+     ],
+     [
+      1959,
+      50.8
+     ],
+     [
+      1960,
+      52.6
+     ],
+     [
+      1961,
+      50.5
+     ],
+     [
+      1962,
+      52.0
+     ],
+     [
+      1963,
+      48.1
+     ],
+     [
+      1964,
+      49.2
+     ],
+     [
+      1965,
+      52.1
+     ],
+     [
+      1966,
+      56.0
+     ],
+     [
+      1967,
+      55.9
+     ],
+     [
+      1968,
+      55.3
+     ],
+     [
+      1969,
+      56.6
+     ],
+     [
+      1970,
+      54.5
+     ],
+     [
+      1971,
+      53.6
+     ],
+     [
+      1972,
+      55.2
+     ],
+     [
+      1973,
+      57.3
+     ],
+     [
+      1974,
+      57.0
+     ],
+     [
+      1975,
+      54.6
+     ],
+     [
+      1976,
+      56.6
+     ],
+     [
+      1977,
+      57.6
+     ],
+     [
+      1978,
+      60.1
+     ],
+     [
+      1979,
+      59.9
+     ],
+     [
+      1980,
+      57.8
+     ],
+     [
+      1981,
+      55.7
+     ],
+     [
+      1982,
+      52.1
+     ],
+     [
+      1983,
+      53.5
+     ],
+     [
+      1984,
+      56.7
+     ],
+     [
+      1985,
+      56.6
+     ],
+     [
+      1986,
+      56.7
+     ],
+     [
+      1987,
+      57.3
+     ],
+     [
+      1988,
+      59.6
+     ],
+     [
+      1989,
+      59.6
+     ],
+     [
+      1990,
+      56.4
+     ],
+     [
+      1991,
+      52.3
+     ],
+     [
+      1992,
+      52.0
+     ],
+     [
+      1993,
+      53.3
+     ],
+     [
+      1994,
+      54.0
+     ],
+     [
+      1995,
+      54.8
+     ],
+     [
+      1996,
+      54.0
+     ],
+     [
+      1997,
+      53.0
+     ],
+     [
+      1998,
+      54.7
+     ],
+     [
+      1999,
+      54.5
+     ],
+     [
+      2000,
+      53.5
+     ],
+     [
+      2001,
+      51.5
+     ],
+     [
+      2002,
+      47.7
+     ],
+     [
+      2003,
+      43.7
+     ],
+     [
+      2004,
+      43.9
+     ],
+     [
+      2005,
+      44.3
+     ],
+     [
+      2006,
+      44.9
+     ],
+     [
+      2007,
+      42.3
+     ],
+     [
+      2008,
+      39.2
+     ],
+     [
+      2009,
+      35.0
+     ],
+     [
+      2010,
+      31.3
+     ],
+     [
+      2011,
+      31.0
+     ],
+     [
+      2012,
+      32.7
+     ],
+     [
+      2013,
+      32.8
+     ],
+     [
+      2014,
+      33.4
+     ],
+     [
+      2015,
+      34.3
+     ],
+     [
+      2016,
+      36.1
+     ],
+     [
+      2017,
+      36.7
+     ],
+     [
+      2018,
+      37.2
+     ],
+     [
+      2019,
+      38.4
+     ],
+     [
+      2020,
+      32.3
+     ],
+     [
+      2021,
+      38.9
+     ],
+     [
+      2022,
+      38.4
+     ],
+     [
+      2023,
+      38.0
+     ],
+     [
+      2024,
+      37.9
+     ],
+     [
+      2025,
+      35.2
+     ],
+     [
+      2026,
+      36.5
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1978,
+   2011
+  ],
+  "callout": "Low point: 31% in 2011, after the Great Recession.",
+  "source": "BLS Current Population Survey, employment-population ratio, ages 16–19, July, not seasonally adjusted (LNU02300012).",
+  "post": "The summer job is disappearing. ☀️\n\nIn July 1978, 60.1% of American teens (16–19) had a job.\nJuly 2011: 31.0%, the low point.\nJuly 2026: 36.5%.\n\nDid you have a summer job as a teen? What was it? 👇\n\nSource: U.S. Bureau of Labor Statistics.\n#summerjob #teens #jobs #work #data #americabythenumbers"
+ },
+ {
+  "id": "factory-jobs",
+  "cat": "Work & Education",
+  "type": "lines",
+  "title": [
+   "In the 1950s, ",
+   "1 in 3",
+   " U.S. jobs were in factories. Today: 1 in 13."
+  ],
+  "sub": "Manufacturing jobs, % of all nonfarm jobs",
+  "series": [
+   {
+    "name": "Manufacturing",
+    "color": "red",
+    "decimals": 1,
+    "suffix": "%",
+    "data": [
+     [
+      1939,
+      30.8
+     ],
+     [
+      1940,
+      31.2
+     ],
+     [
+      1941,
+      33.1
+     ],
+     [
+      1942,
+      34.9
+     ],
+     [
+      1943,
+      37.9
+     ],
+     [
+      1944,
+      37.9
+     ],
+     [
+      1945,
+      35.2
+     ],
+     [
+      1946,
+      32.4
+     ],
+     [
+      1947,
+      32.5
+     ],
+     [
+      1948,
+      31.9
+     ],
+     [
+      1949,
+      30.3
+     ],
+     [
+      1950,
+      30.9
+     ],
+     [
+      1951,
+      31.4
+     ],
+     [
+      1952,
+      31.3
+     ],
+     [
+      1953,
+      32.1
+     ],
+     [
+      1954,
+      30.6
+     ],
+     [
+      1955,
+      30.6
+     ],
+     [
+      1956,
+      30.2
+     ],
+     [
+      1957,
+      29.8
+     ],
+     [
+      1958,
+      28.5
+     ],
+     [
+      1959,
+      28.7
+     ],
+     [
+      1960,
+      28.4
+     ],
+     [
+      1961,
+      27.7
+     ],
+     [
+      1962,
+      27.8
+     ],
+     [
+      1963,
+      27.5
+     ],
+     [
+      1964,
+      27.2
+     ],
+     [
+      1965,
+      27.3
+     ],
+     [
+      1966,
+      27.6
+     ],
+     [
+      1967,
+      27.1
+     ],
+     [
+      1968,
+      26.8
+     ],
+     [
+      1969,
+      26.3
+     ],
+     [
+      1970,
+      25.1
+     ],
+     [
+      1971,
+      24.1
+     ],
+     [
+      1972,
+      23.9
+     ],
+     [
+      1973,
+      24.2
+     ],
+     [
+      1974,
+      23.6
+     ],
+     [
+      1975,
+      21.9
+     ],
+     [
+      1976,
+      22.1
+     ],
+     [
+      1977,
+      22.0
+     ],
+     [
+      1978,
+      21.8
+     ],
+     [
+      1979,
+      21.6
+     ],
+     [
+      1980,
+      20.7
+     ],
+     [
+      1981,
+      20.4
+     ],
+     [
+      1982,
+      19.4
+     ],
+     [
+      1983,
+      18.9
+     ],
+     [
+      1984,
+      19.0
+     ],
+     [
+      1985,
+      18.3
+     ],
+     [
+      1986,
+      17.6
+     ],
+     [
+      1987,
+      17.2
+     ],
+     [
+      1988,
+      17.0
+     ],
+     [
+      1989,
+      16.6
+     ],
+     [
+      1990,
+      16.2
+     ],
+     [
+      1991,
+      15.7
+     ],
+     [
+      1992,
+      15.4
+     ],
+     [
+      1993,
+      15.1
+     ],
+     [
+      1994,
+      14.9
+     ],
+     [
+      1995,
+      14.7
+     ],
+     [
+      1996,
+      14.4
+     ],
+     [
+      1997,
+      14.2
+     ],
+     [
+      1998,
+      13.9
+     ],
+     [
+      1999,
+      13.4
+     ],
+     [
+      2000,
+      13.1
+     ],
+     [
+      2001,
+      12.4
+     ],
+     [
+      2002,
+      11.7
+     ],
+     [
+      2003,
+      11.1
+     ],
+     [
+      2004,
+      10.9
+     ],
+     [
+      2005,
+      10.6
+     ],
+     [
+      2006,
+      10.4
+     ],
+     [
+      2007,
+      10.1
+     ],
+     [
+      2008,
+      9.8
+     ],
+     [
+      2009,
+      9.0
+     ],
+     [
+      2010,
+      8.8
+     ],
+     [
+      2011,
+      8.9
+     ],
+     [
+      2012,
+      8.9
+     ],
+     [
+      2013,
+      8.8
+     ],
+     [
+      2014,
+      8.8
+     ],
+     [
+      2015,
+      8.7
+     ],
+     [
+      2016,
+      8.5
+     ],
+     [
+      2017,
+      8.5
+     ],
+     [
+      2018,
+      8.5
+     ],
+     [
+      2019,
+      8.5
+     ],
+     [
+      2020,
+      8.5
+     ],
+     [
+      2021,
+      8.4
+     ],
+     [
+      2022,
+      8.4
+     ],
+     [
+      2023,
+      8.3
+     ],
+     [
+      2024,
+      8.1
+     ],
+     [
+      2025,
+      8.0
+     ],
+     [
+      2026,
+      7.9
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   1943,
+   1953
+  ],
+  "callout": "The WWII peak: 37.9% of all jobs in 1943.",
+  "source": "BLS Current Employment Statistics: manufacturing employees ÷ total nonfarm employees (via FRED).",
+  "post": "In the 1950s, about 1 in 3 American jobs was in a factory. Today it's 1 in 13. 🏭\n\n1943 (WWII): 37.9%\n1953: 32.1%\n2000: 13.1%\n2026: 7.9%\n\nNote: the number of factory jobs fell much less than their share. Most new jobs were created in services.\n\nDid anyone in your family work in a factory? 👇\n\nSource: U.S. Bureau of Labor Statistics.\n#manufacturing #jobs #factory #economy #data #americabythenumbers"
+ },
+ {
+  "id": "test-scores",
+  "cat": "Work & Education",
+  "type": "lines",
+  "title": [
+   "8th-grade math scores fell back to ",
+   "2000 levels.",
+   ""
+  ],
+  "sub": "NAEP average score, 8th grade (0–500 scale)",
+  "series": [
+   {
+    "name": "Math",
+    "color": "white",
+    "decimals": 0,
+    "data": [
+     [
+      1996,
+      270.5
+     ],
+     [
+      2000,
+      273.1
+     ],
+     [
+      2003,
+      277.6
+     ],
+     [
+      2005,
+      278.8
+     ],
+     [
+      2007,
+      281.3
+     ],
+     [
+      2009,
+      282.9
+     ],
+     [
+      2011,
+      283.9
+     ],
+     [
+      2013,
+      284.6
+     ],
+     [
+      2015,
+      282.2
+     ],
+     [
+      2017,
+      282.8
+     ],
+     [
+      2019,
+      282.0
+     ],
+     [
+      2022,
+      274.3
+     ],
+     [
+      2024,
+      273.8
+     ]
+    ]
+   },
+   {
+    "name": "Reading",
+    "color": "red",
+    "decimals": 0,
+    "data": [
+     [
+      2003,
+      263.3
+     ],
+     [
+      2005,
+      262.2
+     ],
+     [
+      2007,
+      262.8
+     ],
+     [
+      2009,
+      264.0
+     ],
+     [
+      2011,
+      265.2
+     ],
+     [
+      2013,
+      267.6
+     ],
+     [
+      2015,
+      265.4
+     ],
+     [
+      2017,
+      266.6
+     ],
+     [
+      2019,
+      263.1
+     ],
+     [
+      2022,
+      260.5
+     ],
+     [
+      2024,
+      258.0
+     ]
+    ]
+   }
+  ],
+  "callout": "Reading: 258 in 2024, the lowest since at least 2003.",
+  "source": "NCES, National Assessment of Educational Progress (NAEP) Data Service, national average scale scores.",
+  "post": "8th-grade math scores have fallen back to where they were in 2000. 📚\n\nMath: peak 284.6 (2013) → 273.8 (2024). In 2000 it was 273.1.\nReading: 267.6 (2013) → 258 (2024), the lowest since at least 2003.\nThe decline started before COVID, and the pandemic made it worse.\n\nWhat's the main cause: phones, the pandemic, or schools? 👇\n\nSource: National Assessment of Educational Progress (NAEP), NCES.\n#education #school #students #math #data #americabythenumbers"
+ },
+ {
+  "id": "young-degrees",
+  "cat": "Work & Education",
+  "type": "lines",
+  "title": [
+   "Young women are now ",
+   "far more likely",
+   " than men to have a degree."
+  ],
+  "sub": "Ages 25–29 with a bachelor's degree or more, %",
+  "series": [
+   {
+    "name": "Men",
+    "color": "white",
+    "decimals": 1,
+    "suffix": "%",
+    "data": [
+     [
+      1940,
+      6.9
+     ],
+     [
+      1947,
+      5.8
+     ],
+     [
+      1950,
+      9.6
+     ],
+     [
+      1952,
+      13.8
+     ],
+     [
+      1957,
+      13.5
+     ],
+     [
+      1959,
+      14.8
+     ],
+     [
+      1962,
+      17.2
+     ],
+     [
+      1964,
+      16.6
+     ],
+     [
+      1965,
+      15.6
+     ],
+     [
+      1966,
+      16.8
+     ],
+     [
+      1967,
+      17.2
+     ],
+     [
+      1968,
+      18.0
+     ],
+     [
+      1969,
+      19.4
+     ],
+     [
+      1970,
+      20.0
+     ],
+     [
+      1971,
+      20.1
+     ],
+     [
+      1972,
+      22.0
+     ],
+     [
+      1973,
+      21.6
+     ],
+     [
+      1974,
+      23.9
+     ],
+     [
+      1975,
+      25.1
+     ],
+     [
+      1976,
+      27.5
+     ],
+     [
+      1977,
+      27.0
+     ],
+     [
+      1978,
+      26.0
+     ],
+     [
+      1979,
+      25.6
+     ],
+     [
+      1980,
+      24.0
+     ],
+     [
+      1981,
+      23.1
+     ],
+     [
+      1982,
+      23.3
+     ],
+     [
+      1983,
+      23.9
+     ],
+     [
+      1984,
+      23.2
+     ],
+     [
+      1985,
+      23.1
+     ],
+     [
+      1986,
+      22.9
+     ],
+     [
+      1987,
+      22.3
+     ],
+     [
+      1988,
+      23.2
+     ],
+     [
+      1989,
+      23.9
+     ],
+     [
+      1990,
+      23.7
+     ],
+     [
+      1991,
+      23.0
+     ],
+     [
+      1992,
+      23.2
+     ],
+     [
+      1993,
+      23.4
+     ],
+     [
+      1994,
+      22.5
+     ],
+     [
+      1995,
+      24.5
+     ],
+     [
+      1996,
+      26.1
+     ],
+     [
+      1997,
+      26.3
+     ],
+     [
+      1998,
+      25.6
+     ],
+     [
+      1999,
+      26.8
+     ],
+     [
+      2000,
+      27.9
+     ],
+     [
+      2001,
+      25.5
+     ],
+     [
+      2002,
+      26.9
+     ],
+     [
+      2003,
+      26.0
+     ],
+     [
+      2004,
+      26.1
+     ],
+     [
+      2005,
+      25.5
+     ],
+     [
+      2006,
+      25.3
+     ],
+     [
+      2007,
+      26.3
+     ],
+     [
+      2008,
+      26.8
+     ],
+     [
+      2009,
+      26.6
+     ],
+     [
+      2010,
+      27.8
+     ],
+     [
+      2011,
+      28.4
+     ],
+     [
+      2012,
+      29.8
+     ],
+     [
+      2013,
+      30.2
+     ],
+     [
+      2014,
+      30.9
+     ],
+     [
+      2015,
+      32.4
+     ],
+     [
+      2016,
+      32.7
+     ],
+     [
+      2017,
+      32.0
+     ],
+     [
+      2018,
+      33.2
+     ],
+     [
+      2019,
+      35.7
+     ],
+     [
+      2020,
+      34.7
+     ],
+     [
+      2021,
+      34.4
+     ],
+     [
+      2022,
+      35.1
+     ],
+     [
+      2023,
+      35.9
+     ],
+     [
+      2024,
+      34.9
+     ],
+     [
+      2025,
+      37.1
+     ]
+    ]
+   },
+   {
+    "name": "Women",
+    "color": "red",
+    "decimals": 1,
+    "suffix": "%",
+    "data": [
+     [
+      1940,
+      4.9
+     ],
+     [
+      1947,
+      5.4
+     ],
+     [
+      1950,
+      5.9
+     ],
+     [
+      1952,
+      6.7
+     ],
+     [
+      1957,
+      7.5
+     ],
+     [
+      1959,
+      7.6
+     ],
+     [
+      1962,
+      9.2
+     ],
+     [
+      1964,
+      9.2
+     ],
+     [
+      1965,
+      9.5
+     ],
+     [
+      1966,
+      11.3
+     ],
+     [
+      1967,
+      12.1
+     ],
+     [
+      1968,
+      11.6
+     ],
+     [
+      1969,
+      12.8
+     ],
+     [
+      1970,
+      12.9
+     ],
+     [
+      1971,
+      13.8
+     ],
+     [
+      1972,
+      16.0
+     ],
+     [
+      1973,
+      16.4
+     ],
+     [
+      1974,
+      17.6
+     ],
+     [
+      1975,
+      18.7
+     ],
+     [
+      1976,
+      20.1
+     ],
+     [
+      1977,
+      21.1
+     ],
+     [
+      1978,
+      20.6
+     ],
+     [
+      1979,
+      20.5
+     ],
+     [
+      1980,
+      21.0
+     ],
+     [
+      1981,
+      19.6
+     ],
+     [
+      1982,
+      20.2
+     ],
+     [
+      1983,
+      21.1
+     ],
+     [
+      1984,
+      20.7
+     ],
+     [
+      1985,
+      21.3
+     ],
+     [
+      1986,
+      21.9
+     ],
+     [
+      1987,
+      21.7
+     ],
+     [
+      1988,
+      21.9
+     ],
+     [
+      1989,
+      22.9
+     ],
+     [
+      1990,
+      22.8
+     ],
+     [
+      1991,
+      23.4
+     ],
+     [
+      1992,
+      24.0
+     ],
+     [
+      1993,
+      23.9
+     ],
+     [
+      1994,
+      24.0
+     ],
+     [
+      1995,
+      24.9
+     ],
+     [
+      1996,
+      28.2
+     ],
+     [
+      1997,
+      29.3
+     ],
+     [
+      1998,
+      29.0
+     ],
+     [
+      1999,
+      29.5
+     ],
+     [
+      2000,
+      30.1
+     ],
+     [
+      2001,
+      31.3
+     ],
+     [
+      2002,
+      31.8
+     ],
+     [
+      2003,
+      30.9
+     ],
+     [
+      2004,
+      31.4
+     ],
+     [
+      2005,
+      32.2
+     ],
+     [
+      2006,
+      31.6
+     ],
+     [
+      2007,
+      33.0
+     ],
+     [
+      2008,
+      34.9
+     ],
+     [
+      2009,
+      34.8
+     ],
+     [
+      2010,
+      35.7
+     ],
+     [
+      2011,
+      36.1
+     ],
+     [
+      2012,
+      37.2
+     ],
+     [
+      2013,
+      37.0
+     ],
+     [
+      2014,
+      37.2
+     ],
+     [
+      2015,
+      38.9
+     ],
+     [
+      2016,
+      39.5
+     ],
+     [
+      2017,
+      39.3
+     ],
+     [
+      2018,
+      40.8
+     ],
+     [
+      2019,
+      41.8
+     ],
+     [
+      2020,
+      43.8
+     ],
+     [
+      2021,
+      43.8
+     ],
+     [
+      2022,
+      44.1
+     ],
+     [
+      2023,
+      45.2
+     ],
+     [
+      2024,
+      45.5
+     ],
+     [
+      2025,
+      44.6
+     ]
+    ]
+   }
+  ],
+  "callout": "In 1970, men led: 20% vs 12.9%.",
+  "source": "U.S. Census Bureau, Current Population Survey, Table A-2 (educational attainment, 1940–2025).",
+  "post": "Among Americans aged 25–29, women are now far more likely than men to have a college degree. 🎓\n\n1940: men 6.9%, women 4.9%\n1970: men 20%, women 12.9%\n2025: men 37.1%, women 44.6%\n\nWhat does this mean for dating, marriage and jobs? 👇\n\nSource: U.S. Census Bureau, Current Population Survey.\n#education #college #women #men #data #americabythenumbers"
+ },
+ {
+  "id": "baby-names",
+  "cat": "Tech & Lifestyle",
+  "type": "names",
+  "title": [
+   "The #1 girls' name of 1975 is now ",
+   "#586.",
+   ""
+  ],
+  "sub": "Top 5 girls' names of 1975 and where they rank in 2025",
+  "rows": [
+   {
+    "name": "Jennifer",
+    "then": 1,
+    "now": 586
+   },
+   {
+    "name": "Amy",
+    "then": 2,
+    "now": 257
+   },
+   {
+    "name": "Heather",
+    "then": 3,
+    "now": 1264
+   },
+   {
+    "name": "Melissa",
+    "then": 4,
+    "now": 420
+   },
+   {
+    "name": "Angela",
+    "then": 5,
+    "now": 408
+   }
+  ],
+  "callout": "2025's top 5: Olivia, Charlotte, Emma, Amelia, Sophia.",
+  "source": "Social Security Administration, baby names from Social Security card applications (1975, 2025).",
+  "post": "In 1975, Jennifer was the #1 girls' name in America. In 2025 it ranked #586. 👶\n\n1975's top 5 girls' names and their 2025 rank:\n1. Jennifer → #586\n2. Amy → #257\n3. Heather → #1264\n4. Melissa → #420\n5. Angela → #408\n\n2025's top 5: Olivia, Charlotte, Emma, Amelia, Sophia.\nBoys changed less: Michael (#1 in 1975) is still #21, and James is #6.\n\nIs your name on the list? Tag a Jennifer 👇\n\nSource: Social Security Administration.\n#babynames #names #nostalgia #70s #data #americabythenumbers"
+ },
+ {
+  "id": "name-diversity",
+  "cat": "Tech & Lifestyle",
+  "type": "bars",
+  "suffix": "%",
+  "decimals": 1,
+  "title": [
+   "In 1950, ",
+   "29%",
+   " of babies got a top-10 name. Today: 7.5%."
+  ],
+  "sub": "Babies given one of the 10 most popular boys' or girls' names",
+  "data": [
+   [
+    "1950",
+    29.1
+   ],
+   [
+    "1960",
+    23.2
+   ],
+   [
+    "1970",
+    21.7
+   ],
+   [
+    "1980",
+    20.5
+   ],
+   [
+    "1990",
+    17.8
+   ],
+   [
+    "2000",
+    11.9
+   ],
+   [
+    "2010",
+    8.9
+   ],
+   [
+    "2020",
+    7.9
+   ],
+   [
+    "2025",
+    7.5
+   ]
+  ],
+  "peak": "1950",
+  "last": true,
+  "callout": "Different names on the list tripled: 10,305 → 31,227.",
+  "source": "Social Security Administration baby names (names given to at least 5 babies of one sex per year).",
+  "post": "Parents have stopped picking the same names. 🍼\n\n1950: 29.1% of babies got a top-10 name\n1990: 17.8%\n2025: 7.5%\n\nThe number of different names on the national list tripled, from 10,305 to 31,227.\n\nDid you pick a classic or a unique name for your kids? 👇\n\nSource: Social Security Administration.\n#babynames #names #parenting #trends #data #americabythenumbers"
+ },
+ {
+  "id": "online-shopping",
+  "cat": "Tech & Lifestyle",
+  "type": "lines",
+  "title": [
+   "Online shopping went from ",
+   "0.6% to 17.9%",
+   " of U.S. retail."
+  ],
+  "sub": "E-commerce share of all retail sales (seasonally adjusted)",
+  "series": [
+   {
+    "name": "E-commerce",
+    "color": "red",
+    "decimals": 1,
+    "suffix": "%",
+    "data": [
+     [
+      1999.75,
+      0.6
+     ],
+     [
+      2000.0,
+      0.8
+     ],
+     [
+      2000.25,
+      0.9
+     ],
+     [
+      2000.5,
+      1.0
+     ],
+     [
+      2000.75,
+      1.0
+     ],
+     [
+      2001.0,
+      1.1
+     ],
+     [
+      2001.25,
+      1.1
+     ],
+     [
+      2001.5,
+      1.1
+     ],
+     [
+      2001.75,
+      1.2
+     ],
+     [
+      2002.0,
+      1.3
+     ],
+     [
+      2002.25,
+      1.4
+     ],
+     [
+      2002.5,
+      1.5
+     ],
+     [
+      2002.75,
+      1.5
+     ],
+     [
+      2003.0,
+      1.6
+     ],
+     [
+      2003.25,
+      1.7
+     ],
+     [
+      2003.5,
+      1.8
+     ],
+     [
+      2003.75,
+      1.9
+     ],
+     [
+      2004.0,
+      2.0
+     ],
+     [
+      2004.25,
+      2.0
+     ],
+     [
+      2004.5,
+      2.1
+     ],
+     [
+      2004.75,
+      2.2
+     ],
+     [
+      2005.0,
+      2.3
+     ],
+     [
+      2005.25,
+      2.4
+     ],
+     [
+      2005.5,
+      2.5
+     ],
+     [
+      2005.75,
+      2.6
+     ],
+     [
+      2006.0,
+      2.7
+     ],
+     [
+      2006.25,
+      2.8
+     ],
+     [
+      2006.5,
+      2.9
+     ],
+     [
+      2006.75,
+      3.1
+     ],
+     [
+      2007.0,
+      3.2
+     ],
+     [
+      2007.25,
+      3.3
+     ],
+     [
+      2007.5,
+      3.5
+     ],
+     [
+      2007.75,
+      3.5
+     ],
+     [
+      2008.0,
+      3.6
+     ],
+     [
+      2008.25,
+      3.6
+     ],
+     [
+      2008.5,
+      3.6
+     ],
+     [
+      2008.75,
+      3.6
+     ],
+     [
+      2009.0,
+      3.8
+     ],
+     [
+      2009.25,
+      3.9
+     ],
+     [
+      2009.5,
+      4.1
+     ],
+     [
+      2009.75,
+      4.1
+     ],
+     [
+      2010.0,
+      4.2
+     ],
+     [
+      2010.25,
+      4.4
+     ],
+     [
+      2010.5,
+      4.6
+     ],
+     [
+      2010.75,
+      4.6
+     ],
+     [
+      2011.0,
+      4.7
+     ],
+     [
+      2011.25,
+      4.8
+     ],
+     [
+      2011.5,
+      4.9
+     ],
+     [
+      2011.75,
+      5.1
+     ],
+     [
+      2012.0,
+      5.2
+     ],
+     [
+      2012.25,
+      5.3
+     ],
+     [
+      2012.5,
+      5.5
+     ],
+     [
+      2012.75,
+      5.6
+     ],
+     [
+      2013.0,
+      5.6
+     ],
+     [
+      2013.25,
+      5.8
+     ],
+     [
+      2013.5,
+      5.9
+     ],
+     [
+      2013.75,
+      6.1
+     ],
+     [
+      2014.0,
+      6.2
+     ],
+     [
+      2014.25,
+      6.3
+     ],
+     [
+      2014.5,
+      6.5
+     ],
+     [
+      2014.75,
+      6.6
+     ],
+     [
+      2015.0,
+      6.9
+     ],
+     [
+      2015.25,
+      7.0
+     ],
+     [
+      2015.5,
+      7.2
+     ],
+     [
+      2015.75,
+      7.4
+     ],
+     [
+      2016.0,
+      7.7
+     ],
+     [
+      2016.25,
+      7.8
+     ],
+     [
+      2016.5,
+      8.0
+     ],
+     [
+      2016.75,
+      8.2
+     ],
+     [
+      2017.0,
+      8.4
+     ],
+     [
+      2017.25,
+      8.7
+     ],
+     [
+      2017.5,
+      8.9
+     ],
+     [
+      2017.75,
+      9.1
+     ],
+     [
+      2018.0,
+      9.3
+     ],
+     [
+      2018.25,
+      9.5
+     ],
+     [
+      2018.5,
+      9.6
+     ],
+     [
+      2018.75,
+      9.8
+     ],
+     [
+      2019.0,
+      9.9
+     ],
+     [
+      2019.25,
+      10.1
+     ],
+     [
+      2019.5,
+      10.6
+     ],
+     [
+      2019.75,
+      10.9
+     ],
+     [
+      2020.0,
+      11.7
+     ],
+     [
+      2020.25,
+      16.0
+     ],
+     [
+      2020.5,
+      14.5
+     ],
+     [
+      2020.75,
+      14.7
+     ],
+     [
+      2021.0,
+      14.5
+     ],
+     [
+      2021.25,
+      14.2
+     ],
+     [
+      2021.5,
+      14.1
+     ],
+     [
+      2021.75,
+      14.1
+     ],
+     [
+      2022.0,
+      13.9
+     ],
+     [
+      2022.25,
+      13.7
+     ],
+     [
+      2022.5,
+      13.9
+     ],
+     [
+      2022.75,
+      14.2
+     ],
+     [
+      2023.0,
+      14.7
+     ],
+     [
+      2023.25,
+      15.3
+     ],
+     [
+      2023.5,
+      15.6
+     ],
+     [
+      2023.75,
+      15.9
+     ],
+     [
+      2024.0,
+      16.4
+     ],
+     [
+      2024.25,
+      16.6
+     ],
+     [
+      2024.5,
+      16.8
+     ],
+     [
+      2024.75,
+      16.9
+     ],
+     [
+      2025.0,
+      16.8
+     ],
+     [
+      2025.25,
+      16.9
+     ],
+     [
+      2025.5,
+      17.1
+     ],
+     [
+      2025.75,
+      17.3
+     ],
+     [
+      2026.0,
+      17.7
+     ],
+     [
+      2026.25,
+      17.8
+     ],
+     [
+      2026.5,
+      17.9
+     ]
+    ]
+   }
+  ],
+  "callout": "The COVID spike (16% in spring 2020) became the new normal.",
+  "source": "U.S. Census Bureau, Quarterly Retail E-Commerce Sales (ECOMPCTSA), Q4 1999 – Q3 2026.",
+  "post": "In late 1999, online shopping was 0.6% of U.S. retail sales. Today it's 17.9%. 📦\n\nThe pandemic pulled years of growth into a few months: 16% in spring 2020.\nIt dipped after, then kept climbing.\n\nWhat do you still always buy in a store? 👇\n\nSource: U.S. Census Bureau, Quarterly Retail E-Commerce report.\n#onlineshopping #ecommerce #amazon #retail #data #americabythenumbers"
+ },
+ {
+  "id": "air-travel",
+  "cat": "Tech & Lifestyle",
+  "type": "lines",
+  "title": [
+   "Americans fly ",
+   "33% more",
+   " miles per person than in 2000."
+  ],
+  "sub": "Airline passenger miles per person per year",
+  "series": [
+   {
+    "name": "Miles flown",
+    "color": "red",
+    "decimals": 0,
+    "data": [
+     [
+      2000,
+      2506
+     ],
+     [
+      2001,
+      2333
+     ],
+     [
+      2002,
+      2279
+     ],
+     [
+      2003,
+      2322
+     ],
+     [
+      2004,
+      2560
+     ],
+     [
+      2005,
+      2689
+     ],
+     [
+      2006,
+      2712
+     ],
+     [
+      2007,
+      2791
+     ],
+     [
+      2008,
+      2699
+     ],
+     [
+      2009,
+      2538
+     ],
+     [
+      2010,
+      2610
+     ],
+     [
+      2011,
+      2647
+     ],
+     [
+      2012,
+      2641
+     ],
+     [
+      2013,
+      2675
+     ],
+     [
+      2014,
+      2722
+     ],
+     [
+      2015,
+      2821
+     ],
+     [
+      2016,
+      2888
+     ],
+     [
+      2017,
+      2968
+     ],
+     [
+      2018,
+      3095
+     ],
+     [
+      2019,
+      3211
+     ],
+     [
+      2020,
+      1153
+     ],
+     [
+      2021,
+      2082
+     ],
+     [
+      2022,
+      2851
+     ],
+     [
+      2023,
+      3212
+     ],
+     [
+      2024,
+      3330
+     ],
+     [
+      2025,
+      3335
+     ]
+    ]
+   }
+  ],
+  "marks": [
+   2000,
+   2020
+  ],
+  "callout": "2020: down 64% in a single year.",
+  "source": "BTS air revenue passenger miles, U.S. airlines (via FRED AIRRPMTSID11) ÷ Census population.",
+  "post": "Americans fly 33% more miles per person than in 2000. ✈️\n\n2000: 2,506 miles per person\n2019: 3,211\n2020: 1,153 (down 64% in one year)\n2025: 3,335, a new record\n\nHow many flights did you take this year? 👇\n\nSource: Bureau of Transportation Statistics; U.S. Census Bureau.\n#travel #flying #airlines #lifestyle #data #americabythenumbers"
+ },
+ {
+  "id": "electricity-mix",
+  "cat": "Tech & Lifestyle",
+  "type": "pairs",
+  "legend": [
+   "2005",
+   "2025"
+  ],
+  "suffix": "%",
+  "decimals": 1,
+  "title": [
+   "Wind & solar went from ",
+   "0.5% to 17.2%",
+   " of U.S. power."
+  ],
+  "sub": "Share of U.S. electricity generation",
+  "rows": [
+   {
+    "label": "Natural gas",
+    "a": 18.8,
+    "b": 40.8
+   },
+   {
+    "label": "Nuclear",
+    "a": 19.3,
+    "b": 17.7
+   },
+   {
+    "label": "Wind + solar",
+    "a": 0.5,
+    "b": 17.2
+   },
+   {
+    "label": "Coal",
+    "a": 49.6,
+    "b": 16.6
+   },
+   {
+    "label": "Hydro",
+    "a": 6.7,
+    "b": 5.6
+   }
+  ],
+  "callout": "Coal fell from about half (49.6%) to 16.6%.",
+  "source": "U.S. Energy Information Administration, Monthly Energy Review Table 7.2a (net generation, all sectors).",
+  "post": "Where America's electricity comes from, 2005 vs 2025: ⚡\n\nNatural gas: 18.8% → 40.8%\nCoal: 49.6% → 16.6%\nNuclear: 19.3% → 17.7%\nWind + solar: 0.5% → 17.2%\n\nTwenty years ago coal made half our power. Now gas leads, and wind and solar together beat nuclear.\n\nWhat should power America next? 👇\n\nSource: U.S. Energy Information Administration.\n#energy #electricity #solar #wind #data #americabythenumbers"
+ },
+ {
+  "id": "map-population-growth",
+  "cat": "States & Maps",
+  "type": "map",
+  "scale": "diverging",
+  "suffix": "%",
+  "decimals": 1,
+  "values": {
+   "AL": 3.2,
+   "AK": 0.6,
+   "AZ": 6.1,
+   "AR": 3.3,
+   "CA": -0.4,
+   "CO": 3.9,
+   "CT": 3.0,
+   "DE": 6.9,
+   "DC": 3.4,
+   "FL": 8.7,
+   "GA": 5.3,
+   "HI": -1.3,
+   "ID": 9.8,
+   "IL": -0.6,
+   "IN": 2.7,
+   "IA": 1.5,
+   "KS": 1.3,
+   "KY": 2.2,
+   "LA": -0.7,
+   "ME": 3.7,
+   "MD": 1.4,
+   "MA": 2.4,
+   "MI": 0.6,
+   "MN": 2.1,
+   "MS": -0.1,
+   "MO": 1.9,
+   "MT": 5.3,
+   "NE": 2.8,
+   "NV": 5.3,
+   "NH": 2.7,
+   "NJ": 3.0,
+   "NM": 0.3,
+   "NY": -0.6,
+   "NC": 7.2,
+   "ND": 2.5,
+   "OH": 0.9,
+   "OK": 4.0,
+   "OR": 0.7,
+   "PA": 0.5,
+   "RI": 1.6,
+   "SC": 8.5,
+   "SD": 5.3,
+   "TN": 5.6,
+   "TX": 8.5,
+   "UT": 7.8,
+   "VT": 0.3,
+   "VA": 2.8,
+   "WA": 3.5,
+   "WV": -1.4,
+   "WI": 1.3,
+   "WY": 1.9
+  },
+  "title": [
+   "Idaho grew ",
+   "9.8%",
+   " since 2020. West Virginia shrank 1.4%."
+  ],
+  "sub": "Population change, July 2020 – July 2025",
+  "callout": "U.S. overall: +3.1%. Growth is concentrated in the South and Mountain West.",
+  "source": "U.S. Census Bureau, Vintage 2025 state population estimates (NST-EST2025).",
+  "post": "Which states are growing, and which are shrinking? 🗺️ Population change 2020–2025:\n\nFastest growing:\n1. Idaho: +9.8%\n2. Florida: +8.7%\n3. South Carolina: +8.5%\n4. Texas: +8.5%\n5. Utah: +7.8%\n\nShrinking:\n1. West Virginia: -1.4%\n2. Hawaii: -1.3%\n3. Louisiana: -0.7%\n4. Illinois: -0.6%\n\nU.S. overall: +3.1%.\n\nIs your state on the list? 👇\n\nSource: U.S. Census Bureau, population estimates (Vintage 2025).\n#states #population #moving #map #data #americabythenumbers"
+ },
+ {
+  "id": "map-migration",
+  "cat": "States & Maps",
+  "type": "map",
+  "scale": "diverging",
+  "decimals": 0,
+  "values": {
+   "AL": 26.1,
+   "AK": -30.8,
+   "AZ": 35.2,
+   "AR": 26.9,
+   "CA": -41.2,
+   "CO": 1.8,
+   "CT": -1.9,
+   "DE": 51.4,
+   "DC": -27.6,
+   "FL": 38.4,
+   "GA": 20.6,
+   "HI": -37.6,
+   "ID": 70.8,
+   "IL": -33.7,
+   "IN": 5.9,
+   "IA": -2.8,
+   "KS": -7.6,
+   "KY": 7.7,
+   "LA": -29.8,
+   "ME": 40.3,
+   "MD": -21.0,
+   "MA": -20.8,
+   "MI": -6.0,
+   "MN": -6.3,
+   "MS": -7.0,
+   "MO": 9.3,
+   "MT": 52.2,
+   "NE": -6.8,
+   "NV": 27.5,
+   "NH": 25.4,
+   "NJ": -22.8,
+   "NM": -5.3,
+   "NY": -52.0,
+   "NC": 44.8,
+   "ND": -7.2,
+   "OH": -2.4,
+   "OK": 26.1,
+   "OR": -1.5,
+   "PA": -3.9,
+   "RI": -8.9,
+   "SC": 71.0,
+   "SD": 25.9,
+   "TN": 40.1,
+   "TX": 26.0,
+   "UT": 15.3,
+   "VT": 8.5,
+   "VA": -3.4,
+   "WA": -3.2,
+   "WV": 9.7,
+   "WI": 1.6,
+   "WY": 14.3
+  },
+  "title": [
+   "Americans are moving ",
+   "south and west.",
+   ""
+  ],
+  "sub": "Net moves from other states, 2021–2025, per 1,000 residents",
+  "callout": "Biggest net losses: New York (-52 per 1,000) and California (-41).",
+  "source": "U.S. Census Bureau, Vintage 2025 estimates: net domestic migration 2021–2025 ÷ 2020 population.",
+  "post": "Where Americans moved, 2021–2025 (net moves from other states, per 1,000 residents): 🚚\n\nBiggest gains:\n1. South Carolina: +71\n2. Idaho: +71\n3. Montana: +52\n4. Delaware: +51\n5. North Carolina: +45\n\nBiggest losses:\n1. New York: -52\n2. California: -41\n3. Hawaii: -38\n4. Illinois: -34\n\nHave you moved to another state recently? From where to where? 👇\n\nSource: U.S. Census Bureau, population estimates (Vintage 2025).\n#moving #migration #states #map #data #americabythenumbers"
+ },
+ {
+  "id": "map-tornadoes",
+  "cat": "States & Maps",
+  "type": "map",
+  "scale": "sequential",
+  "decimals": 0,
+  "values": {
+   "TX": 131.6,
+   "KS": 81.0,
+   "OK": 68.0,
+   "IL": 60.9,
+   "FL": 57.2,
+   "AL": 56.0,
+   "MS": 55.6,
+   "IA": 54.3,
+   "NE": 49.4,
+   "MO": 46.2,
+   "CO": 44.4,
+   "MN": 43.8,
+   "LA": 43.0,
+   "AR": 38.9,
+   "GA": 34.9,
+   "NC": 31.1,
+   "TN": 29.3,
+   "ND": 28.3,
+   "KY": 26.7,
+   "SD": 26.3,
+   "SC": 26.1,
+   "IN": 26.0,
+   "WI": 23.9,
+   "OH": 23.7,
+   "VA": 17.9,
+   "PA": 16.9,
+   "MI": 13.3,
+   "WY": 10.0,
+   "NY": 9.1,
+   "NM": 9.0,
+   "MD": 8.9,
+   "CA": 8.8,
+   "MT": 6.8,
+   "AZ": 4.5,
+   "ID": 3.6,
+   "OR": 2.9,
+   "WA": 2.7,
+   "WV": 2.7,
+   "NJ": 2.5,
+   "CT": 2.1,
+   "UT": 2.0,
+   "MA": 1.9,
+   "ME": 1.8,
+   "NV": 1.6,
+   "NH": 0.9,
+   "DE": 0.8,
+   "HI": 0.5,
+   "VT": 0.5,
+   "RI": 0.3,
+   "AK": 0.1,
+   "DC": 0.1
+  },
+  "title": [
+   "Texas averages ",
+   "132 tornadoes",
+   " a year."
+  ],
+  "sub": "Average tornadoes per year, 1995–2024",
+  "callout": "The U.S. gets about 1,250 tornadoes a year. Big states get more, so Texas leads.",
+  "source": "NOAA Storm Prediction Center, tornado database 1950–2024 (counted by state, 1995–2024).",
+  "post": "Average tornadoes per year by state (1995–2024): 🌪️\n\n1. Texas: 132\n2. Kansas: 81\n3. Oklahoma: 68\n4. Illinois: 61\n5. Florida: 57\n\nThe whole U.S. gets about 1,250 tornadoes a year.\nNote: these are totals, so big states like Texas have an advantage.\n\nHave you ever seen a tornado in person? 👇\n\nSource: NOAA Storm Prediction Center.\n#tornado #weather #storms #map #data #americabythenumbers"
+ },
+ {
+  "id": "map-electricity",
+  "cat": "States & Maps",
+  "type": "map",
+  "scale": "sequential",
+  "decimals": 1,
+  "prefix": "",
+  "suffix": "¢",
+  "values": {
+   "CT": 27.44,
+   "ME": 30.33,
+   "MA": 30.27,
+   "NH": 27.12,
+   "RI": 29.14,
+   "VT": 24.02,
+   "NJ": 24.14,
+   "NY": 29.17,
+   "PA": 21.24,
+   "IL": 19.22,
+   "IN": 17.04,
+   "MI": 21.88,
+   "OH": 18.84,
+   "WI": 19.09,
+   "IA": 14.6,
+   "KS": 15.33,
+   "MN": 16.54,
+   "MO": 14.49,
+   "NE": 13.03,
+   "ND": 12.62,
+   "SD": 14.75,
+   "DE": 18.08,
+   "DC": 24.96,
+   "FL": 15.25,
+   "GA": 15.58,
+   "MD": 21.34,
+   "NC": 15.0,
+   "SC": 15.97,
+   "VA": 17.03,
+   "WV": 15.64,
+   "AL": 16.53,
+   "KY": 14.12,
+   "MS": 14.98,
+   "TN": 13.73,
+   "AR": 13.85,
+   "LA": 13.28,
+   "OK": 14.01,
+   "TX": 16.01,
+   "AZ": 15.3,
+   "CO": 16.92,
+   "ID": 13.14,
+   "MT": 14.28,
+   "NV": 13.35,
+   "NM": 15.53,
+   "UT": 13.21,
+   "WY": 14.09,
+   "CA": 32.35,
+   "OR": 15.49,
+   "WA": 14.47,
+   "AK": 27.38,
+   "HI": 46.64
+  },
+  "title": [
+   "Hawaii pays ",
+   "3.7× more",
+   " for electricity than North Dakota."
+  ],
+  "sub": "Average residential price, cents per kWh, Jan–Sep 2026",
+  "callout": "U.S. average: 18.2¢ per kWh.",
+  "source": "U.S. Energy Information Administration, Electric Power Monthly Table 5.6.B (year-to-date through September 2026).",
+  "post": "What you pay for electricity depends a lot on where you live. ⚡ Average home price per kWh, Jan–Sep 2026:\n\nMost expensive:\n1. Hawaii: 46.6¢\n2. California: 32.4¢\n3. Maine: 30.3¢\n4. Massachusetts: 30.3¢\n5. New York: 29.2¢\n\nCheapest:\n1. North Dakota: 12.6¢\n2. Nebraska: 13.0¢\n3. Idaho: 13.1¢\n4. Utah: 13.2¢\n\nU.S. average: 18.2¢.\n\nHow much was your last electric bill? 👇\n\nSource: U.S. Energy Information Administration.\n#electricity #energy #bills #map #data #americabythenumbers"
+ },
+ {
+  "id": "map-obesity",
+  "cat": "States & Maps",
+  "type": "map",
+  "scale": "sequential",
+  "suffix": "%",
+  "decimals": 1,
+  "values": {
+   "AL": 38.9,
+   "AK": 34.0,
+   "AZ": 33.3,
+   "AR": 38.9,
+   "CA": 29.1,
+   "CO": 25.0,
+   "CT": 32.0,
+   "DE": 36.6,
+   "DC": 25.5,
+   "FL": 29.6,
+   "GA": 35.4,
+   "HI": 27.0,
+   "ID": 32.7,
+   "IL": 34.2,
+   "IN": 38.4,
+   "IA": 36.6,
+   "KS": 37.6,
+   "KY": 37.2,
+   "LA": 39.2,
+   "ME": 33.2,
+   "MD": 32.7,
+   "MA": 27.0,
+   "MI": 36.1,
+   "MN": 32.3,
+   "MS": 40.4,
+   "MO": 34.6,
+   "MT": 31.0,
+   "NE": 37.6,
+   "NV": 34.2,
+   "NH": 31.1,
+   "NJ": 27.7,
+   "NM": 34.5,
+   "NY": 29.5,
+   "NC": 34.5,
+   "ND": 36.8,
+   "OH": 36.9,
+   "OK": 36.8,
+   "OR": 33.5,
+   "PA": 34.2,
+   "RI": 31.1,
+   "SC": 34.6,
+   "SD": 37.0,
+   "TX": 35.6,
+   "UT": 31.0,
+   "VT": 29.0,
+   "VA": 32.3,
+   "WA": 31.5,
+   "WV": 41.4,
+   "WI": 37.4,
+   "WY": 32.5
+  },
+  "title": [
+   "In ",
+   "2 states,",
+   " more than 40% of adults have obesity."
+  ],
+  "sub": "Adults with obesity (BMI 30+), %, 2024",
+  "callout": "Lowest: Colorado (25.0%). Highest: West Virginia (41.4%).",
+  "source": "CDC Behavioral Risk Factor Surveillance System (BRFSS), 2024, self-reported height and weight.",
+  "post": "Adult obesity by state, 2024: 🗺️\n\nHighest:\n1. West Virginia: 41.4%\n2. Mississippi: 40.4%\n3. Louisiana: 39.2%\n4. Alabama: 38.9%\n5. Arkansas: 38.9%\n\nLowest:\n1. Colorado: 25.0%\n2. D.C.: 25.5%\n3. Hawaii: 27.0%\n4. Massachusetts: 27.0%\n\nNote: based on self-reported height and weight, so the real numbers are likely higher. Tennessee has no 2024 figure in the CDC data.\n\nWhat would help most: walkable cities, cheaper healthy food, or new drugs like GLP-1s? 👇\n\nSource: CDC Behavioral Risk Factor Surveillance System.\n#obesity #health #fitness #map #data #americabythenumbers"
+ }
+]

@@ -1,0 +1,1805 @@
+{
+  "id" : "hn4x-zwk7",
+  "name" : "Nutrition, Physical Activity, and Obesity - Behavioral Risk Factor Surveillance System",
+  "assetType" : "dataset",
+  "attribution" : "Centers for Disease Control and Prevention (CDC), National Center for Chronic Disease Prevention and Health Promotion, Division of Nutrition, Physical Activity, and Obesity",
+  "attributionLink" : "http://www.cdc.gov/nccdphp/DNPAO/index.html",
+  "averageRating" : 0,
+  "category" : "Nutrition, Physical Activity, and Obesity",
+  "createdAt" : 1469123618,
+  "description" : "This dataset includes data on adult's diet, physical activity, and weight status from Behavioral Risk Factor Surveillance System. This data is used for DNPAO's Data, Trends, and Maps database, which provides national and state specific data on obesity, nutrition, physical activity, and breastfeeding.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 221870,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41103101,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1738278917,
+  "publicationGroup" : 12046899,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1790263435,
+  "rowsUpdatedBy" : "nrtv-givc",
+  "tableId" : 19770898,
+  "totalTimesRated" : 0,
+  "viewCount" : 200845,
+  "viewLastModified" : 1790263388,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1550868600,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 6723409,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1550868600,
+    "targetAudience" : "public",
+    "workflowId" : 2100,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "8kpq-utgy",
+      "displayName" : "DNPAO"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 604795323,
+    "name" : "YearStart",
+    "dataTypeName" : "number",
+    "description" : "Year start",
+    "fieldName" : "yearstart",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 37399617,
+    "width" : 53,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "2025",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2017",
+        "count" : "13860"
+      }, {
+        "item" : "2019",
+        "count" : "13860"
+      }, {
+        "item" : "2011",
+        "count" : "10780"
+      }, {
+        "item" : "2013",
+        "count" : "10780"
+      }, {
+        "item" : "2023",
+        "count" : "10780"
+      }, {
+        "item" : "2015",
+        "count" : "10780"
+      }, {
+        "item" : "2025",
+        "count" : "7700"
+      }, {
+        "item" : "2021",
+        "count" : "7700"
+      }, {
+        "item" : "2016",
+        "count" : "4620"
+      }, {
+        "item" : "2020",
+        "count" : "4620"
+      }, {
+        "item" : "2012",
+        "count" : "4620"
+      }, {
+        "item" : "2022",
+        "count" : "4620"
+      }, {
+        "item" : "2014",
+        "count" : "4620"
+      }, {
+        "item" : "2024",
+        "count" : "4620"
+      }, {
+        "item" : "2018",
+        "count" : "4620"
+      } ],
+      "smallest" : "2011",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 604795324,
+    "name" : "YearEnd",
+    "dataTypeName" : "number",
+    "description" : "Year End (for single-year indicator, year end=year start)",
+    "fieldName" : "yearend",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 37399618,
+    "width" : 54,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "2025",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2017",
+        "count" : "13860"
+      }, {
+        "item" : "2019",
+        "count" : "13860"
+      }, {
+        "item" : "2011",
+        "count" : "10780"
+      }, {
+        "item" : "2013",
+        "count" : "10780"
+      }, {
+        "item" : "2023",
+        "count" : "10780"
+      }, {
+        "item" : "2015",
+        "count" : "10780"
+      }, {
+        "item" : "2025",
+        "count" : "7700"
+      }, {
+        "item" : "2021",
+        "count" : "7700"
+      }, {
+        "item" : "2016",
+        "count" : "4620"
+      }, {
+        "item" : "2020",
+        "count" : "4620"
+      }, {
+        "item" : "2012",
+        "count" : "4620"
+      }, {
+        "item" : "2022",
+        "count" : "4620"
+      }, {
+        "item" : "2014",
+        "count" : "4620"
+      }, {
+        "item" : "2024",
+        "count" : "4620"
+      }, {
+        "item" : "2018",
+        "count" : "4620"
+      } ],
+      "smallest" : "2011",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 604795325,
+    "name" : "LocationAbbr",
+    "dataTypeName" : "text",
+    "description" : "Location abbreviation",
+    "fieldName" : "locationabbr",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399619,
+    "width" : 69,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "WY",
+      "null" : "0",
+      "top" : [ {
+        "item" : "AL",
+        "count" : "2156"
+      }, {
+        "item" : "AR",
+        "count" : "2156"
+      }, {
+        "item" : "AZ",
+        "count" : "2156"
+      }, {
+        "item" : "CA",
+        "count" : "2156"
+      }, {
+        "item" : "CO",
+        "count" : "2156"
+      }, {
+        "item" : "CT",
+        "count" : "2156"
+      }, {
+        "item" : "DC",
+        "count" : "2156"
+      }, {
+        "item" : "DE",
+        "count" : "2156"
+      }, {
+        "item" : "FL",
+        "count" : "2156"
+      }, {
+        "item" : "GA",
+        "count" : "2156"
+      }, {
+        "item" : "GU",
+        "count" : "2156"
+      }, {
+        "item" : "HI",
+        "count" : "2156"
+      }, {
+        "item" : "IA",
+        "count" : "2156"
+      }, {
+        "item" : "ID",
+        "count" : "2156"
+      }, {
+        "item" : "IL",
+        "count" : "2156"
+      }, {
+        "item" : "IN",
+        "count" : "2156"
+      }, {
+        "item" : "KS",
+        "count" : "2156"
+      }, {
+        "item" : "KY",
+        "count" : "2156"
+      }, {
+        "item" : "LA",
+        "count" : "2156"
+      }, {
+        "item" : "AK",
+        "count" : "2156"
+      } ],
+      "smallest" : "AK",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795327,
+    "name" : "LocationDesc",
+    "dataTypeName" : "text",
+    "description" : "Location description",
+    "fieldName" : "locationdesc",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399620,
+    "width" : 116,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Wyoming",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Alaska",
+        "count" : "2156"
+      }, {
+        "item" : "Arizona",
+        "count" : "2156"
+      }, {
+        "item" : "Arkansas",
+        "count" : "2156"
+      }, {
+        "item" : "California",
+        "count" : "2156"
+      }, {
+        "item" : "Colorado",
+        "count" : "2156"
+      }, {
+        "item" : "Connecticut",
+        "count" : "2156"
+      }, {
+        "item" : "Delaware",
+        "count" : "2156"
+      }, {
+        "item" : "District of Columbia",
+        "count" : "2156"
+      }, {
+        "item" : "Florida",
+        "count" : "2156"
+      }, {
+        "item" : "Georgia",
+        "count" : "2156"
+      }, {
+        "item" : "Guam",
+        "count" : "2156"
+      }, {
+        "item" : "Hawaii",
+        "count" : "2156"
+      }, {
+        "item" : "Idaho",
+        "count" : "2156"
+      }, {
+        "item" : "Illinois",
+        "count" : "2156"
+      }, {
+        "item" : "Indiana",
+        "count" : "2156"
+      }, {
+        "item" : "Iowa",
+        "count" : "2156"
+      }, {
+        "item" : "Kansas",
+        "count" : "2156"
+      }, {
+        "item" : "Kentucky",
+        "count" : "2156"
+      }, {
+        "item" : "Louisiana",
+        "count" : "2156"
+      }, {
+        "item" : "Alabama",
+        "count" : "2156"
+      } ],
+      "smallest" : "Alabama",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795328,
+    "name" : "Datasource",
+    "dataTypeName" : "text",
+    "description" : "Name or abbreviation of Data Source",
+    "fieldName" : "datasource",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399621,
+    "width" : 220,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Behavioral Risk Factor Surveillance System",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Behavioral Risk Factor Surveillance System",
+        "count" : "118580"
+      } ],
+      "smallest" : "Behavioral Risk Factor Surveillance System",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795329,
+    "name" : "Class",
+    "dataTypeName" : "text",
+    "description" : "Class Description",
+    "fieldName" : "class",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399622,
+    "width" : 160,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Physical Activity",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Physical Activity",
+        "count" : "60060"
+      }, {
+        "item" : "Obesity / Weight Status",
+        "count" : "46200"
+      }, {
+        "item" : "Fruits and Vegetables",
+        "count" : "12320"
+      } ],
+      "smallest" : "Fruits and Vegetables",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795330,
+    "name" : "Topic",
+    "dataTypeName" : "text",
+    "description" : "Topic Description",
+    "fieldName" : "topic",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399623,
+    "width" : 160,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Physical Activity - Behavior",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Physical Activity - Behavior",
+        "count" : "60060"
+      }, {
+        "item" : "Obesity / Weight Status",
+        "count" : "46200"
+      }, {
+        "item" : "Fruits and Vegetables - Behavior",
+        "count" : "12320"
+      } ],
+      "smallest" : "Fruits and Vegetables - Behavior",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795332,
+    "name" : "Question",
+    "dataTypeName" : "text",
+    "description" : "Question Description",
+    "fieldName" : "question",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399624,
+    "width" : 196,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Percent of adults who report consuming vegetables less than one time daily",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Percent of adults aged 18 years and older who have an overweight classification",
+        "count" : "23100"
+      }, {
+        "item" : "Percent of adults aged 18 years and older who have obesity",
+        "count" : "23100"
+      }, {
+        "item" : "Percent of adults who engage in no leisure-time physical activity",
+        "count" : "23100"
+      }, {
+        "item" : "Percent of adults who engage in muscle-strengthening activities on 2 or more days a week",
+        "count" : "9240"
+      }, {
+        "item" : "Percent of adults who achieve more than 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination)",
+        "count" : "9240"
+      }, {
+        "item" : "Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination)",
+        "count" : "9240"
+      }, {
+        "item" : "Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity (or an equivalent combination) and engage in muscle-strengthening activities on 2 or more days a week",
+        "count" : "9240"
+      }, {
+        "item" : "Percent of adults who report consuming fruit less than one time daily",
+        "count" : "6160"
+      }, {
+        "item" : "Percent of adults who report consuming vegetables less than one time daily",
+        "count" : "6160"
+      } ],
+      "smallest" : "Percent of adults aged 18 years and older who have an overweight classification",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795333,
+    "name" : "Data_Value_Unit",
+    "dataTypeName" : "text",
+    "description" : "Description of unit e.g. %, etc",
+    "fieldName" : "data_value_unit",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399625,
+    "width" : 133,
+    "cachedContents" : {
+      "non_null" : "12320",
+      "largest" : "%",
+      "null" : "106260",
+      "top" : [ {
+        "item" : "%",
+        "count" : "12320"
+      } ],
+      "smallest" : "%",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795334,
+    "name" : "Data_Value_Type",
+    "dataTypeName" : "text",
+    "description" : "Description of type of data e.g. Value, Percentage, Number\n",
+    "fieldName" : "data_value_type",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399626,
+    "width" : 125,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Value",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Value",
+        "count" : "118580"
+      } ],
+      "smallest" : "Value",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795335,
+    "name" : "Data_Value",
+    "dataTypeName" : "number",
+    "description" : "Data value (percentage, text)",
+    "fieldName" : "data_value",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 37399627,
+    "width" : 72,
+    "cachedContents" : {
+      "non_null" : "104119",
+      "largest" : "85.3",
+      "null" : "14461",
+      "top" : [ {
+        "item" : "35.9",
+        "count" : "514"
+      }, {
+        "item" : "34.2",
+        "count" : "512"
+      }, {
+        "item" : "34.7",
+        "count" : "503"
+      }, {
+        "item" : "34.3",
+        "count" : "502"
+      }, {
+        "item" : "34.9",
+        "count" : "502"
+      }, {
+        "item" : "33.9",
+        "count" : "498"
+      }, {
+        "item" : "33.5",
+        "count" : "495"
+      }, {
+        "item" : "35.4",
+        "count" : "493"
+      }, {
+        "item" : "35.2",
+        "count" : "490"
+      }, {
+        "item" : "35.3",
+        "count" : "490"
+      }, {
+        "item" : "33.4",
+        "count" : "480"
+      }, {
+        "item" : "34.6",
+        "count" : "479"
+      }, {
+        "item" : "36.6",
+        "count" : "475"
+      }, {
+        "item" : "33.8",
+        "count" : "475"
+      }, {
+        "item" : "34.4",
+        "count" : "475"
+      }, {
+        "item" : "35.0",
+        "count" : "475"
+      }, {
+        "item" : "33.2",
+        "count" : "474"
+      }, {
+        "item" : "35.5",
+        "count" : "472"
+      }, {
+        "item" : "34.1",
+        "count" : "470"
+      }, {
+        "item" : "36.2",
+        "count" : "469"
+      } ],
+      "smallest" : "0.9",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 604795337,
+    "name" : "Data_Value_Alt",
+    "dataTypeName" : "number",
+    "description" : "Numeric representation of data value",
+    "fieldName" : "data_value_alt",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 37399628,
+    "width" : 128,
+    "cachedContents" : {
+      "non_null" : "104119",
+      "largest" : "85.3",
+      "null" : "14461",
+      "top" : [ {
+        "item" : "35.9",
+        "count" : "514"
+      }, {
+        "item" : "34.2",
+        "count" : "512"
+      }, {
+        "item" : "34.7",
+        "count" : "503"
+      }, {
+        "item" : "34.3",
+        "count" : "502"
+      }, {
+        "item" : "34.9",
+        "count" : "502"
+      }, {
+        "item" : "33.9",
+        "count" : "498"
+      }, {
+        "item" : "33.5",
+        "count" : "495"
+      }, {
+        "item" : "35.4",
+        "count" : "493"
+      }, {
+        "item" : "35.2",
+        "count" : "490"
+      }, {
+        "item" : "35.3",
+        "count" : "490"
+      }, {
+        "item" : "33.4",
+        "count" : "480"
+      }, {
+        "item" : "34.6",
+        "count" : "479"
+      }, {
+        "item" : "36.6",
+        "count" : "475"
+      }, {
+        "item" : "33.8",
+        "count" : "475"
+      }, {
+        "item" : "34.4",
+        "count" : "475"
+      }, {
+        "item" : "35.0",
+        "count" : "475"
+      }, {
+        "item" : "33.2",
+        "count" : "474"
+      }, {
+        "item" : "35.5",
+        "count" : "472"
+      }, {
+        "item" : "34.1",
+        "count" : "470"
+      }, {
+        "item" : "36.2",
+        "count" : "469"
+      } ],
+      "smallest" : "0.9",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 604795338,
+    "name" : "Data_Value_Footnote_Symbol",
+    "dataTypeName" : "text",
+    "description" : "Symbol that would be used to flag footnotes",
+    "fieldName" : "data_value_footnote_symbol",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399629,
+    "width" : 99,
+    "cachedContents" : {
+      "non_null" : "14461",
+      "largest" : "-",
+      "null" : "104119",
+      "top" : [ {
+        "item" : "-",
+        "count" : "13214"
+      }, {
+        "item" : "~",
+        "count" : "1247"
+      } ],
+      "smallest" : "~",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795339,
+    "name" : "Data_Value_Footnote",
+    "dataTypeName" : "text",
+    "description" : "Footnote text",
+    "fieldName" : "data_value_footnote",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399630,
+    "width" : 158,
+    "cachedContents" : {
+      "non_null" : "14461",
+      "largest" : "Data not available because sample size is insufficient or data not reported.",
+      "null" : "104119",
+      "top" : [ {
+        "item" : "Data not available because sample size is insufficient or data not reported.",
+        "count" : "14461"
+      } ],
+      "smallest" : "Data not available because sample size is insufficient or data not reported.",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795340,
+    "name" : "Low_Confidence_Limit",
+    "dataTypeName" : "number",
+    "description" : " Low 95% Confidence Interval value",
+    "fieldName" : "low_confidence_limit",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 37399631,
+    "width" : 109,
+    "cachedContents" : {
+      "non_null" : "104119",
+      "largest" : "74.7",
+      "null" : "14461",
+      "top" : [ {
+        "item" : "30.0",
+        "count" : "485"
+      }, {
+        "item" : "28.7",
+        "count" : "484"
+      }, {
+        "item" : "29.0",
+        "count" : "474"
+      }, {
+        "item" : "31.2",
+        "count" : "471"
+      }, {
+        "item" : "27.6",
+        "count" : "470"
+      }, {
+        "item" : "31.3",
+        "count" : "469"
+      }, {
+        "item" : "29.4",
+        "count" : "462"
+      }, {
+        "item" : "33.6",
+        "count" : "461"
+      }, {
+        "item" : "30.8",
+        "count" : "458"
+      }, {
+        "item" : "27.9",
+        "count" : "458"
+      }, {
+        "item" : "28.2",
+        "count" : "457"
+      }, {
+        "item" : "30.1",
+        "count" : "455"
+      }, {
+        "item" : "27.3",
+        "count" : "454"
+      }, {
+        "item" : "28.1",
+        "count" : "454"
+      }, {
+        "item" : "28.8",
+        "count" : "453"
+      }, {
+        "item" : "30.5",
+        "count" : "449"
+      }, {
+        "item" : "30.2",
+        "count" : "446"
+      }, {
+        "item" : "32.7",
+        "count" : "445"
+      }, {
+        "item" : "29.2",
+        "count" : "445"
+      }, {
+        "item" : "29.3",
+        "count" : "443"
+      } ],
+      "smallest" : "0.3",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 604795341,
+    "name" : "High_Confidence_Limit ",
+    "dataTypeName" : "number",
+    "description" : "High 95% Confidence Interval value",
+    "fieldName" : "high_confidence_limit",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 37399632,
+    "width" : 152,
+    "cachedContents" : {
+      "non_null" : "104119",
+      "largest" : "92.4",
+      "null" : "14461",
+      "top" : [ {
+        "item" : "37.8",
+        "count" : "499"
+      }, {
+        "item" : "38.7",
+        "count" : "492"
+      }, {
+        "item" : "37.7",
+        "count" : "492"
+      }, {
+        "item" : "38.0",
+        "count" : "480"
+      }, {
+        "item" : "38.1",
+        "count" : "474"
+      }, {
+        "item" : "38.2",
+        "count" : "471"
+      }, {
+        "item" : "35.6",
+        "count" : "470"
+      }, {
+        "item" : "38.3",
+        "count" : "467"
+      }, {
+        "item" : "39.0",
+        "count" : "465"
+      }, {
+        "item" : "39.7",
+        "count" : "463"
+      }, {
+        "item" : "36.2",
+        "count" : "461"
+      }, {
+        "item" : "37.9",
+        "count" : "461"
+      }, {
+        "item" : "37.1",
+        "count" : "460"
+      }, {
+        "item" : "39.3",
+        "count" : "460"
+      }, {
+        "item" : "37.3",
+        "count" : "459"
+      }, {
+        "item" : "36.4",
+        "count" : "459"
+      }, {
+        "item" : "37.2",
+        "count" : "456"
+      }, {
+        "item" : "36.6",
+        "count" : "452"
+      }, {
+        "item" : "39.2",
+        "count" : "451"
+      }, {
+        "item" : "36.8",
+        "count" : "450"
+      } ],
+      "smallest" : "3.0",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 604795343,
+    "name" : "Sample_Size",
+    "dataTypeName" : "number",
+    "description" : "Sample Size",
+    "fieldName" : "sample_size",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 37399633,
+    "width" : 115,
+    "cachedContents" : {
+      "non_null" : "104119",
+      "largest" : "476876",
+      "null" : "14461",
+      "top" : [ {
+        "item" : "54",
+        "count" : "169"
+      }, {
+        "item" : "63",
+        "count" : "164"
+      }, {
+        "item" : "58",
+        "count" : "157"
+      }, {
+        "item" : "61",
+        "count" : "154"
+      }, {
+        "item" : "64",
+        "count" : "147"
+      }, {
+        "item" : "53",
+        "count" : "145"
+      }, {
+        "item" : "55",
+        "count" : "144"
+      }, {
+        "item" : "57",
+        "count" : "144"
+      }, {
+        "item" : "72",
+        "count" : "144"
+      }, {
+        "item" : "60",
+        "count" : "143"
+      }, {
+        "item" : "56",
+        "count" : "143"
+      }, {
+        "item" : "59",
+        "count" : "139"
+      }, {
+        "item" : "69",
+        "count" : "139"
+      }, {
+        "item" : "52",
+        "count" : "134"
+      }, {
+        "item" : "65",
+        "count" : "133"
+      }, {
+        "item" : "71",
+        "count" : "133"
+      }, {
+        "item" : "62",
+        "count" : "132"
+      }, {
+        "item" : "51",
+        "count" : "130"
+      }, {
+        "item" : "78",
+        "count" : "127"
+      }, {
+        "item" : "70",
+        "count" : "124"
+      } ],
+      "smallest" : "50",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 604795344,
+    "name" : "Total",
+    "dataTypeName" : "text",
+    "description" : "Total/Overall breakout category\n",
+    "fieldName" : "total",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399634,
+    "width" : 160,
+    "cachedContents" : {
+      "non_null" : "4235",
+      "largest" : "Total",
+      "null" : "114345",
+      "top" : [ {
+        "item" : "Total",
+        "count" : "4235"
+      } ],
+      "smallest" : "Total",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795345,
+    "name" : "Age(years)",
+    "dataTypeName" : "text",
+    "description" : "Age (years) breakout category",
+    "fieldName" : "age_years",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399635,
+    "width" : 96,
+    "cachedContents" : {
+      "non_null" : "25410",
+      "largest" : "65 or older",
+      "null" : "93170",
+      "top" : [ {
+        "item" : "18 - 24",
+        "count" : "4235"
+      }, {
+        "item" : "25 - 34",
+        "count" : "4235"
+      }, {
+        "item" : "35 - 44",
+        "count" : "4235"
+      }, {
+        "item" : "45 - 54",
+        "count" : "4235"
+      }, {
+        "item" : "55 - 64",
+        "count" : "4235"
+      }, {
+        "item" : "65 or older",
+        "count" : "4235"
+      } ],
+      "smallest" : "18 - 24",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795346,
+    "name" : "Education",
+    "dataTypeName" : "text",
+    "description" : "Education breakout category",
+    "fieldName" : "education",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399636,
+    "width" : 208,
+    "cachedContents" : {
+      "non_null" : "16940",
+      "largest" : "Some college or technical school",
+      "null" : "101640",
+      "top" : [ {
+        "item" : "College graduate",
+        "count" : "4235"
+      }, {
+        "item" : "High school graduate",
+        "count" : "4235"
+      }, {
+        "item" : "Less than high school",
+        "count" : "4235"
+      }, {
+        "item" : "Some college or technical sch",
+        "count" : "3795"
+      }, {
+        "item" : "Some college or technical school",
+        "count" : "440"
+      } ],
+      "smallest" : "College graduate",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795348,
+    "name" : "Sex",
+    "dataTypeName" : "text",
+    "description" : "Sex breakout category",
+    "fieldName" : "sex",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399637,
+    "width" : 172,
+    "cachedContents" : {
+      "non_null" : "8470",
+      "largest" : "Male",
+      "null" : "110110",
+      "top" : [ {
+        "item" : "Female",
+        "count" : "4235"
+      }, {
+        "item" : "Male",
+        "count" : "4235"
+      } ],
+      "smallest" : "Female",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795349,
+    "name" : "Income",
+    "dataTypeName" : "text",
+    "description" : "Income breakout category",
+    "fieldName" : "income",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399638,
+    "width" : 172,
+    "cachedContents" : {
+      "non_null" : "29645",
+      "largest" : "Less than $15,000",
+      "null" : "88935",
+      "top" : [ {
+        "item" : "$15,000 - $24,999",
+        "count" : "4235"
+      }, {
+        "item" : "$25,000 - $34,999",
+        "count" : "4235"
+      }, {
+        "item" : "$35,000 - $49,999",
+        "count" : "4235"
+      }, {
+        "item" : "$50,000 - $74,999",
+        "count" : "4235"
+      }, {
+        "item" : "$75,000 or greater",
+        "count" : "4235"
+      }, {
+        "item" : "Data not reported",
+        "count" : "4235"
+      }, {
+        "item" : "Less than $15,000",
+        "count" : "4235"
+      } ],
+      "smallest" : "$15,000 - $24,999",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795350,
+    "name" : "Race/Ethnicity",
+    "dataTypeName" : "text",
+    "description" : "Race/Ethnicity breakout category",
+    "fieldName" : "race_ethnicity",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399639,
+    "width" : 268,
+    "cachedContents" : {
+      "non_null" : "33880",
+      "largest" : "Non-Hispanic White",
+      "null" : "84700",
+      "top" : [ {
+        "item" : "Hispanic",
+        "count" : "4235"
+      }, {
+        "item" : "NH American Indian/Alaska Native",
+        "count" : "4235"
+      }, {
+        "item" : "NH Hawaiian/Pacific Islander",
+        "count" : "4235"
+      }, {
+        "item" : "Non-Hispanic 2 or more races",
+        "count" : "4235"
+      }, {
+        "item" : "Non-Hispanic Asian",
+        "count" : "4235"
+      }, {
+        "item" : "Non-Hispanic Black",
+        "count" : "4235"
+      }, {
+        "item" : "Non-Hispanic Other",
+        "count" : "4235"
+      }, {
+        "item" : "Non-Hispanic White",
+        "count" : "4235"
+      } ],
+      "smallest" : "Hispanic",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795351,
+    "name" : "GeoLocation",
+    "dataTypeName" : "location",
+    "description" : "Latitude & Longitude to be provided for formatting GeoLocation or Geocode in the format (latitude, longitude)",
+    "fieldName" : "geolocation",
+    "position" : 24,
+    "renderTypeName" : "location",
+    "tableColumnId" : 37399640,
+    "width" : 232,
+    "format" : {
+      "view" : "address_coords",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795352,
+    "name" : "ClassID",
+    "dataTypeName" : "text",
+    "description" : "Lookup identifier value for Class",
+    "fieldName" : "classid",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399641,
+    "width" : 74,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "PA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "PA",
+        "count" : "60060"
+      }, {
+        "item" : "OWS",
+        "count" : "46200"
+      }, {
+        "item" : "FV",
+        "count" : "12320"
+      } ],
+      "smallest" : "FV",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795356,
+    "name" : "TopicID",
+    "dataTypeName" : "text",
+    "description" : "Lookup identifier value for Topic",
+    "fieldName" : "topicid",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399642,
+    "width" : 77,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "PA1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "PA1",
+        "count" : "60060"
+      }, {
+        "item" : "OWS1",
+        "count" : "46200"
+      }, {
+        "item" : "FV1",
+        "count" : "12320"
+      } ],
+      "smallest" : "FV1",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795357,
+    "name" : "QuestionID",
+    "dataTypeName" : "text",
+    "description" : "Lookup identifier value for Question",
+    "fieldName" : "questionid",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399643,
+    "width" : 98,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Q047",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Q037",
+        "count" : "23100"
+      }, {
+        "item" : "Q047",
+        "count" : "23100"
+      }, {
+        "item" : "Q036",
+        "count" : "23100"
+      }, {
+        "item" : "Q043",
+        "count" : "9240"
+      }, {
+        "item" : "Q045",
+        "count" : "9240"
+      }, {
+        "item" : "Q046",
+        "count" : "9240"
+      }, {
+        "item" : "Q044",
+        "count" : "9240"
+      }, {
+        "item" : "Q018",
+        "count" : "6160"
+      }, {
+        "item" : "Q019",
+        "count" : "6160"
+      } ],
+      "smallest" : "Q018",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795360,
+    "name" : "DataValueTypeID",
+    "dataTypeName" : "text",
+    "description" : "Lookup identifier value for Data_Value_type",
+    "fieldName" : "datavaluetypeid",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399644,
+    "width" : 126,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "VALUE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "VALUE",
+        "count" : "118580"
+      } ],
+      "smallest" : "VALUE",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795362,
+    "name" : "LocationID",
+    "dataTypeName" : "text",
+    "description" : "Lookup identifier value for Location",
+    "fieldName" : "locationid",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399645,
+    "width" : 90,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "78",
+      "null" : "0",
+      "top" : [ {
+        "item" : "02",
+        "count" : "2156"
+      }, {
+        "item" : "04",
+        "count" : "2156"
+      }, {
+        "item" : "05",
+        "count" : "2156"
+      }, {
+        "item" : "06",
+        "count" : "2156"
+      }, {
+        "item" : "08",
+        "count" : "2156"
+      }, {
+        "item" : "09",
+        "count" : "2156"
+      }, {
+        "item" : "10",
+        "count" : "2156"
+      }, {
+        "item" : "11",
+        "count" : "2156"
+      }, {
+        "item" : "12",
+        "count" : "2156"
+      }, {
+        "item" : "13",
+        "count" : "2156"
+      }, {
+        "item" : "15",
+        "count" : "2156"
+      }, {
+        "item" : "16",
+        "count" : "2156"
+      }, {
+        "item" : "17",
+        "count" : "2156"
+      }, {
+        "item" : "18",
+        "count" : "2156"
+      }, {
+        "item" : "19",
+        "count" : "2156"
+      }, {
+        "item" : "20",
+        "count" : "2156"
+      }, {
+        "item" : "21",
+        "count" : "2156"
+      }, {
+        "item" : "22",
+        "count" : "2156"
+      }, {
+        "item" : "23",
+        "count" : "2156"
+      }, {
+        "item" : "01",
+        "count" : "2156"
+      } ],
+      "smallest" : "01",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795363,
+    "name" : "StratificationCategory1",
+    "dataTypeName" : "text",
+    "description" : "Lookup Identification value, such as Age Group, Sex",
+    "fieldName" : "stratificationcategory1",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399646,
+    "width" : 152,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Total",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Race/Ethnicity",
+        "count" : "33880"
+      }, {
+        "item" : "Income",
+        "count" : "29645"
+      }, {
+        "item" : "Age (years)",
+        "count" : "25410"
+      }, {
+        "item" : "Education",
+        "count" : "16940"
+      }, {
+        "item" : "Sex",
+        "count" : "8470"
+      }, {
+        "item" : "Total",
+        "count" : "4235"
+      } ],
+      "smallest" : "Age (years)",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795365,
+    "name" : "Stratification1",
+    "dataTypeName" : "text",
+    "description" : "Data stratified by this value, such as Male, Female, Total",
+    "fieldName" : "stratification1",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399647,
+    "width" : 139,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "Total",
+      "null" : "0",
+      "top" : [ {
+        "item" : "$15,000 - $24,999",
+        "count" : "4235"
+      }, {
+        "item" : "18 - 24",
+        "count" : "4235"
+      }, {
+        "item" : "$25,000 - $34,999",
+        "count" : "4235"
+      }, {
+        "item" : "25 - 34",
+        "count" : "4235"
+      }, {
+        "item" : "$35,000 - $49,999",
+        "count" : "4235"
+      }, {
+        "item" : "35 - 44",
+        "count" : "4235"
+      }, {
+        "item" : "45 - 54",
+        "count" : "4235"
+      }, {
+        "item" : "$50,000 - $74,999",
+        "count" : "4235"
+      }, {
+        "item" : "55 - 64",
+        "count" : "4235"
+      }, {
+        "item" : "65 or older",
+        "count" : "4235"
+      }, {
+        "item" : "$75,000 or greater",
+        "count" : "4235"
+      }, {
+        "item" : "College graduate",
+        "count" : "4235"
+      }, {
+        "item" : "Data not reported",
+        "count" : "4235"
+      }, {
+        "item" : "Female",
+        "count" : "4235"
+      }, {
+        "item" : "High school graduate",
+        "count" : "4235"
+      }, {
+        "item" : "Hispanic",
+        "count" : "4235"
+      }, {
+        "item" : "Less than $15,000",
+        "count" : "4235"
+      }, {
+        "item" : "Less than high school",
+        "count" : "4235"
+      }, {
+        "item" : "Male",
+        "count" : "4235"
+      }, {
+        "item" : "NH American Indian/Alaska Native",
+        "count" : "4235"
+      } ],
+      "smallest" : "$15,000 - $24,999",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795366,
+    "name" : "StratificationCategoryId1",
+    "dataTypeName" : "text",
+    "description" : "Lookup identifier value for Stratification1",
+    "fieldName" : "stratificationcategoryid1",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399648,
+    "width" : 182,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "SEX",
+      "null" : "0",
+      "top" : [ {
+        "item" : "RACE",
+        "count" : "33880"
+      }, {
+        "item" : "INC",
+        "count" : "29645"
+      }, {
+        "item" : "AGEYR",
+        "count" : "25410"
+      }, {
+        "item" : "EDU",
+        "count" : "16940"
+      }, {
+        "item" : "SEX",
+        "count" : "8470"
+      }, {
+        "item" : "OVR",
+        "count" : "4235"
+      } ],
+      "smallest" : "AGEYR",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 604795367,
+    "name" : "StratificationID1",
+    "dataTypeName" : "text",
+    "description" : "Lookup identifier value for StratificationCategory1",
+    "fieldName" : "stratificationid1",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 37399649,
+    "width" : 158,
+    "cachedContents" : {
+      "non_null" : "118580",
+      "largest" : "RACEWHT",
+      "null" : "0",
+      "top" : [ {
+        "item" : "AGEYR1824",
+        "count" : "4235"
+      }, {
+        "item" : "AGEYR2534",
+        "count" : "4235"
+      }, {
+        "item" : "AGEYR3544",
+        "count" : "4235"
+      }, {
+        "item" : "AGEYR4554",
+        "count" : "4235"
+      }, {
+        "item" : "AGEYR5564",
+        "count" : "4235"
+      }, {
+        "item" : "AGEYR65PLUS",
+        "count" : "4235"
+      }, {
+        "item" : "EDUCOGRAD",
+        "count" : "4235"
+      }, {
+        "item" : "EDUCOTEC",
+        "count" : "4235"
+      }, {
+        "item" : "EDUHS",
+        "count" : "4235"
+      }, {
+        "item" : "EDUHSGRAD",
+        "count" : "4235"
+      }, {
+        "item" : "FEMALE",
+        "count" : "4235"
+      }, {
+        "item" : "INC1525",
+        "count" : "4235"
+      }, {
+        "item" : "INC2535",
+        "count" : "4235"
+      }, {
+        "item" : "INC3550",
+        "count" : "4235"
+      }, {
+        "item" : "INC5075",
+        "count" : "4235"
+      }, {
+        "item" : "INC75PLUS",
+        "count" : "4235"
+      }, {
+        "item" : "INCLESS15",
+        "count" : "4235"
+      }, {
+        "item" : "INCNR",
+        "count" : "4235"
+      }, {
+        "item" : "MALE",
+        "count" : "4235"
+      }, {
+        "item" : "OVERALL",
+        "count" : "4235"
+      } ],
+      "smallest" : "AGEYR1824",
+      "count" : "118580",
+      "cardinality" : "118580"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "dnpaoinfo@cdc.gov",
+        "Homepage" : "http://www.cdc.gov/nccdphp/DNPAO/index.html",
+        "Described By" : "https://chronicdata.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Behavioral/hn4x-zwk7",
+        "References" : "https://www.cdc.gov/nccdphp/dnpao/index.html",
+        "Contact Name" : "DNPAO Public Inquiries",
+        "Issued" : "7/27/2023",
+        "Program Code" : "009:020",
+        "Publisher" : "Centers for Disease Control and Prevention",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "dnpaoinfo@cdc.gov",
+        "Described By" : "https://chronicdata.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Behavioral/hn4x-zwk7",
+        "Contact Name" : "DNPAO Public Inquiries",
+        "Program Code" : "009:020",
+        "Restriction Status" : "Public",
+        "Publisher" : "Centers for Disease Control and Prevention",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      }
+    },
+    "rowLabel" : "Row",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "8kpq-utgy",
+    "displayName" : "DNPAO",
+    "screenName" : "DNPAO",
+    "type" : "interactive",
+    "flags" : [ "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "8kpq-utgy",
+    "displayName" : "DNPAO",
+    "screenName" : "DNPAO",
+    "type" : "interactive",
+    "flags" : [ "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "adults", "obesity", "overweight", "fruit", "vegetables", "walking", "physical activity", "nutrition", "dnpao", "brfss" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
